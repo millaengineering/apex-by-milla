@@ -1578,6 +1578,12 @@ img { max-width: 100%; display: block; }
   function lineChart(wrap, opt) {
     var holder = htmlEl('div', 'ichart-plot', wrap);
     var tip = makeTip(holder);
+    var lgd = wrap.querySelector('.ichart-legend');
+    if (lgd && !lgd.querySelector('.ichart-pit-key') && opt.series.some(function (s) { return s.pts.some(function (p) { return p.x === 'Pit in'; }); })) {
+      var pk = htmlEl('span', 'ichart-legend-item ichart-pit-key', lgd);
+      htmlEl('span', null, pk).style.cssText = 'display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box;';
+      htmlEl('span', null, pk, 'Pit stop');
+    }
     var svg;
     function draw() {
       if (svg) svg.remove();
@@ -1611,6 +1617,17 @@ img { max-width: 100%; display: block; }
           d += (pen ? 'L' : 'M') + X(p.l).toFixed(1) + ',' + Y(vy).toFixed(1); pen = true;
         });
         svgEl('path', { d: d, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, svg);
+        /* pit stop marker: a hollow dot where the line breaks for a stop (added 2026-11-29) */
+        var pv = function (q) { var v = opt.val(q); return v == null ? null : Math.max(Math.min(v, Math.max(y0, y1)), Math.min(y0, y1)); };
+        s.pts.forEach(function (p, k) {
+          if (p.x !== 'Pit in') return;
+          var a = null, b = null, j;
+          for (j = k; j >= 0; j--) { if (pv(s.pts[j]) != null) { a = s.pts[j]; break; } }
+          for (j = k + 1; j < s.pts.length; j++) { if (pv(s.pts[j]) != null) { b = s.pts[j]; break; } }
+          if (!a && !b) return;
+          var xm = p.l + 0.5, ym = a && b ? pv(a) + (pv(b) - pv(a)) * (xm - a.l) / (b.l - a.l) : pv(a || b);
+          svgEl('circle', { cx: X(xm).toFixed(1), cy: Y(ym).toFixed(1), r: 4, fill: SURF, stroke: s.color, 'stroke-width': 2, class: 'ichart-pit' }, svg);
+        });
       });
       var cross = svgEl('line', { y1: m.t, y2: H - m.b, stroke: MUTED, 'stroke-width': 1, 'stroke-dasharray': '3 3', visibility: 'hidden' }, svg);
       var dots = opt.series.map(function (s) { return svgEl('circle', { r: 4.5, fill: s.color, stroke: SURF, 'stroke-width': 2, visibility: 'hidden' }, svg); });
@@ -1828,7 +1845,7 @@ img { max-width: 100%; display: block; }
         title: function (lap) { return 'Lap ' + lap + bandAt(lap) + ' · leader ' + (L.leaders[lap] || '–'); },
         row: function (s, p) {
           var g = p && p.g != null ? (p.g === 0 ? 'Leading' : '+' + p.g.toFixed(1) + 's') : '–';
-          return { color: s.color, value: g, label: s.id, note: p && p.c ? p.c + ', ' + ageTxt(p.a) : '', sortv: p && p.g != null ? p.g : 9e9 };
+          return { color: s.color, value: g, label: s.id, note: (p && p.x === 'Pit in' ? 'Pit stop, ' : '') + (p && p.c ? p.c + ', ' + ageTxt(p.a) : ''), sortv: p && p.g != null ? p.g : 9e9 };
         },
         sort: function (a, b) { return a.sortv - b.sortv; }
       });
