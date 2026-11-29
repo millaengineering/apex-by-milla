@@ -10,6 +10,8 @@ A summary of significant changes to Apex by Milla, listed newest first.
 - Interactive charts for the race: lap times and gap to leader (with the red flag and both VSCs marked), tyre strategy for the race and the Sprint, a telemetry comparison of Norris and Antonelli on their fastest race laps, and qualifying telemetry for the pole fight between Norris and Russell
 - New Apex Index terms: Speed Trap, Tyre Offset, and Red Flag
 - Homepage: Dutch GP card in the Stage 3 group, season progress updated to 12 of 22, and Netherlands added to the Races dropdown on every page, which now shows three columns
+- Races dropdown now opens towards the page on desktop so it no longer runs off the right-hand edge of the screen
+- Pit stops are now marked with a hollow dot on the lap time and gap to leader charts in all four Stage 3 reports (Silverstone, Belgium, Hungary, and the Netherlands), so the jumps in the lines are easier to read
 
 ---
 
