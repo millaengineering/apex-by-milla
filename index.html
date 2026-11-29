@@ -218,9 +218,9 @@ img {
 /* Invisible bridge over the gap between the button and the panel, so the
    mouse never leaves the dropdown on its way down to a race. */
 .nav-races-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -0.6rem; height: 0.6rem; }
-/* ✏️ Once you pass about 12 races, change repeat(2 to repeat(3 so the panel
+/* ✏️ Switched to repeat(3 at 12 races (Netherlands, 2026-11-29). Go to repeat(4 at about 20 so the panel
    stays short rather than tall. */
-.nav-races-grid { display: grid; grid-template-columns: repeat(2, minmax(148px, 1fr)); gap: 0.1rem; }
+.nav-races-grid { display: grid; grid-template-columns: repeat(3, minmax(148px, 1fr)); gap: 0.1rem; }
 .nav-races-panel a {
   display: block; white-space: nowrap; padding: 0.5rem 0.75rem; border-radius: 4px;
   font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
@@ -503,7 +503,7 @@ img {
 
 .progress-fill {
   height: 100%;
-  width: 50%; /* 11 of 22 */
+  width: 54.5%; /* 12 of 22 */
   background: linear-gradient(90deg, var(--red-dark), var(--red));
   border-radius: 2px;
   position: relative;
@@ -1566,6 +1566,7 @@ img {
             <a href="races/silverstone.html">🇬🇧 Silverstone</a>
             <a href="races/belgium.html">🇧🇪 Belgium</a>
             <a href="races/hungary.html">🇭🇺 Hungary</a>
+            <a href="races/netherlands.html">🇳🇱 Netherlands</a>
           </div>
         </div>
       </li>
@@ -1702,7 +1703,7 @@ img {
       </div>
       <div class="project-cards">
         <!-- ✏️ Update this href to the newest race page every time a new race goes live -->
-        <a href="races/hungary.html" class="project-card reveal" style="text-decoration:none;cursor:pointer;">
+        <a href="races/netherlands.html" class="project-card reveal" style="text-decoration:none;cursor:pointer;">
           <div class="project-card-icon">🔬</div>
           <h3>Technical Analysis</h3>
           <p>Every race broken down from an engineering perspective: power units, active aero, ERS management, and tyre science.</p>
@@ -1737,7 +1738,7 @@ img {
         </div>
         <div class="about-stats-row">
           <div class="about-stat-box">
-            <div class="about-stat-box-num">11</div>
+            <div class="about-stat-box-num">12</div>
             <div class="about-stat-box-label">Races</div>
           </div>
           <div class="about-stat-box">
@@ -1826,7 +1827,7 @@ img {
       <div class="season-progress reveal" id="season-progress">
         <div class="season-progress-header">
           <span class="season-progress-label">2026 Season Progress</span>
-          <span class="season-progress-count"><span>11</span> / 22 Races</span>
+          <span class="season-progress-count"><span>12</span> / 22 Races</span>
         </div>
         <div class="progress-track">
           <div class="progress-fill"></div>
@@ -2074,9 +2075,8 @@ img {
           </div>
         </a>
 
-        <!-- Card 11: Hungary (NEW) -->
+        <!-- Card 11: Hungary -->
         <a href="races/hungary.html" class="race-card reveal reveal-delay-2" style="position:relative;">
-          <span class="card-new-badge">New</span>
           <div class="card-flag">🇭🇺</div>
           <div class="card-body">
             <div class="card-round">Round 11 · Hungaroring</div>
@@ -2092,6 +2092,28 @@ img {
           </div>
           <div class="card-footer">
             <span class="card-date">26 July 2026</span>
+            <span class="card-arrow">Read →</span>
+          </div>
+        </a>
+
+        <!-- Card 12: Netherlands (NEW) -->
+        <a href="races/netherlands.html" class="race-card reveal" style="position:relative;">
+          <span class="card-new-badge">New</span>
+          <div class="card-flag">🇳🇱</div>
+          <div class="card-body">
+            <div class="card-round">Round 12 · Zandvoort</div>
+            <h3 class="card-title">Dutch Grand Prix</h3>
+            <p class="card-excerpt">
+              Lando Norris wins the last Dutch Grand Prix from pole, passing Kimi Antonelli and Lewis Hamilton on the same lap after Max Verstappen's opening-lap crash red-flags the race.
+            </p>
+          </div>
+          <div class="card-winner">
+            <span class="card-winner-label">Winner</span>
+            <span class="card-winner-name">Lando Norris</span>
+            <span class="card-winner-team">McLaren</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-date">23 August 2026</span>
             <span class="card-arrow">Read →</span>
           </div>
         </a>
@@ -2182,6 +2204,7 @@ img {
           <li><a href="races/silverstone.html">🇬🇧 British GP</a></li>
           <li><a href="races/belgium.html">🇧🇪 Belgian GP</a></li>
           <li><a href="races/hungary.html">🇭🇺 Hungarian GP</a></li>
+          <li><a href="races/netherlands.html">🇳🇱 Dutch GP</a></li>
           <li style="margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px solid var(--border);"><a href="apex-index.html">📖 The Apex Index</a></li>
         </ul>
       </div>

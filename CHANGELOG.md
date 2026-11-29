@@ -4,6 +4,15 @@ A summary of significant changes to Apex by Milla, listed newest first.
 
 ---
 
+## v3.3 — November 2026 (Dutch GP)
+
+- Added the Dutch GP race report (Round 12), the fourth Stage 3 post and the second Stage 3 Sprint weekend, with Oranje (#FF8200) as its signature colour and the Zandvoort track outline in the hero
+- Interactive charts for the race: lap times and gap to leader (with the red flag and both VSCs marked), tyre strategy for the race and the Sprint, a telemetry comparison of Norris and Antonelli on their fastest race laps, and qualifying telemetry for the pole fight between Norris and Russell
+- New Apex Index terms: Speed Trap, Tyre Offset, and Red Flag
+- Homepage: Dutch GP card in the Stage 3 group, season progress updated to 12 of 22, and Netherlands added to the Races dropdown on every page, which now shows three columns
+
+---
+
 ## v3.2 — November 2026 (Hungarian GP)
 
 - Added the Hungarian GP race report (Round 11), the third Stage 3 post, with Tokaji Violet (#6A3FA0) as its signature colour and the Hungaroring track outline in the hero

@@ -110,9 +110,9 @@ img { max-width: 100%; display: block; }
 /* Invisible bridge over the gap between the button and the panel, so the
    mouse never leaves the dropdown on its way down to a race. */
 .nav-races-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -0.6rem; height: 0.6rem; }
-/* ✏️ Once you pass about 12 races, change repeat(2 to repeat(3 so the panel
+/* ✏️ Switched to repeat(3 at 12 races (Netherlands, 2026-11-29). Go to repeat(4 at about 20 so the panel
    stays short rather than tall. */
-.nav-races-grid { display: grid; grid-template-columns: repeat(2, minmax(148px, 1fr)); gap: 0.1rem; }
+.nav-races-grid { display: grid; grid-template-columns: repeat(3, minmax(148px, 1fr)); gap: 0.1rem; }
 .nav-races-panel a {
   display: block; white-space: nowrap; padding: 0.5rem 0.75rem; border-radius: 4px;
   font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
@@ -325,6 +325,7 @@ img { max-width: 100%; display: block; }
             <a href="races/silverstone.html">🇬🇧 Silverstone</a>
             <a href="races/belgium.html">🇧🇪 Belgium</a>
             <a href="races/hungary.html">🇭🇺 Hungary</a>
+            <a href="races/netherlands.html">🇳🇱 Netherlands</a>
           </div>
         </div>
       </li>
@@ -541,6 +542,11 @@ img { max-width: 100%; display: block; }
         <div class="term-name">DRS <span class="abbr">(Drag Reduction System, historical)</span></div>
         <p class="term-definition">The previous overtaking aid (2011-2025) that opened a flap in the rear wing to reduce drag and increase straight-line speed. Available only to cars within one second of the car ahead, and only on designated straights. <strong>Replaced for 2026</strong> by Active Aerodynamics (the mechanical successor) and Overtake Mode (the strategic successor).</p>
       </div>
+
+      <div class="term" id="speed-trap">
+        <div class="term-name">Speed Trap</div>
+        <p class="term-definition">A timing point on the fastest part of the lap that records each car's top speed as it passes. Comparing speed trap figures shows which teams are running less drag and less downforce. A car that is slower through the speed trap but still quick over the lap is usually gaining its time in the corners, as McLaren did in qualifying at the 2026 Dutch Grand Prix, where Norris took pole despite being 12 km/h slower than Russell through the trap.</p>
+      </div>
     </section>
 
     <!-- ============= TYRES & COMPOUNDS ============= -->
@@ -716,6 +722,11 @@ img { max-width: 100%; display: block; }
         <p class="term-definition">The opposite of an undercut. You stay out LONGER than your rival, hoping their fresher tyres degrade enough that you maintain your lead when you eventually pit. Works best when track conditions favour older tyres, or when traffic clears late.</p>
       </div>
 
+      <div class="term" id="tyre-offset">
+        <div class="term-name">Tyre Offset</div>
+        <p class="term-definition">The difference in tyre age or compound between two cars on track. The driver on newer or softer tyres has a pace advantage, but it only pays off if they can get past. At circuits where overtaking is hard, a car with a big offset can lose several laps stuck behind a slower one, as Lewis Hamilton did behind Charles Leclerc at the 2026 Dutch Grand Prix.</p>
+      </div>
+
       <div class="term" id="flying-lap">
         <div class="term-name">Push Lap / Flying Lap</div>
         <p class="term-definition">A lap driven at maximum attack, with everything optimised for the fastest possible time, as opposed to a slower preparation or cool-down lap. It matters most in qualifying, where a driver gets only a handful of flying laps to set their grid time, but it also appears in the race when a driver needs to build a gap quickly, for example just before a pit stop.</p>
@@ -822,6 +833,11 @@ img { max-width: 100%; display: block; }
       <div class="term" id="flags">
         <div class="term-name">Flag Colours</div>
         <p class="term-definition">The coloured flags race control uses to signal to drivers. <strong>Blue</strong> warns a driver they are about to be lapped and must let the faster car past. <strong>Yellow</strong> means danger ahead, slow down and no overtaking, and double yellow means be ready to stop. <strong>Green</strong> means the hazard is cleared and racing resumes. <strong>Red</strong> stops the session entirely. <strong>White</strong> warns of a slow car ahead. A <strong>yellow and red striped</strong> flag warns of a slippery surface. <strong>Black</strong> orders a driver to the pits for a penalty or serious problem, and the <strong>chequered</strong> flag ends the session.</p>
+      </div>
+
+      <div class="term" id="red-flag">
+        <div class="term-name">Red Flag</div>
+        <p class="term-definition">A red flag stops the session completely, usually after a crash that leaves a car or debris in a dangerous place, or in very heavy rain. The cars return slowly to the pit lane, where teams are allowed to change tyres and make some repairs while they wait. In a race, the restart can be a standing start from the grid or a rolling start behind the Safety Car. At the 2026 Dutch Grand Prix, Max Verstappen's crash at the end of the first lap red-flagged the race for around 28 minutes, and the restart was a standing start.</p>
       </div>
 
       <div class="term" id="blue-lights">
