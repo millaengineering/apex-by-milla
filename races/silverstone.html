@@ -233,9 +233,9 @@ img { max-width: 100%; display: block; }
 /* Invisible bridge over the gap between the button and the panel, so the
    mouse never leaves the dropdown on its way down to a race. */
 .nav-races-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -0.6rem; height: 0.6rem; }
-/* ✏️ Once you pass about 12 races, change repeat(2 to repeat(3 so the panel
+/* ✏️ Switched to repeat(3 at 12 races (Netherlands, 2026-11-29). Go to repeat(4 at about 20 so the panel
    stays short rather than tall. */
-.nav-races-grid { display: grid; grid-template-columns: repeat(2, minmax(148px, 1fr)); gap: 0.1rem; }
+.nav-races-grid { display: grid; grid-template-columns: repeat(3, minmax(148px, 1fr)); gap: 0.1rem; }
 .nav-races-panel a {
   display: block; white-space: nowrap; padding: 0.5rem 0.75rem; border-radius: 4px;
   font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
@@ -709,6 +709,7 @@ img { max-width: 100%; display: block; }
             <a href="silverstone.html" class="active">🇬🇧 Silverstone</a>
             <a href="belgium.html">🇧🇪 Belgium</a>
             <a href="hungary.html">🇭🇺 Hungary</a>
+            <a href="netherlands.html">🇳🇱 Netherlands</a>
           </div>
         </div>
       </li>
