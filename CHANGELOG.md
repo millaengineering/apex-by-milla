@@ -12,6 +12,7 @@ A summary of significant changes to Apex by Milla, listed newest first.
 - Homepage: Dutch GP card in the Stage 3 group, season progress updated to 12 of 22, and Netherlands added to the Races dropdown on every page, which now shows three columns
 - Races dropdown now opens towards the page on desktop so it no longer runs off the right-hand edge of the screen
 - Pit stops are now marked with a hollow dot on the lap time and gap to leader charts in all four Stage 3 reports (Silverstone, Belgium, Hungary, and the Netherlands), so the jumps in the lines are easier to read
+- Monaco GP report updated after the FIA International Court of Appeal ruling on 4 September: Gasly's pit lane penalties stand, so Hadjar is back on the podium in P3, Piastri P4, and Gasly P7. Also corrected Piastri's finishing gap and the on-track gap between Gasly and Hadjar
 
 ---
 
