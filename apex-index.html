@@ -107,12 +107,19 @@ img { max-width: 100%; display: block; }
   display: none; z-index: 120;
 }
 .nav-races.open > .nav-races-panel { display: block; }
+/* Desktop: line the panel up with the right-hand end of the navbar links so the
+   wider three-column panel opens towards the page instead of off the screen (2026-11-29). */
+@media (min-width: 769px) {
+  .nav-links { position: relative; }
+  .nav-links .nav-races { position: static; }
+  .nav-links .nav-races-panel { left: auto; right: 0; max-width: calc(100vw - 2rem); }
+}
 /* Invisible bridge over the gap between the button and the panel, so the
    mouse never leaves the dropdown on its way down to a race. */
 .nav-races-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -0.6rem; height: 0.6rem; }
 /* ✏️ Switched to repeat(3 at 12 races (Netherlands, 2026-11-29). Go to repeat(4 at about 20 so the panel
    stays short rather than tall. */
-.nav-races-grid { display: grid; grid-template-columns: repeat(3, minmax(148px, 1fr)); gap: 0.1rem; }
+.nav-races-grid { display: grid; grid-template-columns: repeat(3, auto); gap: 0.1rem; }
 .nav-races-panel a {
   display: block; white-space: nowrap; padding: 0.5rem 0.75rem; border-radius: 4px;
   font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
