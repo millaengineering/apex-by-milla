@@ -4,6 +4,15 @@ A summary of significant changes to Apex by Milla, listed newest first.
 
 ---
 
+## v3.5 — November 2026 (Spanish GP)
+
+- Added the Spanish GP race report (Round 14, the Madring), the sixth and last Stage 3 post, with Rosa Madring (#E8457E) as its signature colour and the Madring track outline in the hero
+- Interactive charts for the race: lap times and gap to leader (with the VSC and pit stops marked), tyre strategy, a telemetry comparison of Antonelli and Norris on their fastest race laps, and qualifying telemetry for Norris's pole lap against Antonelli and for Hamilton against Leclerc through La Monumental
+- New Apex Index terms: Banked Corner, Vertical Load, and Pit Loss
+- Homepage: Spanish GP card in the Stage 3 group, season progress updated to 14 of 22, Madrid added to the Races dropdown on every page, and the Barcelona footer link relabelled Barcelona-Catalunya GP
+
+---
+
 ## v3.4 — November 2026 (Italian GP)
 
 - Added the Italian GP race report (Round 13), the fifth Stage 3 post, with Verde Prato (#4CBB17) as its signature colour and the Monza track outline in the hero
