@@ -4,6 +4,15 @@ A summary of significant changes to Apex by Milla, listed newest first.
 
 ---
 
+## v3.4 — November 2026 (Italian GP)
+
+- Added the Italian GP race report (Round 13), the fifth Stage 3 post, with Verde Prato (#4CBB17) as its signature colour and the Monza track outline in the hero
+- Interactive charts for the race: lap times and gap to leader (with the red flag, the extra formation lap, and the VSC marked), tyre strategy, a telemetry comparison of Antonelli and Russell on their fastest race laps, and qualifying telemetry for Gasly's pole lap against Russell and for Russell against Antonelli
+- New Apex Index terms: Clipping, Clutch Disengagement System (CDS), and Extra Formation Lap
+- Homepage: Italian GP card in the Stage 3 group, season progress updated to 13 of 22, and Italy added to the Races dropdown on every page
+
+---
+
 ## v3.3 — November 2026 (Dutch GP)
 
 - Added the Dutch GP race report (Round 12), the fourth Stage 3 post and the second Stage 3 Sprint weekend, with Oranje (#FF8200) as its signature colour and the Zandvoort track outline in the hero

@@ -73,12 +73,14 @@ apex-by-milla/
 │   ├── belgium.html                Round 10 — Belgian GP
 │   ├── hungary.html                Round 11 — Hungarian GP
 │   ├── netherlands.html            Round 12 — Dutch GP (Sprint)
+│   ├── italy.html                  Round 13 — Italian GP
 │   └── NEW-RACE-TEMPLATE.html      Stage 3 template for future races
 ├── images/
 │   ├── silverstone/                Race charts and track outline for the British GP
 │   ├── belgium/                    Race charts for the Belgian GP
 │   ├── hungary/                    Race charts for the Hungarian GP
-│   └── netherlands/                Race charts for the Dutch GP
+│   ├── netherlands/                Race charts for the Dutch GP
+│   └── italy/                      Race charts for the Italian GP
 ├── apex-index.html                 The Apex Index (technical glossary)
 ├── logo.png                        Site logo (transparent background)
 ├── social-share.png                1200×630 link-preview image (solid dark bg)
