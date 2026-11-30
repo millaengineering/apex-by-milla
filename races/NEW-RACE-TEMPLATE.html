@@ -1,5 +1,9 @@
 <!DOCTYPE html>
 <!--
+  STAGE 4 RACE REPORT TEMPLATE (Round 15 Azerbaijan onward) · built 2026-11-30 from madrid.html
+  Stage 4 = 30-45 minute read (about 6,000-9,000 words). Hungary section order + the parts marked [STAGE 4 ▸ NEW].
+  Every race-specific value is a [PLACEHOLDER]. Search for ✏️ and [ to find them all.
+
   ╔══════════════════════════════════════════════════════════════════╗
   ║   APEX BY MILLA — RACE REPORT TEMPLATE                           ║
   ║                                                                  ║
@@ -99,25 +103,25 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>2026 [RACE NAME] GP Technical Analysis — Apex by Milla</title>
-  <meta name="description" content="[150–160 CHAR DESCRIPTION: e.g. '[Winner] takes victory at [Circuit]. Technical breakdown of tyre strategy, energy management and aero setup — by Milla.']" />
+  <meta name="description" content="[One-sentence description: who won, and the key technical story. Same text in all four description fields.]" />
 
   <!-- Open Graph -->
   <meta property="og:type"        content="article" />
-  <meta property="og:url"         content="https://apexbymilla.com/races/[FILENAME].html" />
+  <meta property="og:url"         content="https://apexbymilla.com/races/[FILE].html" />
   <meta property="og:title"       content="2026 [RACE NAME] GP Technical Analysis — Apex by Milla" />
-  <meta property="og:description" content="[SAME AS META DESCRIPTION ABOVE]" />
+  <meta property="og:description" content="[One-sentence description: who won, and the key technical story. Same text in all four description fields.]" />
   <meta property="og:image"       content="https://apexbymilla.com/social-share.png" />
-  <meta property="article:published_time" content="[RACE-DATE-YYYY-MM-DD]" />
+  <meta property="article:published_time" content="[YYYY-MM-DD race date]" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary_large_image" />
   <meta name="twitter:site"        content="@apexbymilla" />
   <meta name="twitter:title"       content="2026 [RACE NAME] GP Technical Analysis — Apex by Milla" />
-  <meta name="twitter:description" content="[SAME AS META DESCRIPTION ABOVE]" />
+  <meta name="twitter:description" content="[One-sentence description: who won, and the key technical story. Same text in all four description fields.]" />
   <meta name="twitter:image"       content="https://apexbymilla.com/social-share.png" />
 
   <!-- Canonical -->
-  <link rel="canonical" href="https://apexbymilla.com/races/[FILENAME].html" />
+  <link rel="canonical" href="https://apexbymilla.com/races/[FILE].html" />
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -125,12 +129,12 @@
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "2026 [RACE NAME] GP Technical Analysis",
-    "description": "[SAME AS META DESCRIPTION ABOVE]",
+    "description": "[One-sentence description: who won, and the key technical story. Same text in all four description fields.]",
     "author": { "@type": "Person", "name": "Milla", "url": "https://apexbymilla.com" },
     "publisher": { "@type": "Organization", "name": "Apex by Milla", "url": "https://apexbymilla.com" },
-    "datePublished": "[RACE-DATE-YYYY-MM-DD]",
-    "url": "https://apexbymilla.com/races/[FILENAME].html",
-    "mainEntityOfPage": "https://apexbymilla.com/races/[FILENAME].html"
+    "datePublished": "[YYYY-MM-DD race date]",
+    "url": "https://apexbymilla.com/races/[FILE].html",
+    "mainEntityOfPage": "https://apexbymilla.com/races/[FILE].html"
   }
   </script>
 
@@ -172,7 +176,7 @@ img { max-width: 100%; display: block; }
 
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--dark); }
-::-webkit-scrollbar-thumb { background: #E10600; border-radius: 3px; } /* SIGNATURE COLOUR */
+::-webkit-scrollbar-thumb { background: #E10600; border-radius: 3px; } /* ✏️ SIGNATURE COLOUR */
 
 /* ---------- Navigation ---------- */
 .navbar {
@@ -261,7 +265,7 @@ img { max-width: 100%; display: block; }
 .blog-hero {
   background: var(--dark);
   border-bottom: 1px solid var(--border);
-  border-top: 3px solid #E10600; /* SIGNATURE COLOUR — replace with race signature colour from memory */
+  border-top: 3px solid #E10600; /* ✏️ SIGNATURE COLOUR */
   padding: 5rem 2rem 3rem;
   position: relative;
 }
@@ -272,10 +276,26 @@ img { max-width: 100%; display: block; }
   left: 0;
   right: 0;
   height: 220px;
-  background: radial-gradient(ellipse 60% 100% at 90% 0%, rgba(225,6,0,0.14) 0%, transparent 70%); /* SIGNATURE COLOUR — replace rgba with race signature colour rgb */
+  background: radial-gradient(ellipse 60% 100% at 90% 0%, rgba(225,6,0,0.22) 0%, transparent 70%); /* ✏️ SIGNATURE COLOUR as rgb */
   pointer-events: none;
 }
 .blog-hero-inner { max-width: 800px; margin: 0 auto; position: relative; }
+/* ✏️ Track outline, decorative, lies across the whole hero behind the text.
+   preserveAspectRatio meet scales it to fit, so no edge is ever cut off. */
+.hero-track {
+  position: absolute;
+  top: 1.25rem;
+  bottom: 1.25rem;
+  left: 2rem;
+  right: 2rem;
+  width: calc(100% - 4rem);
+  height: calc(100% - 2.5rem);
+  stroke-width: 7px;
+  color: #FF6B66; /* ✏️ brighter tint of the signature colour so it shows on the dark background */
+  opacity: 0.16;
+  pointer-events: none;
+}
+@media (max-width: 768px) { .hero-track { stroke-width: 5px; opacity: 0.12; left: 1rem; right: 1rem; width: calc(100% - 2rem); } }
 .blog-back {
   display: inline-flex; align-items: center; gap: 0.4rem;
   font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
@@ -614,6 +634,99 @@ img { max-width: 100%; display: block; }
 .reveal-delay-1 { transition-delay: 0.1s; }
 .reveal-delay-2 { transition-delay: 0.2s; }
 .reveal-delay-3 { transition-delay: 0.3s; }
+
+/* Stage 3 charts and inline glossary terms (added for Silverstone) */
+.chart-figure { margin: 2rem 0; }
+.chart-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 6px; }
+.chart-figure figcaption { color: var(--muted); font-size: 0.8rem; margin-top: 0.6rem; line-height: 1.5; }
+.blog-content p .apex-tip { border-bottom: 1px dotted var(--muted); white-space: nowrap; } /* a term never splits across two lines, so its box always sits right under it */
+
+/* Interactive charts (Stage 3). The PNG stays as the fallback if the script cannot run. */
+.chart-figure.is-live > img { display: none; }
+.chart-figure:not(.is-live) .ichart-hint { display: none; }
+.ichart-legend { display: flex; flex-wrap: wrap; gap: 0.35rem 1.1rem; font-size: 0.8rem; color: var(--text); margin-bottom: 0.6rem; }
+.ichart-legend-item { display: inline-flex; align-items: center; gap: 0.45rem; }
+.ichart-legend-key { display: inline-block; flex-shrink: 0; }
+.ichart-legend-key.line { width: 16px; height: 3px; border-radius: 2px; }
+.ichart-legend-key.box { width: 11px; height: 11px; border-radius: 3px; }
+.ichart-plot { position: relative; background: var(--black, #0a0a0a); border: 1px solid var(--border); border-radius: 6px; padding: 10px 6px 2px; }
+.ichart-svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+.ichart-svg:focus { outline: none; }
+.ichart-svg:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.ichart-axis { fill: var(--muted); font-size: 11px; font-family: 'Inter', sans-serif; }
+.ichart-row-label { fill: var(--text); font-size: 11px; font-family: 'Inter', sans-serif; }
+.ichart-seg-label { font-size: 10px; font-weight: 700; font-family: 'Inter', sans-serif; pointer-events: none; }
+.ichart-seg { cursor: pointer; outline: none; }
+.ichart-seg:hover rect, .ichart-seg:focus rect { stroke: #ffffff; stroke-width: 1.5; }
+.ichart-tip { position: absolute; z-index: 5; pointer-events: none; min-width: 160px; background: var(--dark); border: 1px solid var(--border); border-radius: 6px; padding: 0.55rem 0.7rem; font-size: 0.78rem; line-height: 1.5; box-shadow: 0 10px 28px rgba(0,0,0,0.55); }
+.ichart-tip[hidden] { display: none; }
+.ichart-tip-title { color: var(--muted); font-size: 0.72rem; margin-bottom: 0.25rem; }
+.ichart-tip-row { display: flex; align-items: center; gap: 0.45rem; white-space: nowrap; }
+.ichart-tip-row strong { color: var(--text); font-weight: 600; }
+.ichart-tip-label { color: #b0b0b0; }
+.ichart-tip-note { color: var(--muted); font-size: 0.72rem; }
+.ichart-tip-key { display: inline-block; width: 12px; height: 3px; border-radius: 2px; flex-shrink: 0; }
+.ichart-table { margin-top: 0.6rem; }
+.ichart-table summary { color: var(--muted); font-size: 0.8rem; cursor: pointer; }
+.ichart-table-scroll { max-height: 320px; overflow: auto; margin-top: 0.5rem; border: 1px solid var(--border); border-radius: 6px; }
+.ichart-table table { width: 100%; border-collapse: collapse; font-size: 0.75rem; }
+.ichart-table caption { text-align: left; color: var(--muted); padding: 0.4rem 0.6rem; }
+.ichart-table th, .ichart-table td { padding: 0.3rem 0.6rem; border-top: 1px solid var(--border); text-align: left; white-space: nowrap; color: #b0b0b0; }
+.ichart-table th { color: var(--text); position: sticky; top: 0; background: var(--dark); }
+
+/* ================================================================
+   [STAGE 4 ▸ NEW] components (Round 15 onward)
+   --sig is the race's signature colour. ✏️ Set it once here.
+   ================================================================ */
+.blog-content { --sig: #E10600; } /* ✏️ SIGNATURE COLOUR */
+
+/* People of Relevance tooltip: same engine as the term tooltips, plus a role line */
+.apex-tip-role {
+  display: block; color: var(--muted);
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em;
+  margin: -0.15rem 0 0.35rem;
+}
+
+/* Track Analysis box */
+.track-analysis {
+  background: var(--card); border: 1px solid var(--border);
+  border-top: 3px solid var(--sig); border-radius: 0 0 6px 6px;
+  padding: 1.4rem 1.6rem; margin: 1.2rem 0 1.6rem;
+}
+.ta-facts {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem 1.2rem;
+  padding-bottom: 1.2rem; margin-bottom: 1.2rem; border-bottom: 1px solid var(--border);
+}
+.ta-fact-value { display: block; font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; letter-spacing: 0.04em; color: var(--white); line-height: 1.1; }
+.ta-fact-label { display: block; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.ta-ratings-title { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sig); margin-bottom: 0.7rem; }
+.ta-ratings { display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem 2rem; list-style: none; margin: 0; padding: 0; }
+.ta-ratings li { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; font-size: 0.85rem; color: var(--text); }
+.ta-pips { display: inline-flex; gap: 4px; flex-shrink: 0; }
+.ta-pips i { width: 16px; height: 6px; border-radius: 2px; background: var(--border); }
+.ta-pips i.on { background: var(--sig); }
+.ta-note { font-size: 0.75rem; color: var(--muted); margin: 1rem 0 0 !important; }
+@media (max-width: 600px) {
+  .ta-facts { grid-template-columns: repeat(2, 1fr); }
+  .ta-ratings { grid-template-columns: 1fr; }
+}
+
+/* Upgrade Breakdown table reuses .pace-table; this only sets column widths */
+.upgrade-table td:first-child { white-space: nowrap; font-weight: 600; }
+.upgrade-table td:last-child { color: var(--text); }
+
+/* Component diagram */
+.component-figure {
+  background: var(--card); border: 1px solid var(--border); border-radius: 6px;
+  padding: 1.2rem; margin: 2rem 0;
+}
+.component-figure svg { display: block; width: 100%; height: auto; }
+.component-figure .cd-part { fill: none; stroke: #f0f0f0; stroke-width: 2; }
+.component-figure .cd-line { stroke: var(--sig); stroke-width: 1.5; }
+.component-figure .cd-dot { fill: var(--sig); }
+.component-figure .cd-label { fill: #f0f0f0; font-family: Inter, sans-serif; font-size: 20px; font-weight: 600; }
+.component-figure .cd-sub { fill: #888888; font-family: Inter, sans-serif; font-size: 16px; }
+.component-figure figcaption { margin-top: 0.8rem; }
 </style>
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-tab.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="../favicon.png" />
@@ -623,7 +736,7 @@ img { max-width: 100%; display: block; }
     /* Reading progress bar: sits under the navbar in this race's signature colour, visible throughout */
     .reading-progress {
       position: fixed; top: 64px; left: 0; height: 3px; width: 0;
-      background: #E10600; z-index: 90; /* SIGNATURE COLOUR */
+      background: #E10600; z-index: 90; /* ✏️ SIGNATURE COLOUR */
       transition: width 0.08s linear; will-change: width; pointer-events: none;
     }
   </style>
@@ -641,7 +754,7 @@ img { max-width: 100%; display: block; }
 
       <!-- ── RACES DROPDOWN ── Add a new <li> inside .nav-races-grid for
            every new race. Nothing else in the navbar needs to change. -->
-      <li class="nav-races">
+      <li class="nav-races current">
         <button type="button" class="nav-races-toggle" aria-expanded="false" aria-haspopup="true">
           Races <span class="nav-chev" aria-hidden="true">▾</span>
         </button>
@@ -661,9 +774,6 @@ img { max-width: 100%; display: block; }
             <a href="netherlands.html">🇳🇱 Netherlands</a>
             <a href="italy.html">🇮🇹 Italy</a>
             <a href="madrid.html">🇪🇸 Madrid</a>
-            <!-- ✏️ Add the new race here, and mark it class="active"
-                 on its own page only:
-                 <a href="[FILENAME].html" class="active">🏳️ [Race Name]</a> -->
           </div>
         </div>
       </li>
@@ -679,22 +789,27 @@ img { max-width: 100%; display: block; }
 
   <!-- ===== BLOG HERO ===== -->
   <div class="blog-hero">
+    <svg class="hero-track" viewBox="0 0 1024 461" preserveAspectRatio="xMidYMid meet" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false">
+      <!-- ✏️ Track outline. Paste the circuit path here (bacinger/f1-circuits, MIT License, credit it in this comment),
+           and set the viewBox to fit it. Stroke uses currentColor so CSS sets the colour. -->
+      <path vector-effect="non-scaling-stroke" d="M100,230 L924,230" />
+    </svg>
+
     <div class="blog-hero-inner">
       <a href="../index.html" class="blog-back">← Back to All Races</a>
-      <div class="blog-round reveal">Round [XX] · [Circuit Name] · [DATE]</div>
-      <h1 class="blog-title reveal reveal-delay-1">[RACE NAME] Grand Prix 2026</h1>
+      <div class="blog-round reveal">Round [X] · [Circuit], [City], [Country] · [DD Month 2026]</div>
+      <h1 class="blog-title reveal reveal-delay-1">[Race Name] Grand Prix 2026</h1>
 
       <p style="color: var(--muted); font-size: 0.95rem; margin-top: 1rem;">
-        [ONE-LINE RACE SUMMARY: who won, what defined the weekend, hint at the technical story.]
+        [Standfirst: one sentence that sets up the race's main story. Milla picks from the options in the Claude Doc.]
       </p>
 
       <div class="blog-meta reveal reveal-delay-2">
-        <!-- ✏️ Stage badge. Update the stage label as the project moves on. -->
-        <span class="apex-tip stage-badge" tabindex="0" role="button" aria-label="Stage [X] , [Stage Label]. What do project stages mean?">Stage [X] · [Stage Label]<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Project stages</span><span class="apex-tip-def">Apex is built in stages. Each one adds more technical depth to the race reports, so the analysis develops visibly across the season.</span><a class="apex-tip-link" href="../index.html#about">→ About the project</a></span></span>
-        <span>📅 [RACE DATE]</span>
-        <span>📍 [Circuit Name]</span>
-        <span>🏁 Round [XX] of 22</span>
-        <span>⚡ Sprint Weekend</span> <!-- ✏️ REMOVE this line if non-Sprint weekend -->
+        <!-- ✏️ Stage badge. Stage 4 label still to be confirmed by Milla. -->
+        <span class="apex-tip stage-badge" tabindex="0" role="button" aria-label="Stage 4, [Stage label]. What do project stages mean?">Stage 4 · [Stage label]<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Project stages</span><span class="apex-tip-def">Apex is built in stages. Each one adds more technical depth to the race reports, so the analysis develops visibly across the season.</span><a class="apex-tip-link" href="../index.html#about">→ About the project</a></span></span>
+        <span>📅 [DD Month 2026]</span>
+        <span>📍 [Circuit]</span>
+        <span>🏁 Round [X] of 22</span>
         <span>⏱️ [XX] min read</span>
         <span>✍️ Written by Milla</span>
       </div>
@@ -703,185 +818,142 @@ img { max-width: 100%; display: block; }
 
   <!-- ===== BLOG CONTENT ===== -->
   <article class="blog-content">
+    <!--
+      STAGE 4 WRITING RULES (on top of the Stage 3 rules)
+      · Length 30-45 minutes (about 6,000-9,000 words, read time = words / 200).
+        The extra length comes from the [STAGE 4 ▸ NEW] parts, never from padding.
+      · Hungary section order. No formulas or equations. Race Engineer's View in third person.
+      · No em dashes, semicolons or colons in body prose. Oxford comma. Corners as "Turn (number)".
+      · Full name on first mention, surname after.
+      · Term tooltips: first use of each term only, never inside quotes.
+      · People tooltips (People of Relevance): first mention of each person only, never inside quotes.
+        Drop the job title from the sentence (the tooltip has it) but keep the team name where it helps,
+        e.g. "McLaren's Andrea Stella said". Every role checked against a primary source.
+    -->
 
     <!-- ─────────────────────────────
-         [STAGE 3 ▸ NEW] · THE SHORT VERSION
-         Three or four sentences for a casual reader. Who won, the key
-         technical story, and one strategy takeaway. Write it LAST, once
-         the report is finished, so it reflects what you actually wrote.
+         [STAGE 3] · THE SHORT VERSION
          ───────────────────────────── -->
     <div class="short-version reveal">
       <span class="short-version-label">In short:</span>
       <p>
-        [3 to 4 sentences. Who won and how, the one technical story that defined
-        the weekend, and a single strategy takeaway. No fluff, same voice as the
-        rest of the report.]
+        [Three or four sentences: who won and by how much, the key moment, the key technical or strategy story, and one notable retirement or incident.]
       </p>
     </div>
 
 
     <!-- ─────────────────────────────────────────────
          SECTION 1 · RACE OVERVIEW
-         What happened, the storyline of the weekend.
          ───────────────────────────────────────────── -->
     <h2>Race Overview</h2>
     <p>
-      [Set the scene. Who won, the headline result, and the early-race storyline. SPLIT this paragraph if it covers multiple race beats, start chaos / mid-race incident / lead battle each get their own paragraph. Match Milla's style: direct, technical, no fluff.]
+      [Opening line (Milla's pick), then the result: winner, gap, podium, championship effect. Example of a person tooltip: <span class="apex-tip apex-person" tabindex="0" role="button">[Full Name]<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">[Full Name]</span><span class="apex-tip-role">[Team] · [Role]</span><span class="apex-tip-def">[One technical line on what the role does.]</span><a class="apex-tip-link" href="../apex-index.html#people-[team-slug]">→ People of Relevance</a></span></span> said "[quote]". Example of a term tooltip: the <span class="apex-tip" tabindex="0" role="button">[term]<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">[Term Name]</span><span class="apex-tip-def">[One-line definition, same wording as the Apex Index.]</span><a class="apex-tip-link" href="../apex-index.html#[term-anchor]">→ Apex Index</a></span></span> ...]
     </p>
     <p>
-      [Optional second paragraph: mid-race phase. Safety car periods, strategic pit moves, key incidents. Drop this paragraph if it doesn't apply.]
+      [The start and opening laps.]
     </p>
     <p>
-      [Optional third paragraph: the race result phase. Lead battles, final podium, anything that decided the win]
+      [The turning point of the race.]
     </p>
     <p>
-      [Optional final paragraph for Race Overview: anything unusual about this specific circuit — heat, humidity, low-grip surface, hard braking zones, layout quirks, weather. Drop if not applicable.]
+      [What happened next.]
+    </p>
+    <p>
+      [The final laps and the rest of the points.]
     </p>
 
 
-    <!-- ─────────────────────────────
-         [STAGE 3 ▸ NEW] · PRACTICE
-         What each session actually told the teams. Long-run pace, fuel loads,
-         setup directions tried, reliability scares, weather.
-         ✏️ SPRINT WEEKENDS only run FP1, so delete the FP2 and FP3 blocks.
-         ───────────────────────────── -->
+    <!-- ─────────────────────────────────────────────
+         SECTION 2 · PRACTICE
+         ───────────────────────────────────────────── -->
     <h2>Practice</h2>
 
     <h3>FP1</h3>
     <p>
-      [What the first session revealed. Who ran what programme, early setup
-      directions, any reliability problems. Tie it to the circuit's demands.]
+      [Fastest times, programmes, incidents, and what teams were testing.]
+    </p>
+    <p>
+      [A technical quote from FP1.]
     </p>
 
     <h3>FP2</h3>
     <p>
-      [The long-run session. Compare race pace on equal fuel where the data
-      allows, note degradation behaviour, and flag anyone who looked quick on
-      low fuel but struggled over a stint.]
+      [Fastest times, long runs, red flags.]
+    </p>
+    <p>
+      [Pirelli's Friday findings on the tyres.]
     </p>
 
     <h3>FP3</h3>
     <p>
-      [Final preparation. Qualifying simulations, track evolution since Friday,
-      last setup changes, and who looked ready for Q3.]
+      [Fastest times, final setup work, incidents.]
     </p>
 
 
     <!-- ─────────────────────────────────────────────
-         SECTION 2 · STARTING GRID & QUALIFYING
-         Saturday breakdown, surprises, who underperformed.
+         SECTION 3 · STARTING GRID & QUALIFYING
          ───────────────────────────────────────────── -->
-    <h2>Starting Grid & Qualifying</h2>
+    <h2>Starting Grid &amp; Qualifying</h2>
     <p>
-      [Pole sitter, front row, surprises, eliminations. Note any setup direction qualifying revealed (e.g. low-downforce gambles for long straights). Any DSQ or grid penalties belong here too.]
+      [Pole lap, gap to second, what made the difference.]
     </p>
-
-
-    <!-- ─────────────────────────────────────────────
-         SECTION 3 · SPRINT WEEKEND
-         Gold-accented box. Sprint Qualifying + Sprint Race + Top 8 grid.
-         ───────────────────────────────────────────── -->
-    <div class="sprint-box">
-      <div class="sprint-header">
-        <span class="sprint-badge">⚡ Sprint Weekend</span>
-        <h2 class="sprint-title">Sprint Race</h2>
-      </div>
-
-      <h3>Sprint Qualifying</h3>
-      <p>
-        [How the Friday Sprint Qualifying went. Pole, front row, eliminations, conditions.]
-      </p>
-
-      <h3>Sprint Race Breakdown</h3>
-      <p>
-        [What happened in the Sprint itself. Energy management is now a real Sprint factor with the 2026 PUs, comment on Overtake Mode usage, key overtakes, any incidents.]
-      </p>
-      <p>
-        [Optional second Sprint paragraph: peripheral incidents like reconnaissance-lap retirements, post-Sprint DSQs, pre-Sprint problems. Drop if not applicable.]
-      </p>
-
-      <h3>Sprint Result — Top 8</h3>
-      <!-- If any post-Sprint penalty changed positions, use the .position-note + .penalty-footnote pattern.
-           See Miami 2026 for a worked example (Antonelli demoted from P4 to P6 by track-limits penalty). -->
-      <!-- ✏️ Sprint points are 8-7-6-5-4-3-2-1 for P1 to P8. -->
-      <div class="driver-grid reveal">
-        <div class="driver-card">
-          <div class="driver-pos">P1</div>
-          <div class="driver-name">[Driver]</div>
-          <div class="driver-team">[Team]</div>
-          <div class="driver-result"><span class="driver-gap">WINNER</span><span class="driver-points">8 pts</span></div>
-        </div>
-        <div class="driver-card">
-          <div class="driver-pos">P2</div>
-          <div class="driver-name">[Driver]</div>
-          <div class="driver-team">[Team]</div>
-          <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">7 pts</span></div>
-        </div>
-        <div class="driver-card">
-          <div class="driver-pos">P3</div>
-          <div class="driver-name">[Driver]</div>
-          <div class="driver-team">[Team]</div>
-          <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">6 pts</span></div>
-        </div>
-        <div class="driver-card">
-          <div class="driver-pos">P4</div>
-          <div class="driver-name">[Driver]</div>
-          <div class="driver-team">[Team]</div>
-          <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">5 pts</span></div>
-        </div>
-        <div class="driver-card">
-          <div class="driver-pos">P5</div>
-          <div class="driver-name">[Driver]</div>
-          <div class="driver-team">[Team]</div>
-          <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">4 pts</span></div>
-        </div>
-        <div class="driver-card">
-          <div class="driver-pos">P6</div>
-          <div class="driver-name">[Driver]</div>
-          <div class="driver-team">[Team]</div>
-          <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">3 pts</span></div>
-        </div>
-        <div class="driver-card">
-          <div class="driver-pos">P7</div>
-          <div class="driver-name">[Driver]</div>
-          <div class="driver-team">[Team]</div>
-          <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">2 pts</span></div>
-        </div>
-        <div class="driver-card">
-          <div class="driver-pos">P8</div>
-          <div class="driver-name">[Driver]</div>
-          <div class="driver-team">[Team]</div>
-          <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">1 pt</span></div>
-        </div>
-      </div>
-      <!-- ✏️ If a Sprint penalty changed classification, add a footnote here:
-           <p class="penalty-footnote">* Post-Sprint penalty changed the classification. [Driver] received a [Xs] penalty for [reason], dropping him from P[X] on the road to P[Y].</p> -->
-    </div>
+    <figure class="chart-figure reveal" data-chart="pole-telemetry">
+      <img src="../images/[race]/qualifying-telemetry-[aaa]-[bbb].png" alt="Speed and throttle telemetry comparing [Driver] and [Driver] on their best qualifying laps" loading="lazy" width="1600" height="1000" />
+      <figcaption>[What the pole lap telemetry shows. Note the sampling rate.] <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+    <p>
+      [The rest of the top ten.]
+    </p>
+    <p>
+      [Q1 and Q2 eliminations.]
+    </p>
+    <p>
+      [Grid penalties, substitutes, pit lane starts.]
+    </p>
 
 
     <!-- ─────────────────────────────────────────────
          SECTION 4 · TECHNICAL BREAKDOWN
-         The meat of the post.
          ───────────────────────────────────────────── -->
     <h2>Technical Breakdown</h2>
     <p>
-      [Opening paragraph: the headline technical theme of the race. What did the circuit + 2026 regs expose this weekend?]
-    </p>
-    <p>
-      [Optional second paragraph: specific moments that illustrated the theme. Driver quotes from team radio, energy management mistakes, reliability incidents.]
+      [Intro: the headline technical theme of the weekend and what the circuit asks of the cars.]
     </p>
 
-    <!-- ✏️ REGULATION REFINEMENTS — only include this section if there's something new from the FIA
-         that affects this race. Otherwise DELETE this entire <h3> + <p> block.
-         See memory file "Pending Content Triggers" section for what's currently un-fired. -->
-    <h3>Regulation Refinements</h3>
+    <!-- [STAGE 4 ▸ NEW] TRACK ANALYSIS
+         ✏️ Facts from the FIA event notes / F1.com circuit guide. Full throttle % from the pole lap telemetry.
+         ✏️ Ratings from Pirelli's race preview infographic (1 to 5). Check the category names match that race's
+            infographic, and set the number of <i class="on"> pips to the rating. -->
+    <h3>Track Analysis</h3>
+    <div class="track-analysis reveal">
+      <div class="ta-facts">
+        <div><span class="ta-fact-value">[X.XXX] km</span><span class="ta-fact-label">Lap length</span></div>
+        <div><span class="ta-fact-value">[XX]</span><span class="ta-fact-label">Laps</span></div>
+        <div><span class="ta-fact-value">[XX]</span><span class="ta-fact-label">Corners</span></div>
+        <div><span class="ta-fact-value">[XXX.X] km</span><span class="ta-fact-label">Race distance</span></div>
+        <div><span class="ta-fact-value">[XX]%</span><span class="ta-fact-label">Lap at full throttle</span></div>
+        <div><span class="ta-fact-value">[XX] m</span><span class="ta-fact-label">Elevation change</span></div>
+      </div>
+      <div class="ta-ratings-title">Pirelli circuit ratings</div>
+      <ul class="ta-ratings">
+        <li><span>Traction</span><span class="ta-pips" aria-label="3 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+        <li><span>Braking</span><span class="ta-pips" aria-label="3 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+        <li><span>Lateral</span><span class="ta-pips" aria-label="3 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+        <li><span>Tyre stress</span><span class="ta-pips" aria-label="3 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+        <li><span>Asphalt grip</span><span class="ta-pips" aria-label="3 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+        <li><span>Asphalt abrasion</span><span class="ta-pips" aria-label="3 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+        <li><span>Track evolution</span><span class="ta-pips" aria-label="3 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+        <li><span>Downforce</span><span class="ta-pips" aria-label="3 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+      </ul>
+      <p class="ta-note">Ratings from Pirelli's [Race Name] Grand Prix preview, on a scale of 1 (low) to 5 (high).</p>
+    </div>
     <p>
-      [If the FIA has announced refinements that take effect at or affect this race, explain them here in 100-150 words. Tie them to specific moments in the race. If nothing new from FIA, delete this section.]
+      [Track character: what kind of circuit it is (street, permanent, mixed), its signature corners, where the time is made, and what that meant for setup and strategy this weekend.]
+    </p>
+    <p>
+      [How the ratings above showed up in the race, e.g. high tyre stress leading to graining, or heavy braking causing brake problems.]
     </p>
 
-    <!-- [STAGE 3 ▸ NEW] Compound choice. Which compounds Pirelli allocated and
-         WHY, tied to this circuit's demands. Keep the pills in compound order.
-         ✏️ Update the C numbers, Pirelli changes the allocation per race. -->
     <h3>Compound Choice</h3>
     <div class="compound-row">
       <span class="compound-pill compound-hard"><span class="compound-dot"></span>Hard C[X]</span>
@@ -889,266 +961,327 @@ img { max-width: 100%; display: block; }
       <span class="compound-pill compound-soft"><span class="compound-dot"></span>Soft C[X]</span>
     </div>
     <p>
-      [Why Pirelli picked this allocation for this circuit. Tie it to the track's
-      traction, braking and lateral loads, asphalt abrasion, and expected
-      degradation. Say what the choice was meant to encourage, for example a
-      genuine two-stop, and whether it worked out that way in the race.]
+      [Why Pirelli picked this allocation for this circuit.]
+    </p>
+    <p>
+      [Which compound turned out best and why.]
     </p>
 
     <h3>Tyre Strategy</h3>
     <p>
-      [Compound choices for the weekend, stint lengths, degradation behaviour. What did Pirelli's debrief say about this circuit? Cite specific compound names (C1-C5) and link to Pirelli's race debrief in Sources.]
+      [Starting tyres and the strategy split.]
     </p>
     <p>
-      [Optional second paragraph: standout tyre stories, extreme stint lengths, undercut/overcut moves, deg-driven incidents.]
+      [Pit stops: when, why, what they cost.]
+    </p>
+    <figure class="chart-figure reveal" data-chart="race-tyre-strategy">
+      <img src="../images/[race]/race-tyre-strategy.png" alt="Race tyre strategy for every driver, in finishing order" loading="lazy" width="1600" height="1000" />
+      <figcaption>[Caption: every stint, with pit stops as hollow dots.] <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+    <p>
+      [Pirelli's pre-race prediction against what happened.]
+    </p>
+    <p>
+      [Standout strategies: long stints, two-stoppers, gambles.]
     </p>
 
-    <h3>Aerodynamics & Setup</h3>
+    <h3>Aerodynamics &amp; Setup</h3>
     <p>
-      [Wing levels, active aero behaviour, ride height compromise. What setup trade-off did the circuit force this weekend?]
+      [Downforce level and setup trade-offs the circuit forced.]
     </p>
     <p>
-      [Optional second paragraph: a specific aero story from this race, active aero issues, in-washing bargeboards in action, wake effects in close racing, etc.]
+      [What the pole lap telemetry shows about the cars.]
+    </p>
+    <p>
+      [Setup quotes from engineers.]
+    </p>
+
+    <!-- [STAGE 4 ▸ NEW] UPGRADE BREAKDOWN
+         ✏️ From the FIA "Car Presentation Submissions" PDF for this race (cross-check with F1.com's upgrades article).
+            One row per team that brought parts. "Did it work?" must be backed by evidence (data or quotes), otherwise
+            write "Too early to tell". Teams with no new parts go in the sentence below the table. -->
+    <h3>Upgrade Breakdown</h3>
+    <p>
+      [Intro: how many teams brought new parts and the overall theme, e.g. low-drag wings for a power circuit.]
+    </p>
+    <div class="pace-table-wrapper">
+      <table class="pace-table upgrade-table">
+        <thead>
+          <tr>
+            <th>Team</th>
+            <th>New part</th>
+            <th>Why (FIA category)</th>
+            <th>Did it work?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>[Team]</td><td>[Part, e.g. rear wing]</td><td>[Circuit specific / Performance / Reliability]</td><td>[Evidence-based verdict]</td></tr>
+          <tr><td>[Team]</td><td>[Part]</td><td>[Category]</td><td>[Verdict]</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      [Teams with no new parts, and the most interesting upgrade explained in more detail.]
     </p>
 
 
     <!-- ─────────────────────────────────────────────
-         [STAGE 2 ▸ NEW] · SECTION 5 · PACE & PERFORMANCE
-         All numbers below verified from formula1.com (Race Result,
-         Fastest Laps, Pit Stop Summary). The story this table tells:
-         McLaren had the raw pace (Norris fastest lap), but Mercedes
-         won the strategy through the pit stops — Russell's lap 20
-         undercut attempt forced Antonelli's hand on lap 26, and
-         Antonelli's stop covered Norris a lap later.
+         SECTION 5 · PACE & PERFORMANCE
          ───────────────────────────────────────────── -->
     <h2>Pace &amp; Performance</h2>
     <p>
-      [INTRO PARAGRAPH: 2 to 3 sentences. Pick the angle the numbers tell, pure pace vs. strategy, undercut threats, fastest lap vs. winner, recovery drives, etc.]
+      [Intro: the angle the numbers tell.]
     </p>
-
     <div class="pace-table-wrapper">
       <table class="pace-table">
         <thead>
           <tr>
+            <th>Pos.</th>
             <th>Driver</th>
             <th>Fastest lap</th>
             <th>On lap</th>
-            <th>Pit stop (lap)</th>
-            <th>Stop time</th>
+            <th>Pit stops (lap)</th>
+            <th>Stop times</th>
             <th>Gap at flag</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td><strong>[Driver A]</strong> ([Team])</td><td>[Fastest lap]</td><td>[Lap #]</td><td>[Pit lap]</td><td>[Stop time]</td><td>[Gap or WINNER]</td></tr>
-          <tr><td><strong>[Driver B]</strong> ([Team])</td><td>[Fastest lap]</td><td>[Lap #]</td><td>[Pit lap]</td><td>[Stop time]</td><td>[Gap]</td></tr>
-          <tr><td><strong>[Driver C]</strong> ([Team])</td><td>[Fastest lap]</td><td>[Lap #]</td><td>[Pit lap]</td><td>[Stop time]</td><td>[Gap]</td></tr>
-          <tr><td><strong>[Driver D]</strong> ([Team])</td><td>[Fastest lap]</td><td>[Lap #]</td><td>[Pit lap]</td><td>[Stop time]</td><td>[Gap]</td></tr>
-          <!-- ✏️ Add more rows if useful, 4-5 drivers is the sweet spot. Pull verified values from F1.com Race Result + Fastest Laps + Pit Stop Summary. -->
+          <tr><td>P1</td><td><strong>[Surname]</strong> ([Team])</td><td>[X:XX.XXX]</td><td>[X]</td><td>[X]</td><td>[XX.XXX]s</td><td>WINNER</td></tr>
+          <tr><td>P2</td><td><strong>[Surname]</strong> ([Team])</td><td>[X:XX.XXX]</td><td>[X]</td><td>[X]</td><td>[XX.XXX]s</td><td>[+X.XXX]s</td></tr>
         </tbody>
       </table>
     </div>
-
     <p>
-      [INTERPRETATION PARAGRAPH: pick out 2 to 3 things the numbers reveal. Connect to specific moments in the race. Be opinionated.]
+      [Pace by phase of the race.]
+    </p>
+    <figure class="chart-figure reveal" data-chart="race-lap-times">
+      <img src="../images/[race]/race-lap-times.png" alt="Lap times for the top five" loading="lazy" width="1600" height="1000" />
+      <figcaption>[Caption: lap times, SC/VSC shaded.] <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+    <figure class="chart-figure reveal" data-chart="race-gap-to-leader">
+      <img src="../images/[race]/race-gap-to-leader.png" alt="Gap to the leader for the top five" loading="lazy" width="1600" height="1000" />
+      <figcaption>[Caption: gap to the leader each lap.] <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+    <p>
+      [What the lap and gap charts show.]
+    </p>
+    <p>
+      [Tyre management and race telemetry.]
+    </p>
+    <figure class="chart-figure reveal" data-chart="race-telemetry">
+      <img src="../images/[race]/race-telemetry.png" alt="Speed and throttle on the fastest race laps" loading="lazy" width="1600" height="1000" />
+      <figcaption>[Caption: fastest race laps compared.] <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+
+    <!-- [STAGE 4 ▸ NEW] EXTRA TELEMETRY COMPARISONS
+         ✏️ One or two extra comparisons, e.g. team-mates on their best laps, or two cars through one key
+            corner sequence (braking points show as the drop in speed). Each needs its own data-key and its
+            data under "extra" in the chart JSON. Delete any you don't use. -->
+    <p>
+      [Why this comparison matters, e.g. how the two team-mates found their lap time differently.]
+    </p>
+    <figure class="chart-figure reveal" data-chart="telemetry-compare" data-key="teammates">
+      <img src="../images/[race]/telemetry-[aaa]-[bbb].png" alt="Speed and throttle comparing [Driver] and [Driver]" loading="lazy" width="1600" height="1000" />
+      <figcaption>[Caption: what is compared, which laps, which tyres.] <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+    <p>
+      [What the comparison shows: braking points, minimum corner speeds, traction out of slow corners.]
     </p>
 
 
     <!-- ─────────────────────────────────────────────
-         [STAGE 2 ▸ NEW] · SECTION 6 · ENGINEERING QUESTION OF THE RACE
-         Pick ONE specific moment and dig into the "why".
-         This is the section that demonstrates genuine engineering thinking.
+         SECTION 6 · ENGINEERING QUESTION OF THE RACE
+         Plain words, no formulas. What is confirmed, then "My theory is".
          ───────────────────────────────────────────── -->
     <h2>Engineering Question of the Race</h2>
-    <h3>"[The specific engineering question. Pick ONE moment in the race and dig into it. Example: 'Why did [Team] pit [Driver] on Lap [X]?']"</h3>
+    <h3>"[The engineering question.]"</h3>
     <p>
-      [Set up the moment in 1 to 2 sentences so the reader knows what you're analysing.]
+      [Set up the question with facts and quotes.]
     </p>
     <p>
-      [The analysis. Walk through the trade-off as if you're on the pit wall: tyre age, undercut threat, traffic on out-lap, energy state, weather window, fuel load. Treat it like a real engineering decision with multiple variables.]
+      [Explain the engineering in plain words.]
     </p>
-    <!-- ✏️ CLOSING PARAGRAPH. Do NOT open it with a bold "Verdict:" label.
-         State the call plainly instead, e.g. "It was the wrong call." then why.
-         If the conclusion is a theory rather than a confirmed fact, hedge it in
-         first person ("my theory is that...") and say what IS confirmed. -->
+
+    <!-- [STAGE 4 ▸ NEW] COMPONENT DIAGRAM
+         ✏️ An ORIGINAL labelled drawing of the part the question is about (a simple side or top view, no team
+            logos, no copied team images). Draw the part with class="cd-part", then one callout per label:
+            a cd-dot on the part, a cd-line to the label, a cd-label and an optional cd-sub. -->
+    <figure class="component-figure reveal">
+      <svg viewBox="0 0 800 360" role="img" aria-label="[Labelled diagram of the component]">
+        <rect class="cd-part" x="240" y="120" width="320" height="120" rx="12" />
+        <circle class="cd-dot" cx="300" cy="150" r="5" />
+        <line class="cd-line" x1="300" y1="150" x2="140" y2="70" />
+        <text class="cd-label" x="40" y="62">[Label 1]</text>
+        <text class="cd-sub" x="40" y="84">[What it does]</text>
+        <circle class="cd-dot" cx="520" cy="210" r="5" />
+        <line class="cd-line" x1="520" y1="210" x2="660" y2="290" />
+        <text class="cd-label" x="600" y="312">[Label 2]</text>
+        <text class="cd-sub" x="600" y="334">[What it does]</text>
+      </svg>
+      <figcaption>[Caption: what the diagram shows. Simplified drawing by Milla, not to scale.]</figcaption>
+    </figure>
     <p>
-      [Land the answer. Say plainly whether it was the right call and what the
-      alternative would have produced. Keep it to the facts you can evidence.]
+      [What is confirmed from the data.]
+    </p>
+    <p>
+      [What else the data shows.]
+    </p>
+    <figure class="chart-figure reveal" data-chart="quali-telemetry">
+      <img src="../images/[race]/qualifying-telemetry-[aaa]-[bbb].png" alt="Speed and throttle comparing [Driver] and [Driver]" loading="lazy" width="1600" height="1000" />
+      <figcaption>[Caption for the EQ chart, if there is one. Delete if not.] <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+    <p>
+      My theory is [your theory]. [What the data cannot confirm.]
     </p>
 
 
     <!-- ─────────────────────────────────────────────
          SECTION 7 · KEY INSIGHT (HIGHLIGHT BOX)
-         One quote or one sentence that summarises the race.
          ───────────────────────────────────────────── -->
     <div class="highlight-box reveal">
       <p>
-        💡 [One driver/team radio quote OR one sharp engineering observation in your own voice. Use an en-dash before attribution, never an em-dash.]
+        💡 "[Short quote]" – [Name]. [Explanation.]
       </p>
     </div>
 
 
     <!-- ─────────────────────────────────────────────
          SECTION 8 · RACE RESULT — TOP 10
-         Standard P1–P10 grid.
          ───────────────────────────────────────────── -->
     <h2>Race Result — Top 10</h2>
-    <!-- Top 10 verified from formula1.com.
-         Position changes vs. on-road order are flagged with an asterisk per driver card,
-         with a footnote underneath the grid explaining the penalties. -->
-    <!-- ✏️ Points are the standard 2026 allocation, 25-18-15-12-10-8-6-4-2-1.
-         They are pre-filled, so only change one if a penalty moved a driver.
-         Gap is the time behind the winner from the F1.com race result, and P1
-         reads WINNER. For a lapped car use F1.com's wording, e.g. +1 lap. -->
     <div class="driver-grid reveal">
       <div class="driver-card">
         <div class="driver-pos">P1</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
         <div class="driver-result"><span class="driver-gap">WINNER</span><span class="driver-points">25 pts</span></div>
       </div>
       <div class="driver-card">
         <div class="driver-pos">P2</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
-        <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">18 pts</span></div>
+        <div class="driver-result"><span class="driver-gap">[+X.XXXs]</span><span class="driver-points">18 pts</span></div>
       </div>
       <div class="driver-card">
         <div class="driver-pos">P3</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
-        <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">15 pts</span></div>
+        <div class="driver-result"><span class="driver-gap">[+X.XXXs]</span><span class="driver-points">15 pts</span></div>
       </div>
       <div class="driver-card">
         <div class="driver-pos">P4</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
-        <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">12 pts</span></div>
+        <div class="driver-result"><span class="driver-gap">[+X.XXXs]</span><span class="driver-points">12 pts</span></div>
       </div>
       <div class="driver-card">
         <div class="driver-pos">P5</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
-        <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">10 pts</span></div>
+        <div class="driver-result"><span class="driver-gap">[+X.XXXs]</span><span class="driver-points">10 pts</span></div>
       </div>
       <div class="driver-card">
         <div class="driver-pos">P6</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
-        <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">8 pts</span></div>
+        <div class="driver-result"><span class="driver-gap">[+X.XXXs]</span><span class="driver-points">8 pts</span></div>
       </div>
       <div class="driver-card">
         <div class="driver-pos">P7</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
-        <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">6 pts</span></div>
+        <div class="driver-result"><span class="driver-gap">[+X.XXXs]</span><span class="driver-points">6 pts</span></div>
       </div>
       <div class="driver-card">
         <div class="driver-pos">P8</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
-        <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">4 pts</span></div>
+        <div class="driver-result"><span class="driver-gap">[+X.XXXs]</span><span class="driver-points">4 pts</span></div>
       </div>
       <div class="driver-card">
         <div class="driver-pos">P9</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
-        <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">2 pts</span></div>
+        <div class="driver-result"><span class="driver-gap">[+X.XXXs]</span><span class="driver-points">2 pts</span></div>
       </div>
       <div class="driver-card">
         <div class="driver-pos">P10</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
-        <div class="driver-result"><span class="driver-gap">[+0.000s]</span><span class="driver-points">1 pt</span></div>
+        <div class="driver-result"><span class="driver-gap">[+X.XXXs]</span><span class="driver-points">1 pt</span></div>
       </div>
     </div>
-    <!-- ✏️ If a post-race penalty changed the classification, add a
-         .position-note inside each affected card and a footnote below:
-         <div class="position-note">* Finished P7 on track. Promoted by [Driver]'s penalty.</div>
-         <p class="penalty-footnote">* Post-race penalty changed the classification.
-         [Driver] received a [Xs] penalty for [reason], dropping him from P[X] to P[Y].</p>
-         See miami.html for a worked example. -->
+    <p style="font-size: 0.8rem; color: var(--muted);">[Penalty footnote, or delete.]</p>
 
 
     <!-- ─────────────────────────────────────────────
          SECTION 9 · DNF / DNS
-         Add cards for any retirements or non-starters with reason.
          ───────────────────────────────────────────── -->
     <h2>DNF / DNS</h2>
-    <!-- ✏️ Add a card for each retirement. Use exact reasons from F1.com classification + race report.
-         Status options: DNF (Did Not Finish), DNS (Did Not Start), CL (Classified — finished too far back). -->
     <div class="driver-grid reveal">
       <div class="driver-card dnf-card">
         <div class="dnf-pos">DNF</div>
-        <div class="driver-name">[Driver]</div>
+        <div class="driver-name">[Driver Full Name]</div>
         <div class="driver-team">[Team]</div>
         <div class="dnf-reason">Retired lap [X], [reason]</div>
       </div>
-      <!-- Duplicate the block above for each retirement / non-starter -->
     </div>
 
 
-    <!-- ─────────────────────────────────────────────
-         SECTION 10 · KEY TAKEAWAYS
-         What we learned from this race.
-         ───────────────────────────────────────────── -->
-
     <!-- ─────────────────────────────
-         [STAGE 3 ▸ NEW] · DRIVER OF THE DAY
-         YOUR pick, not the official fan vote, and say so if they differ.
-         Justify it on what happened on track, not reputation. A recovery
-         drive, a stint nobody else managed, or a defensive job under pressure.
+         [STAGE 3] · DRIVER OF THE DAY
          ───────────────────────────── -->
     <div class="dotd-card reveal">
       <span class="dotd-label">⭐ Driver of the Day</span>
-      <div class="dotd-name">[Full Driver Name]</div>
+      <div class="dotd-name">[Driver Full Name]</div>
       <div class="dotd-team">[Team]</div>
       <p>
-        [Why they were the best on track. Be specific and use evidence, lap
-        numbers, stint lengths, gaps, positions gained. If your pick differs
-        from the official fan vote, say so and explain why.]
+        [Milla's pick and why, with the fan vote result at the end.]
       </p>
     </div>
 
     <h2>Key Takeaways</h2>
     <p>
-      [2 to 4 takeaways. Mix of championship implications and technical lessons. What did this race teach us about the 2026 era?]
+      [Championship takeaway.]
+    </p>
+    <p>
+      [Team takeaway.]
+    </p>
+    <p>
+      [Rest of the field.]
     </p>
 
 
     <!-- ─────────────────────────────────────────────
-         [STAGE 2 ▸ NEW] · SECTION 11 · RACE ENGINEER'S VIEW
-         Closing paragraph in your own voice: what you would have done.
-         This is the key recruiter-facing section. It signals you don't
-         just describe — you make calls.
+         SECTION 10 · RACE ENGINEER'S VIEW
+         Third person and observational, never "I would have...".
          ───────────────────────────────────────────── -->
     <div class="engineer-box">
       <span class="engineer-label">🎧 Race Engineer's View</span>
       <p>
-        [THIRD PERSON, observational. NOT "I would have...". Walk through one or
-        two specific technical stories from this race that are not already covered
-        elsewhere on the page, explain the cause, and land on a plain closing
-        observation. Be specific about lap, compound, energy mode and driver.
-        Phrases like "the stronger call was..." or "that decision was worth
-        overruling" carry the judgement without switching to first person.
-        Vary the opening and closing wording every race, no fixed formula.]
+        [The key pit wall decision and the options the engineers had.]
+      </p>
+      <p>
+        [A second decision or the opposite gamble.]
+      </p>
+      <p>
+        [The engineering area teams will study after this race.]
       </p>
     </div>
 
 
     <!-- ─────────────────────────────────────────────
-         SECTION 12 · LOOKING AHEAD
-         Bridge to the next race.
+         SECTION 11 · LOOKING AHEAD
          ───────────────────────────────────────────── -->
     <h2>Looking Ahead</h2>
     <p>
-      [Bridge to the next race. What does this race tell us heading into the next round? Setup carry-over, tyre learning, momentum shifts, championship picture, technical theme for next circuit.]
+      [Next round: name, circuit, date, laps, what kind of track it is.]
+    </p>
+    <p>
+      [Championship and team storylines into the next race.]
     </p>
 
     <!-- ===== SOURCES SECTION ===== -->
-    <!-- ✏️ Fill with PRIMARY sources only — never fabricate. F1.com data + Pirelli debrief
-         + a race report URL are the minimum. Add Regulations group if FIA changes are mentioned.
-         Add a Penalty Verification group if asterisks were applied. Add other groups for
-         race-specific topics (e.g. "Bearman 50G Crash" at Japan). -->
     <section class="sources-section reveal">
       <h2 class="sources-title">Sources</h2>
       <p class="sources-subtitle">Primary research used for this race report.</p>
@@ -1156,32 +1289,58 @@ img { max-width: 100%; display: block; }
       <div class="sources-group">
         <div class="sources-group-label">Official Race Data</div>
         <ul class="sources-list">
-          <li><a href="https://www.formula1.com/en/results/2026/races/[RACE-ID]/[country]/race-result" target="_blank" rel="noopener">Formula1.com — 2026 [Race Name] Race Result</a></li>
-          <li><a href="https://www.formula1.com/en/results/2026/races/[RACE-ID]/[country]/fastest-laps" target="_blank" rel="noopener">Formula1.com — Fastest Laps</a></li>
-          <li><a href="https://www.formula1.com/en/results/2026/races/[RACE-ID]/[country]/pit-stop-summary" target="_blank" rel="noopener">Formula1.com — Pit Stop Summary</a></li>
-          <!-- ✏️ For Sprint weekends, also add:
-               <li><a href="...sprint-results" target="_blank" rel="noopener">Formula1.com — Sprint Result</a></li>
-               <li><a href="...sprint-qualifying" target="_blank" rel="noopener">Formula1.com — Sprint Qualifying</a></li> -->
+          <li><a href="[URL]" target="_blank" rel="noopener">[Source — Title]</a></li>
+        </ul>
+      </div>
+
+      <div class="sources-group">
+        <div class="sources-group-label">Stewards&#39; Decisions</div>
+        <ul class="sources-list">
+          <li><a href="[URL]" target="_blank" rel="noopener">[Source — Title]</a></li>
+        </ul>
+      </div>
+
+      <div class="sources-group">
+        <div class="sources-group-label">Timing Data &amp; Charts</div>
+        <ul class="sources-list">
+          <li><a href="[URL]" target="_blank" rel="noopener">[Source — Title]</a></li>
         </ul>
       </div>
 
       <div class="sources-group">
         <div class="sources-group-label">Tyre Strategy</div>
         <ul class="sources-list">
-          <li><a href="https://press.pirelli.com/[slug]/" target="_blank" rel="noopener">Pirelli — Race Debrief: [Title] ([Date])</a></li>
+          <li><a href="[URL]" target="_blank" rel="noopener">[Source — Title]</a></li>
         </ul>
       </div>
 
       <div class="sources-group">
-        <div class="sources-group-label">Race Report &amp; Driver Quotes</div>
+        <div class="sources-group-label">Track Analysis</div>
         <ul class="sources-list">
-          <li><a href="https://www.formula1.com/en/latest/article/[slug]" target="_blank" rel="noopener">Formula1.com — 2026 [Race Name] Race Report and Highlights</a></li>
+          <li><a href="[URL]" target="_blank" rel="noopener">[Source — Title]</a></li>
         </ul>
       </div>
 
-      <!-- ✏️ Add additional .sources-group blocks below for race-specific topics:
-           Regulations (if FIA refinements mentioned), Post-Race Penalty Verification
-           (if penalty asterisks applied), or any specific incident article -->
+      <div class="sources-group">
+        <div class="sources-group-label">Upgrades</div>
+        <ul class="sources-list">
+          <li><a href="[URL]" target="_blank" rel="noopener">[Source — Title]</a></li>
+        </ul>
+      </div>
+
+      <div class="sources-group">
+        <div class="sources-group-label">Team &amp; Driver Quotes</div>
+        <ul class="sources-list">
+          <li><a href="[URL]" target="_blank" rel="noopener">[Source — Title]</a></li>
+        </ul>
+      </div>
+
+      <div class="sources-group">
+        <div class="sources-group-label">People of Relevance</div>
+        <ul class="sources-list">
+          <li><a href="[URL]" target="_blank" rel="noopener">[Source — Title]</a></li>
+        </ul>
+      </div>
     </section>
 
   </article>
@@ -1336,6 +1495,454 @@ img { max-width: 100%; display: block; }
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(null); });
       window.addEventListener('resize', function () { closeAll(null); });
     })();
+  </script>
+
+  <!-- ===== INTERACTIVE CHARTS (Stage 3, + telemetry-compare in Stage 4) =====
+       ✏️ Paste the race's chart-data.json between the tags below (one line).
+       Keys: drivers, laps, raceStints, telemetry, poleTelemetry, qualiTelemetry, extra. -->
+  <script type="application/json" id="apexChartData">{"drivers":{}}</script>
+  <script>
+/* Apex by Milla · interactive race charts (Stage 3, Silverstone onward)
+   Plain JS, no libraries. Each <figure class="chart-figure" data-chart="..."> gets an
+   interactive SVG built from the JSON in #apexChartData. If anything fails, the PNG stays. */
+(function () {
+  'use strict';
+  var dataEl = document.getElementById('apexChartData');
+  if (!dataEl) return;
+  var DATA;
+  try { DATA = JSON.parse(dataEl.textContent); } catch (e) { return; }
+
+  var NS = 'http://www.w3.org/2000/svg';
+  var INK = '#f0f0f0', MUTED = '#888888', GRID = '#2a2a2a', SURF = '#0a0a0a';
+  var COMPOUND = { Soft: '#E10600', Medium: '#F5C842', Hard: '#f0f0f0', Intermediate: '#43B02A', Wet: '#0067AD' };
+
+  function svgEl(tag, attrs, parent) {
+    var n = document.createElementNS(NS, tag);
+    for (var k in attrs) n.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(n);
+    return n;
+  }
+  function htmlEl(tag, cls, parent, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    if (parent) parent.appendChild(n);
+    return n;
+  }
+  function fmtLap(s) {
+    if (s == null) return '–';
+    var m = Math.floor(s / 60), r = s - m * 60;
+    return m + ':' + (r < 10 ? '0' : '') + r.toFixed(3);
+  }
+  function niceTicks(lo, hi, n) {
+    var span = hi - lo, step = Math.pow(10, Math.floor(Math.log10(span / n)));
+    var err = span / n / step;
+    if (err >= 7.5) step *= 10; else if (err >= 3.5) step *= 5; else if (err >= 1.5) step *= 2;
+    var out = [];
+    for (var v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* ---------- shared tooltip ---------- */
+  function makeTip(wrap) {
+    var tip = htmlEl('div', 'ichart-tip', wrap);
+    tip.setAttribute('role', 'status');
+    tip.hidden = true;
+    return {
+      show: function (title, rows, x, y) {
+        tip.textContent = '';
+        htmlEl('div', 'ichart-tip-title', tip, title);
+        rows.forEach(function (r) {
+          var row = htmlEl('div', 'ichart-tip-row', tip);
+          if (r.color) { var k = htmlEl('span', 'ichart-tip-key', row); k.style.background = r.color; }
+          htmlEl('strong', null, row, r.value);
+          htmlEl('span', 'ichart-tip-label', row, r.label);
+          if (r.note) htmlEl('span', 'ichart-tip-note', row, r.note);
+        });
+        tip.hidden = false;
+        var W = wrap.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
+        var left = x + 14; if (left + tw > W - 4) left = Math.max(4, x - tw - 14);
+        var top = Math.max(4, y - th / 2);
+        tip.style.left = left + 'px'; tip.style.top = top + 'px';
+      },
+      hide: function () { tip.hidden = true; }
+    };
+  }
+
+  function legend(wrap, items, shape) {
+    var lg = htmlEl('div', 'ichart-legend', wrap);
+    items.forEach(function (it) {
+      var s = htmlEl('span', 'ichart-legend-item', lg);
+      var k = htmlEl('span', 'ichart-legend-key ' + (shape || 'line'), s);
+      k.style.background = it.color;
+      htmlEl('span', null, s, it.label);
+    });
+    return lg;
+  }
+
+  function dataTable(wrap, caption, head, rows) {
+    var det = htmlEl('details', 'ichart-table', wrap);
+    htmlEl('summary', null, det, 'Show the data as a table');
+    var sc = htmlEl('div', 'ichart-table-scroll', det);
+    var t = htmlEl('table', null, sc);
+    htmlEl('caption', null, t, caption);
+    var tr = htmlEl('tr', null, htmlEl('thead', null, t));
+    head.forEach(function (h) { htmlEl('th', null, tr, h); });
+    var tb = htmlEl('tbody', null, t);
+    rows.forEach(function (r) { var row = htmlEl('tr', null, tb); r.forEach(function (c) { htmlEl('td', null, row, c); }); });
+  }
+
+  /* ---------- line chart with crosshair (laps, gap) ---------- */
+  function lineChart(wrap, opt) {
+    var holder = htmlEl('div', 'ichart-plot', wrap);
+    var tip = makeTip(holder);
+    var lgd = wrap.querySelector('.ichart-legend');
+    if (lgd && !lgd.querySelector('.ichart-pit-key') && opt.series.some(function (s) { return s.pts.some(function (p) { return p.x === 'Pit in'; }); })) {
+      var pk = htmlEl('span', 'ichart-legend-item ichart-pit-key', lgd);
+      htmlEl('span', null, pk).style.cssText = 'display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box;';
+      htmlEl('span', null, pk, 'Pit stop');
+    }
+    var svg;
+    function draw() {
+      if (svg) svg.remove();
+      var W = Math.max(300, holder.clientWidth), H = Math.round(Math.min(460, Math.max(260, W * 0.52)));
+      var m = { l: W < 500 ? 46 : 62, r: 12, t: 22, b: 34 };
+      svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: 'img', 'aria-label': opt.aria, tabindex: 0, class: 'ichart-svg' });
+      holder.insertBefore(svg, holder.firstChild);
+      var x0 = opt.xMin, x1 = opt.xMax, y0 = opt.yMin, y1 = opt.yMax;
+      var X = function (v) { return m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r); };
+      var Y = opt.invert
+        ? function (v) { return m.t + (v - y0) / (y1 - y0) * (H - m.t - m.b); }
+        : function (v) { return H - m.b - (v - y0) / (y1 - y0) * (H - m.t - m.b); };
+      (opt.bands || []).forEach(function (b) {
+        svgEl('rect', { x: X(b[0] - 0.5), y: m.t, width: X(b[1] + 0.5) - X(b[0] - 0.5), height: H - m.t - m.b, fill: INK, 'fill-opacity': 0.07 }, svg);
+        var t = svgEl('text', { x: (X(b[0] - 0.5) + X(b[1] + 0.5)) / 2, y: m.t - 7, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); t.textContent = b[2];
+      });
+      niceTicks(y0, y1, 5).forEach(function (v) {
+        svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: GRID, 'stroke-width': 1 }, svg);
+        var t = svgEl('text', { x: m.l - 8, y: Y(v) + 4, 'text-anchor': 'end', class: 'ichart-axis' }, svg); t.textContent = opt.yFmt(v);
+      });
+      niceTicks(x0, x1, W < 500 ? 5 : 10).forEach(function (v) {
+        var t = svgEl('text', { x: X(v), y: H - m.b + 18, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); t.textContent = v;
+      });
+      var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); xl.textContent = opt.xLabel;
+      opt.series.forEach(function (s) {
+        var d = '', pen = false;
+        s.pts.forEach(function (p) {
+          var v = opt.val(p);
+          if (v == null) { pen = false; return; }
+          var vy = Math.max(Math.min(v, Math.max(y0, y1)), Math.min(y0, y1));
+          d += (pen ? 'L' : 'M') + X(p.l).toFixed(1) + ',' + Y(vy).toFixed(1); pen = true;
+        });
+        svgEl('path', { d: d, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, svg);
+        /* pit stop marker: a hollow dot where the line breaks for a stop (added 2026-11-29) */
+        var pv = function (q) { var v = opt.val(q); return v == null ? null : Math.max(Math.min(v, Math.max(y0, y1)), Math.min(y0, y1)); };
+        s.pts.forEach(function (p, k) {
+          if (p.x !== 'Pit in') return;
+          var a = null, b = null, j;
+          for (j = k; j >= 0; j--) { if (pv(s.pts[j]) != null) { a = s.pts[j]; break; } }
+          for (j = k + 1; j < s.pts.length; j++) { if (pv(s.pts[j]) != null) { b = s.pts[j]; break; } }
+          if (!a && !b) return;
+          var xm = p.l + 0.5, ym = a && b ? pv(a) + (pv(b) - pv(a)) * (xm - a.l) / (b.l - a.l) : pv(a || b);
+          svgEl('circle', { cx: X(xm).toFixed(1), cy: Y(ym).toFixed(1), r: 4, fill: SURF, stroke: s.color, 'stroke-width': 2, class: 'ichart-pit' }, svg);
+        });
+      });
+      var cross = svgEl('line', { y1: m.t, y2: H - m.b, stroke: MUTED, 'stroke-width': 1, 'stroke-dasharray': '3 3', visibility: 'hidden' }, svg);
+      var dots = opt.series.map(function (s) { return svgEl('circle', { r: 4.5, fill: s.color, stroke: SURF, 'stroke-width': 2, visibility: 'hidden' }, svg); });
+      var hit = svgEl('rect', { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: 'transparent' }, svg);
+      var cur = null;
+      function at(lap) {
+        lap = Math.max(x0, Math.min(x1, Math.round(lap))); cur = lap;
+        cross.setAttribute('x1', X(lap)); cross.setAttribute('x2', X(lap)); cross.setAttribute('visibility', 'visible');
+        var rows = [], ys = [];
+        opt.series.forEach(function (s, i) {
+          var p = s.pts.filter(function (q) { return q.l === lap; })[0];
+          var v = p ? opt.val(p) : null;
+          if (v != null && v >= Math.min(y0, y1) && v <= Math.max(y0, y1)) {
+            dots[i].setAttribute('cx', X(lap)); dots[i].setAttribute('cy', Y(v)); dots[i].setAttribute('visibility', 'visible'); ys.push(Y(v));
+          } else dots[i].setAttribute('visibility', 'hidden');
+          rows.push(opt.row(s, p));
+        });
+        rows.sort(opt.sort || function () { return 0; });
+        var y = ys.length ? ys.reduce(function (a, b) { return a + b; }, 0) / ys.length : H / 2;
+        tip.show(opt.title(lap), rows, X(lap), y);
+      }
+      function off() { cross.setAttribute('visibility', 'hidden'); dots.forEach(function (d) { d.setAttribute('visibility', 'hidden'); }); tip.hide(); }
+      function fromEvent(e) {
+        var r = svg.getBoundingClientRect();
+        var px = (e.clientX - r.left) * (W / r.width);
+        return x0 + (px - m.l) / (W - m.l - m.r) * (x1 - x0);
+      }
+      hit.addEventListener('pointermove', function (e) { at(fromEvent(e)); });
+      hit.addEventListener('pointerdown', function (e) { at(fromEvent(e)); });
+      hit.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') off(); });
+      svg.addEventListener('focus', function () { at(cur == null ? x0 + 1 : cur); });
+      svg.addEventListener('blur', off);
+      svg.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault(); at((cur == null ? x0 : cur) + (e.key === 'ArrowRight' ? 1 : -1));
+        } else if (e.key === 'Escape') off();
+      });
+    }
+    draw();
+    return draw;
+  }
+
+  /* ---------- tyre stint chart ---------- */
+  function stintChart(wrap, data, label) {
+    var holder = htmlEl('div', 'ichart-plot', wrap);
+    var tip = makeTip(holder);
+    var svg;
+    function draw() {
+      if (svg) svg.remove();
+      var W = Math.max(300, holder.clientWidth), rowH = W < 500 ? 18 : 22;
+      var m = { l: W < 500 ? 70 : 92, r: 10, t: 6, b: 34 };
+      var rows = data.rows, H = m.t + m.b + rows.length * rowH;
+      svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: 'img', 'aria-label': label, class: 'ichart-svg' });
+      holder.insertBefore(svg, holder.firstChild);
+      var X = function (v) { return m.l + v / data.total * (W - m.l - m.r); };
+      niceTicks(0, data.total, W < 500 ? 5 : 10).forEach(function (v) {
+        svgEl('line', { x1: X(v), x2: X(v), y1: m.t, y2: H - m.b, stroke: GRID, 'stroke-width': 1 }, svg);
+        var t = svgEl('text', { x: X(v), y: H - m.b + 16, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); t.textContent = v;
+      });
+      var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); xl.textContent = 'Lap';
+      rows.forEach(function (r, i) {
+        var y = m.t + i * rowH;
+        var t = svgEl('text', { x: m.l - 8, y: y + rowH / 2 + 4, 'text-anchor': 'end', class: 'ichart-row-label' }, svg);
+        t.textContent = r.id + '  ' + r.pos;
+        r.stints.forEach(function (s, j) {
+          var x = X(s.a - 1) + 1, w = Math.max(2, X(s.b) - X(s.a - 1) - 2);
+          var g = svgEl('g', { tabindex: 0, class: 'ichart-seg', role: 'button' }, svg);
+          var col = COMPOUND[s.c] || MUTED;
+          svgEl('rect', { x: x, y: y + 3, width: w, height: rowH - 6, rx: 3, fill: col }, g);
+          var n = s.b - s.a + 1;
+          if (w > 22) {
+            var lt = svgEl('text', { x: x + w / 2, y: y + rowH / 2 + 4, 'text-anchor': 'middle', class: 'ichart-seg-label', fill: (s.c === 'Soft' ? INK : SURF) }, g);
+            lt.textContent = n;
+          }
+          var pit = r.pits.filter(function (p) { return p.lap === s.b; })[0];
+          var info = [
+            { value: s.c, label: 'compound', color: col },
+            { value: 'Laps ' + s.a + '–' + s.b, label: '(' + n + (n === 1 ? ' lap)' : ' laps)') },
+            { value: s.age === 0 ? 'New set' : s.age + ' laps old', label: 'when fitted' }
+          ];
+          if (pit && j < r.stints.length - 1) info.push({ value: pit.lane.toFixed(3) + 's', label: 'pit lane time, Lap ' + pit.lap });
+          function show(px, py) { tip.show(r.id + (r.dnf ? ' (DNF)' : '') + ' · Stint ' + s.n, info, px, py); }
+          g.addEventListener('pointermove', function (e) { var b = svg.getBoundingClientRect(); show(e.clientX - b.left, e.clientY - b.top); });
+          g.addEventListener('pointerdown', function (e) { var b = svg.getBoundingClientRect(); show(e.clientX - b.left, e.clientY - b.top); });
+          g.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') tip.hide(); });
+          g.addEventListener('focus', function () { var b = svg.getBoundingClientRect(); var sx = b.width / W; show((x + w / 2) * sx, (y + rowH / 2) * sx); });
+          g.addEventListener('blur', function () { tip.hide(); });
+        });
+      });
+    }
+    draw();
+    return draw;
+  }
+
+  /* ---------- telemetry (speed + throttle, shared crosshair) ---------- */
+  function telemetryChart(wrap, T) {
+    var holder = htmlEl('div', 'ichart-plot', wrap);
+    var tip = makeTip(holder);
+    var svg;
+    var maxD = Math.max.apply(null, T.series.map(function (s) { var a = T.data[s.id].d; return a[a.length - 1]; }));
+    function nearest(arr, v) {
+      var lo = 0, hi = arr.length - 1;
+      while (hi - lo > 1) { var mid = (lo + hi) >> 1; if (arr[mid] < v) lo = mid; else hi = mid; }
+      return (v - arr[lo] < arr[hi] - v) ? lo : hi;
+    }
+    function draw() {
+      if (svg) svg.remove();
+      var W = Math.max(300, holder.clientWidth), H = Math.round(Math.min(520, Math.max(320, W * 0.6)));
+      var m = { l: W < 500 ? 42 : 56, r: 12, t: 10, b: 34 }, gap = 26;
+      var hTop = (H - m.t - m.b - gap) * 0.68, hBot = H - m.t - m.b - gap - hTop;
+      svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: 'img', 'aria-label': 'Speed and throttle telemetry for ' + T.series.map(function (q) { return q.id; }).join(' and ') + ' on their ' + (T.what || 'fastest race laps'), tabindex: 0, class: 'ichart-svg' });
+      holder.insertBefore(svg, holder.firstChild);
+      var X = function (v) { return m.l + v / maxD * (W - m.l - m.r); };
+      var sMin = 60, sMax = 330;
+      var YS = function (v) { return m.t + hTop - (v - sMin) / (sMax - sMin) * hTop; };
+      var bTop = m.t + hTop + gap;
+      var YT = function (v) { return bTop + hBot - v / 100 * hBot; };
+      [100, 150, 200, 250, 300].forEach(function (v) {
+        svgEl('line', { x1: m.l, x2: W - m.r, y1: YS(v), y2: YS(v), stroke: GRID }, svg);
+        var t = svgEl('text', { x: m.l - 6, y: YS(v) + 4, 'text-anchor': 'end', class: 'ichart-axis' }, svg); t.textContent = v;
+      });
+      [0, 50, 100].forEach(function (v) {
+        svgEl('line', { x1: m.l, x2: W - m.r, y1: YT(v), y2: YT(v), stroke: GRID }, svg);
+        var t = svgEl('text', { x: m.l - 6, y: YT(v) + 4, 'text-anchor': 'end', class: 'ichart-axis' }, svg); t.textContent = v + '%';
+      });
+      var a1 = svgEl('text', { x: m.l, y: m.t + 10, class: 'ichart-axis', 'text-anchor': 'start', dx: 6 }, svg); a1.textContent = 'Speed (km/h)';
+      var a2 = svgEl('text', { x: m.l, y: bTop - 6, class: 'ichart-axis', dx: 6 }, svg); a2.textContent = 'Throttle';
+      niceTicks(0, maxD, W < 500 ? 4 : 8).forEach(function (v) {
+        var t = svgEl('text', { x: X(v), y: H - m.b + 16, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); t.textContent = v;
+      });
+      var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); xl.textContent = 'Distance (m)';
+      T.series.forEach(function (s) {
+        var D = T.data[s.id], d1 = '', d2 = '';
+        D.d.forEach(function (dv, i) {
+          d1 += (i ? 'L' : 'M') + X(dv).toFixed(1) + ',' + YS(D.s[i]).toFixed(1);
+          d2 += (i ? 'L' : 'M') + X(dv).toFixed(1) + ',' + YT(D.th[i]).toFixed(1);
+        });
+        svgEl('path', { d: d1, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round' }, svg);
+        svgEl('path', { d: d2, fill: 'none', stroke: s.color, 'stroke-width': 1.6, 'stroke-linejoin': 'round' }, svg);
+      });
+      var cross = svgEl('line', { y1: m.t, y2: H - m.b, stroke: MUTED, 'stroke-dasharray': '3 3', visibility: 'hidden' }, svg);
+      var dots = T.series.map(function (s) { return svgEl('circle', { r: 4.5, fill: s.color, stroke: SURF, 'stroke-width': 2, visibility: 'hidden' }, svg); });
+      var hit = svgEl('rect', { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: 'transparent' }, svg);
+      var cur = null;
+      function at(dist) {
+        dist = Math.max(0, Math.min(maxD, dist)); cur = dist;
+        cross.setAttribute('x1', X(dist)); cross.setAttribute('x2', X(dist)); cross.setAttribute('visibility', 'visible');
+        var rows = [], sp = [];
+        T.series.forEach(function (s, i) {
+          var D = T.data[s.id], k = nearest(D.d, dist);
+          sp.push(D.s[k]);
+          dots[i].setAttribute('cx', X(D.d[k])); dots[i].setAttribute('cy', YS(D.s[k])); dots[i].setAttribute('visibility', 'visible');
+          rows.push({ color: s.color, value: D.s[k] + ' km/h', label: s.id, note: 'throttle ' + D.th[k] + '%' + (D.g[k] ? ', gear ' + D.g[k] : '') });
+        });
+        var diff = sp[0] - sp[1];
+        rows.push({ value: (diff > 0 ? '+' : '') + diff + ' km/h', label: T.series[0].id + ' vs ' + T.series[1].id });
+        tip.show('Around ' + Math.round(dist / 10) * 10 + ' m into the lap', rows, X(dist), m.t + hTop / 2);
+      }
+      function off() { cross.setAttribute('visibility', 'hidden'); dots.forEach(function (d) { d.setAttribute('visibility', 'hidden'); }); tip.hide(); }
+      function fromEvent(e) { var r = svg.getBoundingClientRect(); return ((e.clientX - r.left) * (W / r.width) - m.l) / (W - m.l - m.r) * maxD; }
+      hit.addEventListener('pointermove', function (e) { at(fromEvent(e)); });
+      hit.addEventListener('pointerdown', function (e) { at(fromEvent(e)); });
+      hit.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') off(); });
+      svg.addEventListener('focus', function () { at(cur == null ? 0 : cur); });
+      svg.addEventListener('blur', off);
+      svg.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); at((cur || 0) + (e.key === 'ArrowRight' ? 50 : -50)); }
+        else if (e.key === 'Escape') off();
+      });
+    }
+    draw();
+    return draw;
+  }
+
+  /* ---------- build each figure ---------- */
+  var L = DATA.laps;
+  function lapRow(s, p) {
+    if (!p) return { color: s.color, value: '–', label: s.id };
+    var tyre = p.c ? p.c + ', ' + ageTxt(p.a) : '';
+    return { color: s.color, value: fmtLap(p.t), label: s.id, note: p.x ? p.x + (tyre ? ' · ' + tyre : '') : tyre, sortv: p.x ? 9e9 : p.t };
+  }
+  function ageTxt(a) { return a === 0 ? 'new set' : a === 1 ? '1 lap old' : a + ' laps old'; }
+  function bandAt(lap) { for (var i = 0; i < L.bands.length; i++) if (lap >= L.bands[i][0] && lap <= L.bands[i][1]) return ' · ' + L.bands[i][2]; return ''; }
+  /* Gap axis sized to this race's largest gap (rounded up to the next 5s) */
+  function gapMax() { var m = 0; L.series.forEach(function (s) { s.pts.forEach(function (p) { if (p.g != null && p.g > m) m = p.g; }); }); return Math.max(10, Math.ceil((m + 1) / 5) * 5); }
+  var builders = {
+    'race-lap-times': function (wrap) {
+      legend(wrap, L.series.map(function (s) { return { color: s.color, label: s.id }; }));
+      var clean = [];
+      L.series.forEach(function (s) { s.pts.forEach(function (p) { if (!p.x && p.t != null) clean.push(p.t); }); });
+      var lo = Math.min.apply(null, clean) - 0.4, hi = Math.max.apply(null, clean) + 0.4;
+      var redraw = lineChart(wrap, {
+        aria: 'Lap times for the top five finishers, with pit, Safety Car and VSC laps removed',
+        series: L.series, xMin: 1, xMax: L.total, yMin: lo, yMax: hi, xLabel: 'Lap',
+        yFmt: function (v) { return fmtLap(v).replace(/(\.\d)\d\d$/, '$1'); }, bands: L.bands,
+        val: function (p) { return p.x ? null : p.t; },
+        title: function (lap) { return 'Lap ' + lap + bandAt(lap); },
+        row: lapRow, sort: function (a, b) { return (a.sortv || 9e9) - (b.sortv || 9e9); }
+      });
+      var rows = [];
+      for (var l = 1; l <= L.total; l++) rows.push([String(l)].concat(L.series.map(function (s) {
+        var p = s.pts.filter(function (q) { return q.l === l; })[0];
+        return p ? fmtLap(p.t) + (p.x ? ' (' + p.x + ')' : '') : '–';
+      })));
+      dataTable(wrap, 'Lap times by lap, top five finishers', ['Lap'].concat(L.series.map(function (s) { return s.id; })), rows);
+      return redraw;
+    },
+    'race-gap-to-leader': function (wrap) {
+      legend(wrap, L.series.map(function (s) { return { color: s.color, label: s.id }; }));
+      var redraw = lineChart(wrap, {
+        aria: 'Gap to the race leader at the end of each lap for the top five finishers',
+        series: L.series, xMin: 1, xMax: L.total, yMin: -1, yMax: gapMax(), invert: true, xLabel: 'Lap',
+        yFmt: function (v) { return v + 's'; }, bands: L.bands,
+        val: function (p) { return p.g; },
+        title: function (lap) { return 'Lap ' + lap + bandAt(lap) + ' · leader ' + (L.leaders[lap] || '–'); },
+        row: function (s, p) {
+          var g = p && p.g != null ? (p.g === 0 ? 'Leading' : '+' + p.g.toFixed(1) + 's') : '–';
+          return { color: s.color, value: g, label: s.id, note: (p && p.x === 'Pit in' ? 'Pit stop, ' : '') + (p && p.c ? p.c + ', ' + ageTxt(p.a) : ''), sortv: p && p.g != null ? p.g : 9e9 };
+        },
+        sort: function (a, b) { return a.sortv - b.sortv; }
+      });
+      var rows = [];
+      for (var l = 1; l <= L.total; l++) rows.push([String(l), L.leaders[l] || '–'].concat(L.series.map(function (s) {
+        var p = s.pts.filter(function (q) { return q.l === l; })[0];
+        return p && p.g != null ? p.g.toFixed(1) : '–';
+      })));
+      dataTable(wrap, 'Gap to the leader in seconds at the end of each lap', ['Lap', 'Leader'].concat(L.series.map(function (s) { return s.id; })), rows);
+      return redraw;
+    },
+    'race-tyre-strategy': function (wrap) { return stints(wrap, DATA.raceStints, 'Race tyre strategy for every driver, in finishing order'); },
+    'sprint-tyre-strategy': function (wrap) { return stints(wrap, DATA.sprintStints, 'Sprint tyre strategy for every driver, in finishing order'); },
+    'race-telemetry': function (wrap) { return telBuild(wrap, DATA.telemetry, function (s) { return s.id + ' · ' + s.time + ' on Lap ' + s.lap + ' (' + s.tyre + ')'; }); },
+    'pole-telemetry': function (wrap) {
+      if (!DATA.poleTelemetry) throw new Error('no pole telemetry');
+      return telBuild(wrap, DATA.poleTelemetry, function (s) { return s.id + ' · ' + s.time + ' (' + s.tyre + ')'; });
+    },
+    /* [STAGE 4 ▸ NEW] any extra speed/throttle comparison. Use
+       <figure class="chart-figure" data-chart="telemetry-compare" data-key="teammates">
+       and put the data under "extra": {"teammates": {...same shape as telemetry...}} */
+    'telemetry-compare': function (wrap, fig) {
+      var key = fig.getAttribute('data-key');
+      var T = DATA.extra && DATA.extra[key];
+      if (!T) throw new Error('no extra telemetry for ' + key);
+      return telBuild(wrap, T, function (s) { return s.id + ' · ' + s.time + (s.lap ? ' on Lap ' + s.lap : '') + ' (' + s.tyre + ')'; });
+    },
+    'quali-telemetry': function (wrap) {
+      if (!DATA.qualiTelemetry) throw new Error('no qualifying telemetry yet');
+      return telBuild(wrap, DATA.qualiTelemetry, function (s) { return s.id + ' · ' + s.time + ' (' + s.tyre + ')'; });
+    }
+  };
+  function telBuild(wrap, T, lbl) {
+    {
+      legend(wrap, T.series.map(function (s) { return { color: s.color, label: lbl(s) }; }));
+      var redraw = telemetryChart(wrap, T);
+      var A = T.data[T.series[0].id], rows = [];
+      for (var i = 0; i < A.d.length; i += 4) rows.push([String(A.d[i])].concat(T.series.map(function (s) {
+        var D = T.data[s.id], lo = 0, best = 0, bd = 1e9;
+        for (var k = 0; k < D.d.length; k++) { var dd = Math.abs(D.d[k] - A.d[i]); if (dd < bd) { bd = dd; best = k; } }
+        return D.s[best] + ' km/h, ' + D.th[best] + '%';
+      })));
+      dataTable(wrap, 'Speed and throttle every few metres (sampled about four times a second)', ['Distance (m)'].concat(T.series.map(function (s) { return s.id; })), rows);
+      return redraw;
+    }
+  }
+  function stints(wrap, D, label) {
+    var used = {};
+    D.rows.forEach(function (r) { r.stints.forEach(function (s) { used[s.c] = 1; }); });
+    legend(wrap, ['Soft', 'Medium', 'Hard', 'Intermediate', 'Wet'].filter(function (c) { return used[c]; }).map(function (c) { return { color: COMPOUND[c], label: c }; }), 'box');
+    var redraw = stintChart(wrap, D, label);
+    dataTable(wrap, label, ['Driver', 'Result', 'Stints (compound, laps)', 'Pit stops (lap, pit lane time)'], D.rows.map(function (r) {
+      return [r.id, r.pos,
+        r.stints.map(function (s) { return s.c + ' ' + s.a + '–' + s.b; }).join(', '),
+        r.pits.map(function (p) { return 'Lap ' + p.lap + ', ' + p.lane.toFixed(3) + 's'; }).join('; ') || '–'];
+    }));
+    return redraw;
+  }
+
+  document.querySelectorAll('figure.chart-figure[data-chart]').forEach(function (fig) {
+    var build = builders[fig.getAttribute('data-chart')];
+    if (!build) return;
+    try {
+      var wrap = document.createElement('div');
+      wrap.className = 'ichart';
+      fig.insertBefore(wrap, fig.querySelector('figcaption'));
+      var redraw = build(wrap, fig);
+      fig.classList.add('is-live');
+      var lastW = wrap.clientWidth;
+      if (window.ResizeObserver) new ResizeObserver(function () {
+        if (Math.abs(wrap.clientWidth - lastW) > 4) { lastW = wrap.clientWidth; redraw(); }
+      }).observe(wrap);
+    } catch (e) { if (wrap && wrap.parentNode) wrap.remove(); fig.classList.remove('is-live'); }
+  });
+  document.addEventListener('pointerdown', function (e) {
+    if (!e.target.closest || !e.target.closest('.ichart-plot')) document.querySelectorAll('.ichart-tip').forEach(function (t) { t.hidden = true; });
+  });
+})();
+
   </script>
   <script>
     /* Reading tracker (Stage 3): remembers how far this visitor has read this report,
