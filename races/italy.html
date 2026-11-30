@@ -1,0 +1,1874 @@
+<!DOCTYPE html>
+<!--
+  ITALY · ROUND 13 · FIFTH STAGE 3 REPORT · signature colour #4CBB17 (Verde Prato), track tint #8AD368
+  Built from a copy of netherlands.html on 2026-11-29, Sprint parts removed. Normal weekend, FP1, FP2, and FP3.
+
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║   APEX BY MILLA — RACE REPORT TEMPLATE                           ║
+  ║                                                                  ║
+  ║   HOW TO USE:                                                    ║
+  ║   1. Make a copy of this file and rename it to the race          ║
+  ║      (e.g. canada.html, monaco.html).                            ║
+  ║   2. Find every [SQUARE BRACKET] placeholder and replace it      ║
+  ║      with the real info.                                         ║
+  ║   3. Pick a signature race colour and update the two CSS spots   ║
+  ║      flagged with /* SIGNATURE COLOUR */ (see memory for         ║
+  ║      country-by-country palette).                                ║
+  ║   4. Update the navbar in this file AND in all other race        ║
+  ║      pages to add a link to this new race.                       ║
+  ║   5. Update index.html: navbar, about-stat counter, season       ║
+  ║      progress (counter + bar width), race cards grid, footer.    ║
+  ║   6. Update the new-blog-banner in index.html: href, date, text. ║
+  ║                                                                  ║
+  ║   STAGE 2 SECTIONS INCLUDED:                                     ║
+  ║     • Pace & Performance Comparison (with mobile-responsive      ║
+  ║       table wrapper)                                             ║
+  ║     • Engineering Question of the Race                           ║
+  ║     • Race Engineer's View                                       ║
+  ║     • Regulation Refinements (only mention if there's something  ║
+  ║       new from FIA, remove or skip otherwise)                    ║
+  ║                                                                  ║
+  ║   STAGE 3 SECTIONS INCLUDED (Silverstone, Round 09, onwards):    ║
+  ║     • The short version (TL;DR box at the top, write it LAST)    ║
+  ║     • Practice: FP1, FP2 and FP3 recaps                          ║
+  ║       (sprint weekends run FP1 only, delete the other two)       ║
+  ║     • Compound Choice, with Pirelli-coloured compound pills      ║
+  ║     • Driver of the Day, your own pick with the reasoning        ║
+  ║     • Points and gap columns on both result grids                ║
+  ║     • Stage badge with an explanatory hover tooltip              ║
+  ║                                                                  ║
+  ║   ALSO INCLUDED:                                                 ║
+  ║     • Sprint Box (gold-accented) — remove for non-Sprint races   ║
+  ║     • Post-race penalty asterisk CSS — apply if penalties        ║
+  ║       changed the on-road order                                  ║
+  ║     • Sources section at the bottom — fill with primary sources  ║
+  ║     • Independence/non-affiliation disclaimer in footer          ║
+  ║                                                                  ║
+  ║   RULES (from memory — these MUST be followed):                  ║
+  ║                                                                  ║
+  ║   NAMES — the surname-only rule:                                 ║
+  ║     • First mention of a driver in PROSE uses the full name.     ║
+  ║       Every mention after that is surname only.                  ║
+  ║       e.g. "Charles Leclerc seized the lead" ... later ...       ║
+  ║            "Leclerc was forced to defend"                        ║
+  ║     • EXCEPTION 1: pull-quote and highlight-box attributions     ║
+  ║       always keep the FULL name, even late in the report.        ║
+  ║     • EXCEPTION 2: lists of drivers keep everyone's full name,   ║
+  ║       even if one of them was already mentioned.                 ║
+  ║     • EXCEPTION 3: "Kimi" is fine as a first-name reference      ║
+  ║       for Antonelli.                                             ║
+  ║     • NEVER apply this inside result cards, DNF cards, pace      ║
+  ║       tables, or the words of a verbatim quote. Those follow     ║
+  ║       the official classification.                               ║
+  ║                                                                  ║
+  ║   PUNCTUATION:                                                   ║
+  ║     • NO em dashes in prose. Use a comma, or rewrite.            ║
+  ║       Em dashes are allowed ONLY in: title and meta tags,        ║
+  ║       section headings (Race Result — Top 10), aria-labels,      ║
+  ║       and source link text.                                      ║
+  ║     • En dashes are allowed in ONE place only: directly          ║
+  ║       before a quote attribution in the highlight box.           ║
+  ║       Never mid-sentence. Use a comma there instead.             ║
+  ║     • NO semicolons in prose. Split the sentence, or use         ║
+  ║       "and" / "which".                                           ║
+  ║     • Avoid colons in prose, DNF reason cards included.          ║
+  ║       DNF format is "Retired lap 6, start contact".              ║
+  ║     • Oxford comma in every list of three or more.               ║
+  ║                                                                  ║
+  ║   TERMINOLOGY:                                                   ║
+  ║     • Corners are ALWAYS "Turn 4", never a proper name.          ║
+  ║       Only exception is a globally famous nickname stated        ║
+  ║       with the number ("the Wall of Champions at Turn 14").      ║
+  ║     • Tyre compounds are capitalised: Hard, Medium, Soft,        ║
+  ║       with codes C1 to C5. Descriptive adjectives stay           ║
+  ║       lower case ("the softer tyre").                            ║
+  ║                                                                  ║
+  ║   VOICE:                                                         ║
+  ║     • Preserve Milla's writing exactly. Only fix typos.          ║
+  ║     • Race Engineer's View is THIRD PERSON and observational,    ║
+  ║       never "I would have...". See the section note below.       ║
+  ║     • Flag unconfirmed theories in first person instead          ║
+  ║       ("my theory is that...") and say what IS confirmed.        ║
+  ║     • Technical sections carry no literary flourish at all.      ║
+  ║       Race Overview and Looking Ahead may open with one.         ║
+  ║     • Split long paragraphs at natural beat breaks.              ║
+  ║     • Verify all race data and engineering claims against        ║
+  ║       primary sources (F1.com, FIA, Pirelli) before writing.     ║
+  ║     • Never describe the site as a "fan" project.                ║
+  ╚══════════════════════════════════════════════════════════════════╝
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Italian GP Technical Analysis — Apex by Milla</title>
+  <meta name="description" content="Technical analysis of the 2026 Italian Grand Prix, where Antonelli won from 19th on the grid after a Lap 2 red flag, a VSC pit stop, and a Lap 50 pass on Russell." />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="article" />
+  <meta property="og:url"         content="https://apexbymilla.com/races/italy.html" />
+  <meta property="og:title"       content="2026 Italian GP Technical Analysis — Apex by Milla" />
+  <meta property="og:description" content="Technical analysis of the 2026 Italian Grand Prix, where Antonelli won from 19th on the grid after a Lap 2 red flag, a VSC pit stop, and a Lap 50 pass on Russell." />
+  <meta property="og:image"       content="https://apexbymilla.com/social-share.png" />
+  <meta property="article:published_time" content="2026-09-06" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:site"        content="@apexbymilla" />
+  <meta name="twitter:title"       content="2026 Italian GP Technical Analysis — Apex by Milla" />
+  <meta name="twitter:description" content="Technical analysis of the 2026 Italian Grand Prix, where Antonelli won from 19th on the grid after a Lap 2 red flag, a VSC pit stop, and a Lap 50 pass on Russell." />
+  <meta name="twitter:image"       content="https://apexbymilla.com/social-share.png" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://apexbymilla.com/races/italy.html" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "2026 Italian GP Technical Analysis",
+    "description": "Technical analysis of the 2026 Italian Grand Prix, where Antonelli won from 19th on the grid after a Lap 2 red flag, a VSC pit stop, and a Lap 50 pass on Russell.",
+    "author": { "@type": "Person", "name": "Milla", "url": "https://apexbymilla.com" },
+    "publisher": { "@type": "Organization", "name": "Apex by Milla", "url": "https://apexbymilla.com" },
+    "datePublished": "2026-09-06",
+    "url": "https://apexbymilla.com/races/italy.html",
+    "mainEntityOfPage": "https://apexbymilla.com/races/italy.html"
+  }
+  </script>
+
+  <style>
+/* ================================================
+   APEX BY MILLA — Global Stylesheet (inline)
+   ================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Bebas+Neue&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --red:       #E10600;
+  --red-dark:  #b00400;
+  --black:     #0a0a0a;
+  --dark:      #111111;
+  --card:      #181818;
+  --border:    #2a2a2a;
+  --text:      #f0f0f0;
+  --muted:     #888888;
+  --white:     #ffffff;
+  --gold:      #F5C842;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--black);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dark); }
+::-webkit-scrollbar-thumb { background: #4CBB17; border-radius: 3px; } /* SIGNATURE COLOUR: Italy, Verde Prato */
+
+/* ---------- Navigation ---------- */
+.navbar {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(10,10,10,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2rem;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px;
+}
+.nav-logo { display: flex; align-items: center; flex-shrink: 0; }
+.nav-links { display: flex; align-items: center; gap: 0.25rem; list-style: none; }
+.nav-links a {
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+  padding: 0.45rem 0.85rem; border-radius: 4px;
+  transition: color 0.2s, background 0.2s; white-space: nowrap;
+}
+.nav-links a:hover, .nav-links a.active { color: var(--white); background: var(--border); }
+.nav-links a.race-link { color: var(--text); }
+.nav-links a.race-link:hover { color: var(--red); background: rgba(225,6,0,0.1); }
+.nav-links a.race-link.active { color: var(--red); background: rgba(225,6,0,0.1); }
+
+.hamburger {
+  display: none; flex-direction: column; gap: 5px; cursor: pointer;
+  background: none; border: none; padding: 4px;
+}
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; transition: all 0.3s; }
+
+/* ---------- Races dropdown ---------- */
+/* Replaces the long per-race link list so the navbar still fits as the
+   season grows. Desktop opens on hover, mobile and keyboard open on click. */
+.nav-races { position: relative; }
+.nav-races-toggle {
+  font-family: inherit; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--text);
+  background: none; border: none; cursor: pointer;
+  padding: 0.45rem 0.85rem; border-radius: 4px;
+  display: flex; align-items: center; gap: 0.35rem; white-space: nowrap;
+  transition: color 0.2s, background 0.2s;
+}
+.nav-races-toggle:hover,
+.nav-races.current > .nav-races-toggle,
+.nav-races.open > .nav-races-toggle { color: var(--red); background: rgba(225,6,0,0.1); }
+.nav-races-toggle .nav-chev { font-size: 0.6rem; line-height: 1; transition: transform 0.2s; }
+.nav-races.open .nav-chev { transform: rotate(180deg); }
+.nav-races-panel {
+  position: absolute; top: calc(100% + 0.45rem); left: 0;
+  background: var(--dark); border: 1px solid var(--border); border-radius: 6px;
+  padding: 0.6rem; box-shadow: 0 14px 34px rgba(0,0,0,0.6);
+  display: none; z-index: 120;
+}
+.nav-races.open > .nav-races-panel { display: block; }
+/* Desktop: line the panel up with the right-hand end of the navbar links so the
+   wider three-column panel opens towards the page instead of off the screen (2026-11-29). */
+@media (min-width: 769px) {
+  .nav-links { position: relative; }
+  .nav-links .nav-races { position: static; }
+  .nav-links .nav-races-panel { left: auto; right: 0; max-width: calc(100vw - 2rem); }
+}
+/* Invisible bridge over the gap between the button and the panel, so the
+   mouse never leaves the dropdown on its way down to a race. */
+.nav-races-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -0.6rem; height: 0.6rem; }
+/* ✏️ Switched to repeat(3 at 12 races (Netherlands, 2026-11-29). Go to repeat(4 at about 20 so the panel
+   stays short rather than tall. */
+.nav-races-grid { display: grid; grid-template-columns: repeat(3, auto); gap: 0.1rem; }
+.nav-races-panel a {
+  display: block; white-space: nowrap; padding: 0.5rem 0.75rem; border-radius: 4px;
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+  color: var(--text); transition: color 0.2s, background 0.2s;
+}
+.nav-races-panel a:hover,
+.nav-races-panel a.active { color: var(--red); background: rgba(225,6,0,0.1); }
+@media (max-width: 768px) {
+  .nav-races-toggle { width: 100%; justify-content: space-between; padding: 0.7rem 1rem; font-size: 0.85rem; }
+  .nav-races-panel {
+    position: static; border: none; background: none; box-shadow: none;
+    padding: 0 0 0.3rem 0.6rem;
+  }
+  .nav-races-grid { grid-template-columns: 1fr; }
+  .nav-races-panel a { padding: 0.55rem 1rem; font-size: 0.85rem; }
+}
+
+/* ---------- Blog Hero ---------- */
+.blog-hero {
+  background: var(--dark);
+  border-bottom: 1px solid var(--border);
+  border-top: 3px solid #4CBB17; /* SIGNATURE COLOUR: Italy, Verde Prato */
+  padding: 5rem 2rem 3rem;
+  position: relative;
+}
+.blog-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 220px;
+  background: radial-gradient(ellipse 60% 100% at 90% 0%, rgba(76,187,23,0.26) 0%, transparent 70%); /* SIGNATURE COLOUR: #4CBB17 as rgb */
+  pointer-events: none;
+}
+.blog-hero-inner { max-width: 800px; margin: 0 auto; position: relative; }
+/* Monza track outline, decorative, lies across the whole hero behind the text.
+   preserveAspectRatio meet scales it to fit, so no edge is ever cut off. */
+.hero-track {
+  position: absolute;
+  top: 1.25rem;
+  bottom: 1.25rem;
+  left: 2rem;
+  right: 2rem;
+  width: calc(100% - 4rem);
+  height: calc(100% - 2.5rem);
+  stroke-width: 7px;
+  color: #8AD368; /* brighter tint of #4CBB17 so it shows on the dark background */
+  opacity: 0.16;
+  pointer-events: none;
+}
+@media (max-width: 768px) { .hero-track { stroke-width: 5px; opacity: 0.12; left: 1rem; right: 1rem; width: calc(100% - 2rem); } }
+.blog-back {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 2rem; transition: color 0.2s;
+}
+.blog-back:hover { color: var(--text); }
+.blog-round {
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--red); margin-bottom: 0.8rem;
+}
+.blog-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  letter-spacing: 0.03em; color: var(--white); line-height: 1; margin-bottom: 1rem;
+}
+.blog-meta {
+  display: flex; gap: 1.5rem; flex-wrap: wrap;
+  font-size: 0.8rem; color: var(--muted);
+  margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border);
+}
+.blog-meta span { display: flex; align-items: center; gap: 0.4rem; }
+
+/* ---------- Apex tooltip (shared engine) ---------- */
+/* Drives the stage badge now and the glossary terms later. Any element with
+   class="apex-tip" holding an .apex-tip-box child works, no extra JS needed. */
+.apex-tip { position: relative; cursor: help; }
+.apex-tip:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.apex-tip-box {
+  position: absolute; top: calc(100% + 0.55rem); left: 0;
+  width: max-content; max-width: 260px;
+  background: var(--dark); border: 1px solid var(--border); border-radius: 6px;
+  padding: 0.7rem 0.85rem; box-shadow: 0 14px 34px rgba(0,0,0,0.6);
+  display: none; z-index: 130;
+  text-align: left; white-space: normal;
+  font-weight: 400; letter-spacing: 0; text-transform: none;
+}
+.apex-tip.open > .apex-tip-box { display: block; }
+/* Invisible bridge over the gap between the term and the box, so moving the
+   mouse down onto the box (and its Apex Index link) does not close it */
+.apex-tip-box::before { content: ""; position: absolute; left: 0; right: 0; top: -0.7rem; height: 0.7rem; }
+.apex-tip.tip-up > .apex-tip-box { top: auto; bottom: calc(100% + 0.55rem); }
+.apex-tip.tip-up > .apex-tip-box::before { top: auto; bottom: -0.7rem; }
+/* flipped when the box would run off the right edge */
+.apex-tip.tip-flip > .apex-tip-box { left: auto; right: 0; }
+.apex-tip-term {
+  display: block; color: var(--red);
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; margin-bottom: 0.3rem;
+}
+.apex-tip-def { display: block; color: var(--text); font-size: 0.8rem; line-height: 1.5; }
+.apex-tip-link {
+  display: inline-block; margin-top: 0.5rem;
+  color: var(--muted); font-size: 0.72rem; font-weight: 600; transition: color 0.2s;
+}
+.apex-tip-link:hover { color: var(--red); }
+/* .blog-meta span sets display:flex on every span inside it, so the tooltip
+   parts need winning back explicitly. */
+.blog-meta .apex-tip-box { display: none; }
+.blog-meta .apex-tip.open > .apex-tip-box { display: block; }
+.blog-meta .apex-tip-term, .blog-meta .apex-tip-def { display: block; }
+.blog-meta .apex-tip-link { display: inline-block; }
+/* Stage badge, moved out of an inline style so the tooltip can anchor to it */
+.stage-badge {
+  background: rgba(225,6,0,0.12); color: var(--red);
+  font-weight: 700; font-size: 0.72rem; letter-spacing: 0.06em;
+  text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 4px;
+}
+@media (max-width: 480px) { .apex-tip-box { max-width: 78vw; } }
+
+/* ---------- Blog Content ---------- */
+.blog-content { max-width: 800px; margin: 0 auto; padding: 4rem 2rem 6rem; }
+.blog-content h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem; letter-spacing: 0.04em; color: var(--white);
+  margin-top: 2.5rem; margin-bottom: 1rem;
+  padding-bottom: 0.5rem; border-bottom: 2px solid var(--red); display: inline-block;
+}
+.blog-content h3 {
+  font-size: 1.1rem; font-weight: 600; color: var(--text);
+  margin-top: 2rem; margin-bottom: 0.75rem;
+}
+.blog-content p { color: #b0b0b0; margin-bottom: 1.2rem; font-size: 0.97rem; }
+.blog-content strong { color: var(--text); font-weight: 600; }
+
+.highlight-box {
+  background: rgba(225,6,0,0.08);
+  border-left: 3px solid var(--red);
+  padding: 1.2rem 1.5rem; border-radius: 0 4px 4px 0;
+  margin: 2rem 0;
+}
+.highlight-box p { margin: 0; color: var(--text); font-style: italic; }
+
+/* ---------- Driver / DNF Cards ---------- */
+.driver-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem; margin: 1.5rem 0;
+}
+.driver-card { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 1rem; }
+.driver-pos { font-family: 'Bebas Neue', sans-serif; font-size: 2rem; color: var(--red); line-height: 1; }
+.driver-name { font-weight: 600; font-size: 0.9rem; color: var(--text); margin-top: 0.25rem; }
+.driver-team { font-size: 0.78rem; color: var(--muted); }
+
+/* ---------- Result card points and gap (Stage 3) ---------- */
+.driver-result {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem;
+  margin-top: 0.6rem; padding-top: 0.5rem; border-top: 1px solid var(--border);
+}
+.driver-gap { font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.driver-points { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; color: var(--red); white-space: nowrap; }
+/* Sprint cards borrow the gold accent so the two grids read differently */
+.sprint-box .driver-points { color: var(--gold); }
+.dnf-card .driver-result { display: none; }
+
+.dnf-card { border-color: #333333; opacity: 0.75; }
+.dnf-pos { font-family: 'Bebas Neue', sans-serif; font-size: 1.4rem; color: var(--muted) !important; line-height: 1; }
+.dnf-reason { font-size: 0.72rem; color: var(--muted); margin-top: 0.3rem; font-style: italic; }
+
+/* Penalty / position-change note under driver cards */
+.position-note {
+  font-size: 0.7rem;
+  color: var(--gold);
+  margin-top: 0.4rem;
+  font-style: italic;
+  line-height: 1.3;
+}
+.penalty-footnote {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 1rem;
+  padding-left: 0.8rem;
+  border-left: 2px solid var(--gold);
+}
+
+/* ---------- Sprint Weekend ---------- */
+.sprint-box {
+  background: rgba(255, 180, 0, 0.05);
+  border: 1px solid rgba(255, 180, 0, 0.25);
+  border-radius: 6px;
+  padding: 1.8rem;
+  margin: 2.5rem 0;
+}
+.sprint-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
+.sprint-badge {
+  background: rgba(255, 180, 0, 0.15);
+  border: 1px solid rgba(255, 180, 0, 0.4);
+  color: #f0b400;
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; padding: 0.3rem 0.75rem; border-radius: 2px; white-space: nowrap;
+}
+.sprint-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem; letter-spacing: 0.04em; color: var(--white);
+  border-bottom: 2px solid #f0b400 !important;
+  display: inline-block; padding-bottom: 0.3rem; margin: 0 !important;
+}
+.sprint-box h3 { font-size: 1rem; font-weight: 600; color: var(--text); margin-top: 1.5rem; margin-bottom: 0.6rem; }
+.sprint-box p { color: #b0b0b0; font-size: 0.97rem; margin-bottom: 1rem; }
+
+/* ---------- Stage 2 Pace Table ---------- */
+.pace-table-wrapper {
+  margin: 1.2rem 0 2rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+.pace-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 0.9rem;
+}
+.pace-table th, .pace-table td {
+  padding: 0.7rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.pace-table th {
+  background: rgba(225,6,0,0.08);
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.pace-table tr:last-child td { border-bottom: none; }
+.pace-table td { color: #b0b0b0; }
+.pace-table td strong { color: var(--text); }
+
+/* ---------- Engineer's View Box ---------- */
+.engineer-box {
+  background: rgba(0, 120, 200, 0.06);
+  border-left: 3px solid #2898d8;
+  padding: 1.2rem 1.5rem;
+  border-radius: 0 4px 4px 0;
+  margin: 2rem 0;
+}
+.engineer-box .engineer-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #2898d8;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+.engineer-box p { margin: 0; color: var(--text); }
+
+/* ---------- Stage 3: the short version (TL;DR) ---------- */
+.short-version {
+  background: var(--card); border: 1px solid var(--border);
+  border-left: 3px solid var(--red); border-radius: 0 6px 6px 0;
+  padding: 1.3rem 1.6rem; margin: 0 0 2.5rem;
+}
+.short-version-label {
+  font-family: 'Bebas Neue', sans-serif; font-size: 1.1rem;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--red);
+  display: block; margin-bottom: 0.4rem;
+}
+.short-version p { margin: 0; color: var(--text); font-size: 0.95rem; }
+
+/* ---------- Stage 3: compound choice pills ---------- */
+.compound-row { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.9rem 0 1.3rem; }
+.compound-pill {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+  padding: 0.35rem 0.9rem; font-size: 0.78rem; font-weight: 600; color: var(--text);
+}
+.compound-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+/* Pirelli colours: Hard white, Medium yellow, Soft red */
+.compound-hard   .compound-dot { background: #f0f0f0; }
+.compound-medium .compound-dot { background: #F5C842; }
+.compound-soft   .compound-dot { background: #E10600; }
+
+/* ---------- Stage 3: Driver of the Day ---------- */
+.dotd-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 6px;
+  padding: 1.5rem 1.6rem; margin: 2rem 0; position: relative; overflow: hidden;
+}
+.dotd-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--red), transparent 70%);
+}
+.dotd-label {
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--red); display: block; margin-bottom: 0.7rem;
+}
+.dotd-name {
+  font-family: 'Bebas Neue', sans-serif; font-size: 2rem; letter-spacing: 0.03em;
+  color: var(--white); line-height: 1; margin-bottom: 0.15rem;
+}
+.dotd-team { font-size: 0.8rem; color: var(--muted); margin-bottom: 1rem; }
+.dotd-card p { margin: 0; color: #b0b0b0; font-size: 0.95rem; }
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 2.5rem 2rem; text-align: center;
+  color: var(--muted); font-size: 0.8rem;
+  border-top: 1px solid var(--border);
+}
+.footer span { color: var(--red); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; position: fixed; top: 64px; left: 0; right: 0;
+    background: var(--dark); border-bottom: 1px solid var(--border);
+    flex-direction: column; align-items: stretch; padding: 1rem; gap: 0.25rem;
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 0.7rem 1rem; font-size: 0.85rem; }
+  .hamburger { display: flex; }
+  .blog-hero { padding: 3.5rem 1.5rem 2rem; }
+  .blog-meta { gap: 0.8rem; font-size: 0.75rem; }
+  .blog-content { padding: 2.5rem 1.5rem 4rem; }
+  .blog-content h2 { font-size: 1.4rem; }
+  .driver-grid { grid-template-columns: 1fr; }
+  .pace-table { font-size: 0.82rem; }
+  .pace-table th, .pace-table td { padding: 0.55rem 0.7rem; }
+}
+
+/* ---------- Sources Section ---------- */
+.sources-section {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.sources-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+}
+.sources-subtitle {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.02em;
+}
+.sources-group { margin-bottom: 1.4rem; }
+.sources-group-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 0.5rem;
+}
+.sources-list { list-style: none; padding: 0; margin: 0; }
+.sources-list li {
+  font-size: 0.84rem;
+  color: #b0b0b0;
+  margin-bottom: 0.45rem;
+  line-height: 1.55;
+}
+.sources-list a {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--border);
+  transition: color 0.2s, border-color 0.2s;
+}
+.sources-list a:hover {
+  color: var(--red);
+  border-bottom-color: var(--red);
+}
+
+/* ---------- Scroll Animations ---------- */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.65s ease, transform 0.65s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+
+/* Stage 3 charts and inline glossary terms (added for Silverstone) */
+.chart-figure { margin: 2rem 0; }
+.chart-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 6px; }
+.chart-figure figcaption { color: var(--muted); font-size: 0.8rem; margin-top: 0.6rem; line-height: 1.5; }
+.blog-content p .apex-tip { border-bottom: 1px dotted var(--muted); white-space: nowrap; } /* a term never splits across two lines, so its box always sits right under it */
+
+/* Interactive charts (Stage 3). The PNG stays as the fallback if the script cannot run. */
+.chart-figure.is-live > img { display: none; }
+.chart-figure:not(.is-live) .ichart-hint { display: none; }
+.ichart-legend { display: flex; flex-wrap: wrap; gap: 0.35rem 1.1rem; font-size: 0.8rem; color: var(--text); margin-bottom: 0.6rem; }
+.ichart-legend-item { display: inline-flex; align-items: center; gap: 0.45rem; }
+.ichart-legend-key { display: inline-block; flex-shrink: 0; }
+.ichart-legend-key.line { width: 16px; height: 3px; border-radius: 2px; }
+.ichart-legend-key.box { width: 11px; height: 11px; border-radius: 3px; }
+.ichart-plot { position: relative; background: var(--black, #0a0a0a); border: 1px solid var(--border); border-radius: 6px; padding: 10px 6px 2px; }
+.ichart-svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+.ichart-svg:focus { outline: none; }
+.ichart-svg:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.ichart-axis { fill: var(--muted); font-size: 11px; font-family: 'Inter', sans-serif; }
+.ichart-row-label { fill: var(--text); font-size: 11px; font-family: 'Inter', sans-serif; }
+.ichart-seg-label { font-size: 10px; font-weight: 700; font-family: 'Inter', sans-serif; pointer-events: none; }
+.ichart-seg { cursor: pointer; outline: none; }
+.ichart-seg:hover rect, .ichart-seg:focus rect { stroke: #ffffff; stroke-width: 1.5; }
+.ichart-tip { position: absolute; z-index: 5; pointer-events: none; min-width: 160px; background: var(--dark); border: 1px solid var(--border); border-radius: 6px; padding: 0.55rem 0.7rem; font-size: 0.78rem; line-height: 1.5; box-shadow: 0 10px 28px rgba(0,0,0,0.55); }
+.ichart-tip[hidden] { display: none; }
+.ichart-tip-title { color: var(--muted); font-size: 0.72rem; margin-bottom: 0.25rem; }
+.ichart-tip-row { display: flex; align-items: center; gap: 0.45rem; white-space: nowrap; }
+.ichart-tip-row strong { color: var(--text); font-weight: 600; }
+.ichart-tip-label { color: #b0b0b0; }
+.ichart-tip-note { color: var(--muted); font-size: 0.72rem; }
+.ichart-tip-key { display: inline-block; width: 12px; height: 3px; border-radius: 2px; flex-shrink: 0; }
+.ichart-table { margin-top: 0.6rem; }
+.ichart-table summary { color: var(--muted); font-size: 0.8rem; cursor: pointer; }
+.ichart-table-scroll { max-height: 320px; overflow: auto; margin-top: 0.5rem; border: 1px solid var(--border); border-radius: 6px; }
+.ichart-table table { width: 100%; border-collapse: collapse; font-size: 0.75rem; }
+.ichart-table caption { text-align: left; color: var(--muted); padding: 0.4rem 0.6rem; }
+.ichart-table th, .ichart-table td { padding: 0.3rem 0.6rem; border-top: 1px solid var(--border); text-align: left; white-space: nowrap; color: #b0b0b0; }
+.ichart-table th { color: var(--text); position: sticky; top: 0; background: var(--dark); }
+</style>
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-tab.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../favicon.png" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <style>
+    /* Reading progress bar: sits under the navbar in this race's signature colour, visible throughout */
+    .reading-progress {
+      position: fixed; top: 64px; left: 0; height: 3px; width: 0;
+      background: #4CBB17; z-index: 90; /* SIGNATURE COLOUR */
+      transition: width 0.08s linear; will-change: width; pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar">
+    <a href="../index.html" class="nav-logo" aria-label="Apex by Milla — Home">
+      <img src="../logo.png" alt="Apex by Milla" style="height:48px;width:auto;">
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+
+      <!-- ── RACES DROPDOWN ── Add a new <li> inside .nav-races-grid for
+           every new race. Nothing else in the navbar needs to change. -->
+      <li class="nav-races current">
+        <button type="button" class="nav-races-toggle" aria-expanded="false" aria-haspopup="true">
+          Races <span class="nav-chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="nav-races-panel">
+          <div class="nav-races-grid">
+            <a href="australia.html">🇦🇺 Australia</a>
+            <a href="china.html">🇨🇳 China</a>
+            <a href="japan.html">🇯🇵 Japan</a>
+            <a href="miami.html">🇺🇸 Miami</a>
+            <a href="canada.html">🇨🇦 Canada</a>
+            <a href="monaco.html">🇲🇨 Monaco</a>
+            <a href="barcelona.html">🇪🇸 Barcelona</a>
+            <a href="austria.html">🇦🇹 Austria</a>
+            <a href="silverstone.html">🇬🇧 Silverstone</a>
+            <a href="belgium.html">🇧🇪 Belgium</a>
+            <a href="hungary.html">🇭🇺 Hungary</a>
+            <a href="netherlands.html">🇳🇱 Netherlands</a>
+            <a href="italy.html" class="active">🇮🇹 Italy</a>
+          </div>
+        </div>
+      </li>
+      <!-- ── END RACES ── -->
+
+      <li><a href="../apex-index.html">The Apex Index</a></li>
+      <li><a href="../index.html#about">About</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== BLOG HERO ===== -->
+  <div class="blog-hero">
+    <svg class="hero-track" viewBox="0 0 1024 423" preserveAspectRatio="xMidYMid meet" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false">
+      <!-- Autodromo Nazionale Monza outline (5,793 m Grand Prix layout), rotated 60 degrees so it sits as wide as the shape allows.
+           Geometry from bacinger/f1-circuits (it-1922), Copyright (c) 2019-2025 Tomislav Bacinger, MIT License,
+           https://github.com/bacinger/f1-circuits . Stroke uses currentColor so CSS sets the colour. -->
+      <path vector-effect="non-scaling-stroke" d="M278.9,188.5 L440.7,112.7 L508.8,81.3 L511.8,80.5 L514.4,81.5 L516.1,83.6 L517.4,86.6 L518.7,89.4 L520.4,91.8 L522.7,92.7 L525.3,92.9 L527.2,92.3 L529.1,91.2 L558.9,61.5 L567.8,54.6 L576.1,49.1 L586.0,44.4 L634.0,21.3 L642.3,18.3 L650.2,15.9 L659.2,14.1 L669.2,12.7 L679.3,12.0 L691.5,12.5 L702.2,14.1 L715.0,17.2 L727.3,21.5 L739.5,27.0 L751.2,33.8 L763.5,42.0 L774.1,51.3 L785.0,61.9 L795.7,74.8 L805.5,88.7 L843.4,143.0 L888.0,210.6 L890.7,214.6 L893.2,216.1 L896.1,216.8 L905.5,214.5 L908.4,214.2 L910.8,215.0 L913.4,217.3 L920.6,225.8 L928.8,234.8 L942.0,246.8 L1001.7,299.6 L1006.3,304.5 L1009.4,309.9 L1011.4,315.6 L1012.0,320.1 L1012.0,324.8 L1011.6,329.5 L1009.5,336.2 L1007.3,340.6 L1003.9,344.8 L999.5,348.5 L970.2,369.1 L920.5,404.9 L915.7,407.5 L912.2,408.4 L908.8,408.6 L905.7,407.5 L900.7,405.0 L853.0,375.5 L813.5,351.9 L789.1,337.0 L777.0,330.0 L761.9,323.0 L750.6,318.2 L739.9,314.5 L685.6,295.3 L645.7,282.3 L563.0,254.0 L513.2,237.0 L505.8,235.0 L501.8,234.9 L498.6,236.3 L495.0,238.4 L487.7,244.2 L483.6,247.0 L477.4,250.6 L473.7,252.1 L468.6,253.2 L462.4,254.1 L455.3,253.8 L447.5,252.3 L440.2,249.6 L434.6,247.3 L430.8,246.6 L426.5,246.9 L419.4,248.9 L388.9,261.9 L356.5,275.7 L68.0,404.5 L57.5,409.0 L52.3,410.5 L46.3,410.8 L40.7,409.8 L35.1,408.1 L28.8,404.9 L23.5,400.5 L18.6,394.6 L15.8,388.9 L13.9,383.1 L12.7,375.8 L12.0,368.4 L12.5,362.3 L13.5,354.9 L16.3,345.5 L19.7,338.2 L23.7,331.2 L29.1,324.1 L35.4,316.7 L42.3,309.8 L48.6,304.8 L58.5,297.6 L69.0,291.3 L78.9,285.4 L98.4,273.4 L115.5,263.1 L134.5,252.5 L160.5,240.5 L243.2,203.6 Z"/>
+    </svg>
+
+    <div class="blog-hero-inner">
+      <a href="../index.html" class="blog-back">← Back to All Races</a>
+      <div class="blog-round reveal">Round 13 · Autodromo Nazionale Monza, Italy · 6 September 2026</div>
+      <h1 class="blog-title reveal reveal-delay-1">Italian Grand Prix 2026</h1>
+
+      <p style="color: var(--muted); font-size: 0.95rem; margin-top: 1rem;">
+        A power unit penalty put Kimi Antonelli 19th on the grid at Monza, but a free tyre change under the red flag and a well-timed VSC let him pass George Russell on Lap 50 and win at home.
+      </p>
+
+      <div class="blog-meta reveal reveal-delay-2">
+        <!-- ✏️ Stage badge. Update the stage label as the project moves on. -->
+        <span class="apex-tip stage-badge" tabindex="0" role="button" aria-label="Stage 3, Technical Deep Dive. What do project stages mean?">Stage 3 · Technical Deep Dive<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Project stages</span><span class="apex-tip-def">Apex is built in stages. Each one adds more technical depth to the race reports, so the analysis develops visibly across the season.</span><a class="apex-tip-link" href="../index.html#about">→ About the project</a></span></span>
+        <span>📅 6 September 2026</span>
+        <span>📍 Autodromo Nazionale Monza</span>
+        <span>🏁 Round 13 of 22</span>
+        <span>⏱️ 23 min read</span>
+        <span>✍️ Written by Milla</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BLOG CONTENT ===== -->
+  <article class="blog-content">
+
+    <!-- ─────────────────────────────
+         [STAGE 3] · THE SHORT VERSION
+         ✏️ Written LAST, once every other section is final.
+         ───────────────────────────── -->
+    <div class="short-version reveal">
+      <span class="short-version-label">In short:</span>
+      <p>
+        Kimi Antonelli won the Italian Grand Prix from 19th on the grid after a 30-place power unit penalty, beating George Russell by 3.857s with Max Verstappen third. Charles Leclerc crashed at Turn 11 on Lap 2, and the <span class="apex-tip" tabindex="0" role="button">red flag<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Red Flag</span><span class="apex-tip-def">A red flag stops the session completely. In a race the cars wait in the pit lane, where teams can change tyres before the restart.</span><a class="apex-tip-link" href="../apex-index.html#red-flag">→ Apex Index</a></span></span> let Mercedes switch Antonelli from Hards to Mediums. A <span class="apex-tip" tabindex="0" role="button">VSC<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Virtual Safety Car (VSC)</span><span class="apex-tip-def">A neutralisation where every driver holds a set delta time instead of following a physical Safety Car.</span><a class="apex-tip-link" href="../apex-index.html#vsc">→ Apex Index</a></span></span> for Lance Stroll's stopped Aston Martin gave him a cheap second stop while Russell ran 50 laps on one set of Hards, and Antonelli passed him on Lap 50. Pierre Gasly took a shock first pole for Alpine and finished seventh.
+      </p>
+    </div>
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 1 · RACE OVERVIEW
+         ───────────────────────────────────────────── -->
+    <h2>Race Overview</h2>
+    <p>
+      Monza has always been called the Temple of Speed, but in 2026 the fastest thing at the Italian Grand Prix was the driver who started 19th. Kimi Antonelli won his home race by 3.857s from his Mercedes team-mate George Russell, with Max Verstappen third for Red Bull. A 30-place <span class="apex-tip" tabindex="0" role="button">grid penalty<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Grid Penalty</span><span class="apex-tip-def">Places a driver drops on the starting grid, most often for using more power unit parts than the season allowance.</span><a class="apex-tip-link" href="../apex-index.html#grid-penalty">→ Apex Index</a></span></span> for three new power unit elements had put him on the tenth row, and he became the first Italian driver to win at Monza since Ludovico Scarfiotti in 1966. It was his seventh win of 2026, and it took his championship lead over Russell to 66 points.
+    </p>
+    <p>
+      Pierre Gasly started from the first pole position of his career and held the lead into Turn 1, with Russell second on the Medium tyre. The two Ferraris went into Turn 1 side by side, and Lewis Hamilton was pushed into the gravel at Turn 2 by Charles Leclerc, which dropped him down the order. Hamilton made his opinion clear on the radio, "Charles pushed me off!" On Lap 2, Russell passed Gasly into Turn 1, and Leclerc was defending fourth place from Oscar Piastri when he lost the rear of his Ferrari on the throttle at the exit of Turn 11. He hit the barriers hard but climbed out unhurt, and the <span class="apex-tip" tabindex="0" role="button">Safety Car<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Safety Car</span><span class="apex-tip-def">A road car that leads the field at reduced speed while a hazard is cleared, keeping the cars bunched up behind it.</span><a class="apex-tip-link" href="../apex-index.html#safety-car">→ Apex Index</a></span></span> was upgraded to a red flag less than a minute later, on Lap 3, so the barriers could be repaired. By that point Antonelli had already gained seven places.
+    </p>
+    <p>
+      The red flag was crucial, because every driver was allowed to change tyres in the pit lane. Antonelli had started on the Hard C3 and switched to the Medium C4, while Russell did the opposite and moved from the Medium to the Hard. The race restarted from a standing start, but Yuki Tsunoda went towards the wrong grid slot, so the Race Director ordered an <span class="apex-tip" tabindex="0" role="button">extra formation lap<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Extra Formation Lap</span><span class="apex-tip-def">An additional formation lap before the start, ordered by the Race Director when a car is out of position or the grid is not ready.</span><a class="apex-tip-link" href="../apex-index.html#extra-formation-lap">→ Apex Index</a></span></span>. Russell led away, and Antonelli carved through the field on the softer tyre, passing Gasly on Lap 10, Piastri on Lap 13, and Verstappen on Lap 16. On Lap 18 he passed Russell for the lead into Turn 1, and the two Mercedes swapped places several times at the chicanes on Lap 22.
+    </p>
+    <p>
+      The race was decided when Lance Stroll stopped his Aston Martin before Turn 1 with a hydraulic problem, which brought out the VSC on Laps 28 and 29. Antonelli and Verstappen pitted for fresh tyres on Lap 28, while Russell stayed out on the Hards he had fitted during the red flag, with 25 laps still to go. Antonelli rejoined in sixth place, 14.374s behind Russell, and worked his way back past Hamilton on Lap 35 and Piastri on Lap 37 and caught Russell in the closing laps, despite running wide into the gravel at Turn 1 on Lap 49. One lap later he passed Russell between Turn 7 and Turn 8, and he crossed the line to win with the fastest lap of the race, a 1:23.504 on the final lap. Norris finished fourth, Piastri fifth, Hamilton sixth, and Gasly seventh, with Arvid Lindblad, Franco Colapinto, and Tsunoda completing the points.
+    </p>
+
+
+    <!-- ─────────────────────────────────────────────
+         [STAGE 3] · PRACTICE
+         Normal weekend, FP1, FP2, and FP3. FP1 rookies: Iwasa (Verstappen), Aron (Gasly), Browning (Albon), Herta (Pérez).
+         ───────────────────────────────────────────── -->
+    <h2>Practice</h2>
+
+    <h3>FP1</h3>
+    <p>
+      Ferrari topped the first session of their home weekend, with Charles Leclerc fastest on a 1:23.008 and Lewis Hamilton 0.173s behind. Both Ferraris set their best laps on the Medium C4, while George Russell was third on the Soft C5, 0.304s off the pace. Four teams ran rookies, with Ayumu Iwasa in Max Verstappen's Red Bull, Paul Aron in Pierre Gasly's Alpine, Luke Browning in Alex Albon's Williams, and Colton Herta in Sergio Pérez's Cadillac. Herta's session ended after five laps when his car stopped on track with what Cadillac believed was a hydraulic issue. The car's <span class="apex-tip" tabindex="0" role="button">Clutch Disengagement System<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Clutch Disengagement System (CDS)</span><span class="apex-tip-def">A safety system that opens the clutch of a stopped car so marshals can push it away quickly, even with its electronics switched off.</span><a class="apex-tip-link" href="../apex-index.html#cds">→ Apex Index</a></span></span> also failed, because a cell in a third-party battery had failed, so the marshals could not push the car away and the session was red-flagged. The stewards fined Cadillac €30,000, with €25,000 suspended, and noted that it was the third CDS failure of the season.
+    </p>
+    <p>
+      The most important news of the session came from the stewards rather than the timing screens. Kimi Antonelli's Mercedes was fitted with a fifth engine, a fourth <span class="apex-tip" tabindex="0" role="button">energy store<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Energy Store (ES)</span><span class="apex-tip-def">The battery of the power unit, which holds the electrical energy recovered by the MGU-K.</span><a class="apex-tip-link" href="../apex-index.html#es">→ Apex Index</a></span></span>, and a fourth control electronics unit, which added up to a 30-place grid penalty at his home race. Albon's car was given a new engine and control electronics unit for a 20-place penalty. Hamilton was also running Ferrari's updated power unit, and he said that "The updated power unit is a step in the right direction".
+    </p>
+
+    <h3>FP2</h3>
+    <p>
+      Russell was fastest in FP2 with a 1:22.559 on the Soft, 0.120s ahead of Leclerc and 0.141s ahead of Antonelli. Trackside Engineering Director Andrew Shovlin explained the change Mercedes made between the sessions, saying that "The track grip has been surprisingly good from the start and that prompted us to drop the wing level with George going into FP2." The ambient temperature was around 35°C, and the track temperature peaked at 47.5°C. Even so, Pirelli measured only limited degradation on all three compounds, with a small amount of <span class="apex-tip" tabindex="0" role="button">graining<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Graining</span><span class="apex-tip-def">Small rolls of rubber that tear off and stick to the tyre surface, reducing grip until they wear away.</span><a class="apex-tip-link" href="../apex-index.html#graining">→ Apex Index</a></span></span> on the front-left. Antonelli ran 23 laps on a set of Hards, Verstappen 22 laps on a set of Mediums, and Carlos Sainz 18 laps on a set of Softs.
+    </p>
+    <p>
+      McLaren had spent part of FP1 testing their upside-down rear wing with flow-vis paint, and Lando Norris was realistic about where they stood, "I don't think we're in the fight for Pole right now". Verstappen was ninth after balance problems and a front wing change, Gabriel Bortoleto's session ended early with a power unit issue, and Fernando Alonso's running was delayed by an electrical problem. Lance Stroll was given a warning for impeding Norris before Turn 1, and Mercedes were fined €100 because Antonelli was caught at 80.1 km/h in the 80 km/h pit lane.
+    </p>
+
+    <h3>FP3</h3>
+    <p>
+      Russell was fastest again in FP3 with a 1:22.219, from Hamilton (+0.226s), Verstappen (+0.350s), and Antonelli (+0.361s). Only the Medium and Soft were used, and Albon ran the <span class="apex-tip" tabindex="0" role="button">longest stint<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Tyre Stint</span><span class="apex-tip-def">The period a driver runs one set of tyres before pitting. A long stint stretches close to the limit of the tyre's life.</span><a class="apex-tip-link" href="../apex-index.html#stint">→ Apex Index</a></span></span> on one set of Softs (19 laps), while Gasly did 17 laps on a set of Mediums. Gasly's ninth place, only 0.679s off Russell, was the first sign that Alpine had found something for Saturday. Red Bull also changed parts of Liam Lawson's power unit in FP3, including his sixth engine, turbocharger, and exhaust, plus a fourth <span class="apex-tip" tabindex="0" role="button">MGU-K<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">MGU-K</span><span class="apex-tip-def">The electric motor-generator that recovers energy under braking and adds power to the rear wheels when accelerating.</span><a class="apex-tip-link" href="../apex-index.html#mgu-k">→ Apex Index</a></span></span>, which gave him a 35-place penalty. Albon was given a reprimand for not slowing for double yellow flags, and Sainz was investigated for the same yellow flag zone, with the stewards accepting that both drivers only saw a green light panel for a moment.
+    </p>
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 2 · STARTING GRID & QUALIFYING
+         Antonelli 30 places (P19), Albon 20 places (P20), Piastri 3 places (P3 to P6), Lawson and Alonso pit lane (FIA doc 59).
+         ───────────────────────────────────────────── -->
+    <h2>Starting Grid & Qualifying</h2>
+    <p>
+      Pierre Gasly took the first pole position of his career with a 1:21.786, beating George Russell by just 0.060s and Oscar Piastri by 0.180s. It was Alpine's first pole since Fernando Alonso's at the 2009 Hungarian Grand Prix, when the team was still Renault, and it came at the same circuit where Gasly won his only Grand Prix in 2020. He had already been fastest in Q1 with a 1:22.612, so the result was not a fluke of one lap. Gasly described it as "What an incredible moment, my first pole position in Formula 1!"
+    </p>
+    <p>
+      Alpine's speed came from three things working together. The team brought back its folding rear wing, a design where the flaps collapse backwards in <span class="apex-tip" tabindex="0" role="button">Straight Line Mode<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Straight Mode</span><span class="apex-tip-def">The 2026 active aero setting with the wings open and flat for minimum drag on the straights.</span><a class="apex-tip-link" href="../apex-index.html#straight-mode">→ Apex Index</a></span></span>, which it had shelved after the first three races of 2026. It also had the upgrade package introduced at Zandvoort, and it placed Gasly perfectly to <span class="apex-tip" tabindex="0" role="button">pick up a tow<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Tow</span><span class="apex-tip-def">Following closely behind another car on a straight so it punches a hole in the air, letting the following car go faster for less power.</span><a class="apex-tip-link" href="../apex-index.html#tow">→ Apex Index</a></span></span>, which is extremely valuable on Monza's long straights. Racing Bulls driver Arvid Lindblad had noticed this on Friday, saying "It seems like the tow is particularly powerful here, so I expect Qualifying could get quite interesting."
+    </p>
+    <p>
+      Russell had been fastest in FP2 and FP3, and Mercedes used Kimi Antonelli to give him a tow in Q3, because Antonelli's starting position was already fixed by his penalty. The team explained that "Given Kimi carries a power unit penalty into tomorrow's race, we decided that it was the best decision to use him to give George a tow." Russell reported "Just front locking and instability in high-speed" after his first run in Q3, and he finished second, admitting afterwards that "Pole position was within reach today." Antonelli set the fastest time of Q2 with a 1:21.882, but he qualified seventh in Q3 after towing his team-mate.
+    </p>
+    <p>
+      Charles Leclerc and Lewis Hamilton were fourth and fifth, and Max Verstappen was sixth after telling his team in Q2, "The car is broken on the rear axle again." Lando Norris was only ninth, which matched his warning from Friday. Hamilton reached Q3 by just 0.001s over Gabriel Bortoleto. Out in Q1 were Yuki Tsunoda, Alex Albon, Valtteri Bottas, Sergio Pérez, Fernando Alonso, and Lance Stroll, and out in Q2 were Bortoleto, Oliver Bearman, Nico Hulkenberg, Liam Lawson, Carlos Sainz, and Esteban Ocon. Air temperatures were above 35°C, with the track up to 49°C.
+    </p>
+    <p>
+      The grid changed a lot after the session. Piastri was given a three-place drop for impeding Lawson at Turn 2 in Q2, although the stewards accepted that he had not been told Verstappen was on a push lap and had "no other options available". That moved Leclerc up to third, Hamilton to fourth, and Verstappen to fifth, with Piastri sixth. Antonelli started 19th and Albon 20th because of their power unit penalties. Aston Martin changed power unit elements on Alonso's car under <span class="apex-tip" tabindex="0" role="button">parc fermé<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Parc fermé</span><span class="apex-tip-def">The rules that stop teams changing setup or major parts between qualifying and the race without permission.</span><a class="apex-tip-link" href="../apex-index.html#parc-ferme">→ Apex Index</a></span></span> overnight, and Red Bull changed Lawson's rear wing and suspension set-up, so both <span class="apex-tip" tabindex="0" role="button">started from the pit lane<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Pit Lane Start</span><span class="apex-tip-def">Starting the race from the pit lane instead of a grid slot, usually after changes made under parc fermé.</span><a class="apex-tip-link" href="../apex-index.html#pit-lane-start">→ Apex Index</a></span></span>.
+    </p>
+
+    <figure class="chart-figure reveal" data-chart="pole-telemetry">
+      <img src="../images/italy/qualifying-telemetry-gas-rus.png" alt="Speed and throttle telemetry comparing Gasly and Russell on their best qualifying laps" loading="lazy" width="1600" height="1000" />
+      <figcaption>Speed and throttle on Gasly's pole lap and Russell's best lap in Q3, both on Softs, 0.060s apart. The data is sampled around four times a second, so minimum corner speeds are approximate. <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 3 · TECHNICAL BREAKDOWN
+         ───────────────────────────────────────────── -->
+    <h2>Technical Breakdown</h2>
+    <p>
+      Monza is 5.793 km long with only 11 corners, and most of the lap is spent at full throttle on long straights broken up by three chicanes, Turns 1 and 2, Turns 4 and 5, and Turns 8 to 10. Teams normally run their lowest downforce levels of the season here, but in 2026 the circuit also became the hardest test of the new power units, because there are very few braking zones to recover energy from. To stop the drivers spending whole straights <span class="apex-tip" tabindex="0" role="button">super clipping<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Super Clipping</span><span class="apex-tip-def">Using the MGU-K as a generator at full throttle to recharge the battery, which costs speed at the end of the straight.</span><a class="apex-tip-link" href="../apex-index.html#super-clipping">→ Apex Index</a></span></span>, the FIA set the lowest maximum recharge per lap of the season, which meant less electrical energy to deploy on the straights. Pirelli's preview explained that this changed the load on the tyres too. The front axle saw lower braking loads than usual, because the cars arrived at the braking zones at reduced speeds, while the <span class="apex-tip" tabindex="0" role="button">rear axle<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Rear Axle</span><span class="apex-tip-def">The rear wheels and tyres, which take the traction loads when the car accelerates out of corners.</span><a class="apex-tip-link" href="../apex-index.html#rear-axle">→ Apex Index</a></span></span> was loaded much more in traction, when the full power unit output was used.
+    </p>
+
+    <!-- Regulation Refinements: the FIA lowered the maximum recharge per lap at Monza (energy limit). Heading only if the doc uses it. -->
+
+    <h3>Compound Choice</h3>
+    <div class="compound-row">
+      <span class="compound-pill compound-hard"><span class="compound-dot"></span>Hard C3</span>
+      <span class="compound-pill compound-medium"><span class="compound-dot"></span>Medium C4</span>
+      <span class="compound-pill compound-soft"><span class="compound-dot"></span>Soft C5</span>
+    </div>
+    <p>
+      Pirelli brought its <span class="apex-tip" tabindex="0" role="button">three softest compounds<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Pirelli Compounds (C1-C5)</span><span class="apex-tip-def">Pirelli's dry compounds, C1 the hardest and C5 the softest. Three are chosen for each race as the Hard, Medium, and Soft.</span><a class="apex-tip-link" href="../apex-index.html#compounds">→ Apex Index</a></span></span>, the Hard C3, the Medium C4, and the Soft C5. Despite track temperatures between 51°C and 57°C on Sunday, degradation stayed very low all weekend. After Friday, Pirelli Chief Engineer Simone Berra said that degradation was "limited and manageable on all three tyres in the range", but warned that "Tomorrow, however, it may be difficult to complete more than one flying lap on the C5". On Saturday, Pirelli Motorsport Director Dario Marrafuschi said "Our simulations indicate that a one-stop strategy will be the most competitive option at Monza", with the quickest plan starting on the Medium and pitting for the Hard between Laps 24 and 30.
+    </p>
+
+    <h3>Tyre Strategy</h3>
+    <p>
+      The red flag, shown on Lap 3 after Leclerc's crash at the end of Lap 2, changed the strategy for everyone, because the rules allow teams to change tyres while the cars wait in the pit lane. That meant any driver who started on the Medium or Soft could fit a set of Hards and run to the flag without stopping, while still meeting the rule that two different compounds must be used. Russell did exactly that, and his set of Hards lasted the final 50 laps. Pirelli counted seven drivers who ran 50 laps on one set of Hards, while Lewis Hamilton, Yuki Tsunoda, and Gabriel Bortoleto ran 50 laps on one set of Mediums, and Valtteri Bottas and Sergio Pérez managed 24 laps on one set of Softs.
+    </p>
+    <p>
+      Antonelli's strategy was different because he had started on the Hard. Mercedes switched him to the Medium during the red flag, which gave him the grip to overtake the midfield quickly, but it also meant he would need to stop again to finish the race. The VSC for Stroll's stopped car gave him that stop at a much lower cost, and he pitted on Lap 28 for a second set of Mediums with a 24.963s pit lane time. Verstappen pitted on the same lap, switching from Mediums to Hards, while Ferrari kept Hamilton out on his Mediums. Mercedes chose not to pit Russell, and when he was asked about Antonelli's strategy, Toto Wolff admitted afterwards that "the two-stop was the best, but we didn't think it was the case." Russell finished on tyres that were 50 laps old, and summed it up as "It's frustrating to be so close to victory and not to achieve it but that is racing sometimes."
+    </p>
+
+    <figure class="chart-figure reveal" data-chart="race-tyre-strategy">
+      <img src="../images/italy/race-tyre-strategy.png" alt="Race tyre strategy chart for the 2026 Italian Grand Prix" loading="lazy" width="1600" height="1224" />
+      <figcaption>Race tyre strategy in finishing order. The change at the end of Lap 3 is the tyre change during the red flag, which is not counted as a pit stop. <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+
+    <h3>Aerodynamics & Setup</h3>
+    <p>
+      Every team arrived with its lowest-drag package of the season. McLaren brought a new rear wing and updated floor parts to cut drag, and Mercedes removed several small winglets from its rear wing and trimmed its mirror stays. Williams added a vertical fence to its halo, and Racing Bulls brought a new rear wing designed to drop more drag in Straight Line Mode. Even so, the differences in straight-line speed decided a lot of the order. Lando Norris said in qualifying that "Our main weakness is a lack of straight-line speed", and Williams Team Principal James Vowles said the opposite problem hurt his cars, "We're lacking performance through the two Lesmos and the Parabolica".
+    </p>
+    <p>
+      Ferrari's car was quick in the corners but suffered on the straights, which is a significant issue at a circuit like Monza. Hamilton explained after the race that "We knew we would be losing some performance on the straights and that made the race quite difficult for us." McLaren had a different problem in qualifying, with Norris asking "Is there nothing else I can do about these brakes right now?" because the energy-harvesting plan made it hard to put heat into the brakes. Andrea Stella had warned before the race that "Tomorrow is a long race with many strategic elements at play, particularly with power unit management."
+    </p>
+
+    <!-- QUALI-TELEMETRY (RUS v ANT, the tow) goes here if Milla wants a second qualifying chart. -->
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 4 · PACE & PERFORMANCE
+         Verified from formula1.com (Race Result, Fastest Laps, Pit Stop Summary). Pit laps are the official in-laps. Red flag tyre changes are not counted as stops.
+         ───────────────────────────────────────────── -->
+    <h2>Pace &amp; Performance</h2>
+    <p>
+      Antonelli set the fastest lap of the race on the very last lap, a 1:23.504 at an average of 249.746 km/h, on Mediums that were 24 laps old. That was 0.738s quicker than anyone else managed, which shows how much pace he still had after catching and passing Russell. Verstappen's best was a 1:24.242 on Lap 37, on Hards that were 8 laps old, and Russell's best was a 1:24.390 on Lap 51, which is impressive on Hards that were already 47 laps old. Nico Hulkenberg set the third-fastest lap of the race, a 1:24.364 on the final lap, which suggests the Audi was much quicker in race trim than its 12th place showed.
+    </p>
+    <p>
+      The gap chart shows the race in two halves. Before the VSC, the two Mercedes were never more than about half a second apart, with Antonelli leading from Lap 18 to Lap 22 and Russell back in front from Lap 23. After his stop on Lap 28, Antonelli was 14.374s behind Russell, and by the end of Lap 48 the gap was only 0.236s, which means he closed around 0.74s per lap over 19 laps on his fresh Mediums. His trip through the gravel on Lap 49 pushed the gap back out to 0.860s, but he passed Russell on the next lap. Verstappen was never close enough to fight the Mercedes and finished 14.718s behind, but he still passed both McLarens and Hamilton. He said afterwards that "For us it was really good to be back on the podium, it is always a special one here in Monza."
+    </p>
+    <p>
+      The two McLarens finished only 0.197s apart, with Norris passing Piastri for fourth on the final lap. Neither of them pitted after the red flag, and both ran to the end on the same set of tyres. Piastri was honest about the result, "Ultimately, we were the third-quickest team today." Hamilton was a further 5.4s behind in sixth, and Gasly held seventh, 27.351s behind the winner, after being passed by Hamilton, Piastri, and Antonelli on Lap 10.
+    </p>
+
+    <div class="pace-table-wrapper">
+      <table class="pace-table">
+        <thead>
+          <tr>
+            <th>Pos.</th>
+            <th>Driver</th>
+            <th>Fastest lap</th>
+            <th>On lap</th>
+            <th>Pit stops (lap)</th>
+            <th>Stop times</th>
+            <th>Gap at flag</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>P1</td><td><strong>Antonelli</strong> (Mercedes)</td><td>1:23.504</td><td>53</td><td>28</td><td>24.963s</td><td>WINNER</td></tr>
+          <tr><td>P2</td><td><strong>Russell</strong> (Mercedes)</td><td>1:24.390</td><td>51</td><td>None</td><td>None</td><td>+3.857s</td></tr>
+          <tr><td>P3</td><td><strong>Verstappen</strong> (Red Bull)</td><td>1:24.242</td><td>37</td><td>28</td><td>24.933s</td><td>+14.718s</td></tr>
+          <tr><td>P4</td><td><strong>Norris</strong> (McLaren)</td><td>1:24.864</td><td>48</td><td>None</td><td>None</td><td>+19.056s</td></tr>
+          <tr><td>P5</td><td><strong>Piastri</strong> (McLaren)</td><td>1:25.125</td><td>45</td><td>None</td><td>None</td><td>+19.253s</td></tr>
+          <tr><td>P6</td><td><strong>Hamilton</strong> (Ferrari)</td><td>1:25.300</td><td>23</td><td>None</td><td>None</td><td>+24.655s</td></tr>
+          <tr><td>P7</td><td><strong>Gasly</strong> (Alpine)</td><td>1:24.927</td><td>53</td><td>None</td><td>None</td><td>+27.351s</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="penalty-footnote">Stop times are total pit lane time. The tyre changes made in the pit lane during the red flag on Lap 3 are not counted as stops.</p>
+
+    <figure class="chart-figure reveal" data-chart="race-lap-times">
+      <img src="../images/italy/race-lap-times.png" alt="Lap time chart for the top five finishers of the 2026 Italian Grand Prix" loading="lazy" width="1600" height="900" />
+      <figcaption>Lap times for the top five finishers. Lap 1, the red flag, formation and restart laps (Laps 3 to 6), pit laps, and laps run under the VSC are removed. <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+
+    <figure class="chart-figure reveal" data-chart="race-gap-to-leader">
+      <img src="../images/italy/race-gap-to-leader.png" alt="Gap to leader chart for the top five finishers of the 2026 Italian Grand Prix" loading="lazy" width="1600" height="900" />
+      <figcaption>Gap to the race leader at the end of each lap. The grey bands mark the red flag and the VSC. <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+
+    <figure class="chart-figure reveal" data-chart="race-telemetry">
+      <img src="../images/italy/race-telemetry.png" alt="Speed and throttle telemetry comparing Antonelli and Russell's fastest race laps" loading="lazy" width="1600" height="1000" />
+      <figcaption>Speed and throttle on Antonelli's fastest race lap (Lap 53, Medium) and Russell's (Lap 51, Hard). The data is sampled around four times a second, so minimum corner speeds are approximate. <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 5 · ENGINEERING QUESTION OF THE RACE
+         Theories in first person ("my theory is that..."), no Verdict label. Topic chosen by Milla.
+         ───────────────────────────────────────────── -->
+    <h2>Engineering Question of the Race</h2>
+    <h3>"Why were the cars slowing down on Monza's straights with the throttle flat out?"</h3>
+    <p>
+      At every other circuit, a car on full throttle keeps accelerating until the driver brakes. At Monza in 2026, the telemetry shows something different. On Pierre Gasly's pole lap, his Alpine reached 342 km/h around 430 metres after the start line, but by the time he braked for Turn 1 it had dropped to 333 km/h, even though he stayed flat on the throttle. George Russell's best lap shows the same pattern, from 343 km/h down to 336 km/h, and Kimi Antonelli lost 12 km/h, from 339 km/h to 327 km/h, on the same straight. The same thing happened on the run from Turn 7 to Turn 8, where Russell fell from 330 km/h to 320 km/h on full throttle, and again on the straight from Turn 10 to Turn 11.
+    </p>
+
+    <figure class="chart-figure reveal" data-chart="quali-telemetry">
+      <img src="../images/italy/qualifying-telemetry-rus-ant.png" alt="Speed and throttle telemetry comparing Russell and Antonelli on their best qualifying laps" loading="lazy" width="1600" height="1000" />
+      <figcaption>Speed and throttle on Russell's best lap in Q3 and Antonelli's best lap of qualifying, both on Softs, 0.036s apart. Look at the speed falling on each straight while the throttle stays at 100%. <span class="ichart-hint">Hover or tap the chart for the details.</span></figcaption>
+    </figure>
+    <p>
+      The reason is the energy side of the 2026 power units, which get around half of their power from the MGU-K. The MGU-K can deploy up to 350 kW, but the battery can only spend the energy the car has recovered on that lap, and most of that comes from braking. Monza has very few braking zones and very long straights, so the battery runs out of energy before the end of each straight and the electrical power is cut back, which is <span class="apex-tip" tabindex="0" role="button">called clipping<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Clipping</span><span class="apex-tip-def">When the battery runs out of energy on a straight and the electrical power is cut back, so the car stops accelerating or slows down at full throttle.</span><a class="apex-tip-link" href="../apex-index.html#clipping">→ Apex Index</a></span></span>. The car is then only being pushed by the combustion engine, which is not enough to hold its speed against the drag, so it slows down. Teams can recover extra energy at full throttle by using the MGU-K as a generator, which is called super clipping, but that costs even more speed. To stop the drivers super clipping on every straight, the FIA set the lowest maximum recharge per lap of the season at Monza, as low as 5MJ. Oscar Piastri explained the trade-off before the weekend, "If the harvest limit was higher, we would be super clipping everywhere, probably losing 30 or 40 km/h at the end of each straight".
+    </p>
+    <p>
+      So the cars had less super clipping, but they also had less energy to spend, and the speed traces show where it ran out. My theory is that this is also why the tow was so powerful all weekend. A car in the <span class="apex-tip" tabindex="0" role="button">slipstream<span class="apex-tip-box" role="tooltip"><span class="apex-tip-term">Slipstream</span><span class="apex-tip-def">The low-pressure air behind a car on a straight, which reduces the drag on a car following closely.</span><a class="apex-tip-link" href="../apex-index.html#slipstream">→ Apex Index</a></span></span> needs less power to reach the same speed, so its battery lasts longer down the straight and it clips later, which hypothetically helped Gasly as much as the reduced drag of his folding rear wing. Fernando Alonso was not happy with the result, saying after qualifying "But it's no longer the 'Temple of Speed'", and the teams with weaker power units suffered most. Lance Stroll said after the race that "We know we don't have the power we need at the moment and today was further proof of that." To me, Monza showed that under these rules a car's top speed depends as much on how much energy it can recover as on how little drag it has.
+    </p>
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 6 · KEY INSIGHT (HIGHLIGHT BOX)
+         ───────────────────────────────────────────── -->
+    <div class="highlight-box reveal">
+      <p>
+        💡 "Then for the crash itself, I went on throttle – on the first lap it felt kind of weird, I had to go back off and on throttle." Charles Leclerc's explanation suggests the rear tyres were being given more torque than they could handle at the exit of Turn 11 on Lap 1 as well, and on Lap 2 the same thing happened while he was defending from Oscar Piastri, without the margin to catch it.
+      </p>
+    </div>
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 7 · RACE RESULT — TOP 10
+         Verified from formula1.com (race id 1293) and FIA doc 70. Pérez 5s (P18) is outside the top 10.
+         ───────────────────────────────────────────── -->
+    <h2>Race Result — Top 10</h2>
+    <div class="driver-grid reveal">
+      <div class="driver-card">
+        <div class="driver-pos">P1</div>
+        <div class="driver-name">Kimi Antonelli</div>
+        <div class="driver-team">Mercedes</div>
+        <div class="driver-result"><span class="driver-gap">WINNER</span><span class="driver-points">25 pts</span></div>
+      </div>
+      <div class="driver-card">
+        <div class="driver-pos">P2</div>
+        <div class="driver-name">George Russell</div>
+        <div class="driver-team">Mercedes</div>
+        <div class="driver-result"><span class="driver-gap">+3.857s</span><span class="driver-points">18 pts</span></div>
+      </div>
+      <div class="driver-card">
+        <div class="driver-pos">P3</div>
+        <div class="driver-name">Max Verstappen</div>
+        <div class="driver-team">Red Bull</div>
+        <div class="driver-result"><span class="driver-gap">+14.718s</span><span class="driver-points">15 pts</span></div>
+      </div>
+      <div class="driver-card">
+        <div class="driver-pos">P4</div>
+        <div class="driver-name">Lando Norris</div>
+        <div class="driver-team">McLaren</div>
+        <div class="driver-result"><span class="driver-gap">+19.056s</span><span class="driver-points">12 pts</span></div>
+      </div>
+      <div class="driver-card">
+        <div class="driver-pos">P5</div>
+        <div class="driver-name">Oscar Piastri</div>
+        <div class="driver-team">McLaren</div>
+        <div class="driver-result"><span class="driver-gap">+19.253s</span><span class="driver-points">10 pts</span></div>
+      </div>
+      <div class="driver-card">
+        <div class="driver-pos">P6</div>
+        <div class="driver-name">Lewis Hamilton</div>
+        <div class="driver-team">Ferrari</div>
+        <div class="driver-result"><span class="driver-gap">+24.655s</span><span class="driver-points">8 pts</span></div>
+      </div>
+      <div class="driver-card">
+        <div class="driver-pos">P7</div>
+        <div class="driver-name">Pierre Gasly</div>
+        <div class="driver-team">Alpine</div>
+        <div class="driver-result"><span class="driver-gap">+27.351s</span><span class="driver-points">6 pts</span></div>
+      </div>
+      <div class="driver-card">
+        <div class="driver-pos">P8</div>
+        <div class="driver-name">Arvid Lindblad</div>
+        <div class="driver-team">Racing Bulls</div>
+        <div class="driver-result"><span class="driver-gap">+45.136s</span><span class="driver-points">4 pts</span></div>
+      </div>
+      <div class="driver-card">
+        <div class="driver-pos">P9</div>
+        <div class="driver-name">Franco Colapinto</div>
+        <div class="driver-team">Alpine</div>
+        <div class="driver-result"><span class="driver-gap">+47.353s</span><span class="driver-points">2 pts</span></div>
+      </div>
+      <div class="driver-card">
+        <div class="driver-pos">P10</div>
+        <div class="driver-name">Yuki Tsunoda</div>
+        <div class="driver-team">Racing Bulls</div>
+        <div class="driver-result"><span class="driver-gap">+58.187s</span><span class="driver-points">1 pt</span></div>
+      </div>
+    </div>
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 8 · DNF / DNS
+         Laps from OpenF1 + race control. Stopped on track = laps completed + 1, garage = laps completed.
+         ───────────────────────────────────────────── -->
+    <h2>DNF / DNS</h2>
+    <div class="driver-grid reveal">
+      <div class="driver-card dnf-card">
+        <div class="dnf-pos">DNF</div>
+        <div class="driver-name">Lance Stroll</div>
+        <div class="driver-team">Aston Martin</div>
+        <div class="dnf-reason">Retired lap 27, hydraulics</div>
+      </div>
+      <div class="driver-card dnf-card">
+        <div class="dnf-pos">DNF</div>
+        <div class="driver-name">Fernando Alonso</div>
+        <div class="driver-team">Aston Martin</div>
+        <div class="dnf-reason">Retired lap 23, damage from a kerb</div>
+      </div>
+      <div class="driver-card dnf-card">
+        <div class="dnf-pos">DNF</div>
+        <div class="driver-name">Charles Leclerc</div>
+        <div class="driver-team">Ferrari</div>
+        <div class="dnf-reason">Retired lap 2, crash at Turn 11</div>
+      </div>
+    </div>
+
+
+    <!-- ─────────────────────────────
+         [STAGE 3] · DRIVER OF THE DAY
+         Fan vote: Antonelli 39.9%, Verstappen 16%, Russell 7.9%, Gasly 6.2%, Piastri 6%.
+         ───────────────────────────── -->
+    <div class="dotd-card reveal">
+      <span class="dotd-label">⭐ Driver of the Day</span>
+      <div class="dotd-name">Kimi Antonelli</div>
+      <div class="dotd-team">Mercedes</div>
+      <p>
+        Kimi Antonelli is my Driver of the Day, which matches the fan vote, where he won 39.9% ahead of Max Verstappen on 16%. He started 19th because of his power unit penalty, made up seven places in the first two laps, and then used the Medium tyres from the red flag to pass Gasly, Piastri, Verstappen, and Russell by Lap 18. Pirelli counted 26 overtakes from him during the race. The VSC helped him, but he still had to catch Russell from behind on fresher tyres and recover from running through the gravel on Lap 49, before setting the fastest lap on the final lap. He called it "a dream coming true", and Toto Wolff said that "today there was nothing that would have stopped him."
+      </p>
+    </div>
+
+    <h2>Key Takeaways</h2>
+    <p>
+      Mercedes left Monza with a one-two, a 122-point lead over Ferrari in the Constructors' Championship, and a 66-point gap between Antonelli and Russell in the Drivers' Championship. Toto Wolff called it "a phenomenal race by the team and both drivers", but the split strategy also showed that the team is prepared to let its drivers race each other for the win. Antonelli now has 267 points to Russell's 201, with nine races left.
+    </p>
+    <p>
+      Ferrari's home race was a disaster. Leclerc crashed out on Lap 2 one lap after his clash with his own team-mate, and Hamilton could only finish sixth in a car that was losing time on every straight. Team Principal Fred Vasseur admitted that "Coming to Monza, we knew that it would be like this". Hamilton is now 76 points behind Antonelli.
+    </p>
+    <p>
+      Alpine's pole proved that the right low-drag package and a perfectly placed tow can beat the top four teams over one lap at Monza, but Gasly dropped to seventh in the race, where the faster cars could use their pace over a full stint. Red Bull took a podium with Verstappen despite the rear axle problem he reported in qualifying, and Team Principal Laurent Mekies called it "a well-deserved podium for Max and the whole Team." Racing Bulls scored with both cars, with Lindblad eighth and Tsunoda tenth.
+    </p>
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 9 · RACE ENGINEER'S VIEW
+         Third person and observational, never "I would have...". Vary the opening and closing.
+         ───────────────────────────────────────────── -->
+    <div class="engineer-box">
+      <span class="engineer-label">🎧 Race Engineer's View</span>
+      <p>
+        The least visible story of the afternoon happened before the restart. When Tsunoda drove towards the wrong grid slot, the Race Director was not comfortable starting the race with his car in that position and ordered an extra formation lap. Under Article B5.9.4, a driver who causes an extra formation lap must start from the pit lane or receive a stop-and-go penalty. The stewards found that Racing Bulls were never told that Tsunoda was the cause, so the team had no reason to send him to the pit lane, and the penalty could not be applied. They suggested the FIA create a way to tell teams when their car has caused an extra lap, and Audi, whose driver Gabriel Bortoleto finished one place behind Tsunoda in 11th, lodged a notice of intention to appeal.
+      </p>
+      <p>
+        Aston Martin's double retirement was a reminder of how fragile a car becomes at Monza when it is already struggling for speed. Alonso ran over the kerb at Turn 7 and suspected damage underneath the car, retiring after 23 laps, and he said that "My race today ended early after I picked up some damage to the car when I hit a kerb." Three laps later Stroll stopped before Turn 1 with a hydraulic problem, and the timing of his stop handed Antonelli and Verstappen their VSC pit stops. A car that is short of power spends more time fighting at the edge of the track and the kerbs, and on this weekend one failure ended up shaping the result at the front.
+      </p>
+    </div>
+
+
+    <!-- ─────────────────────────────────────────────
+         SECTION 10 · LOOKING AHEAD
+         ───────────────────────────────────────────── -->
+    <h2>Looking Ahead</h2>
+    <p>
+      Formula 1 goes straight from Monza to a circuit nobody has raced on before, the Madring in Madrid, for the Spanish Grand Prix on 11 to 13 September. With no previous data, the simulator work will matter more than usual. Lindblad has already driven it, saying "Looking ahead to Madrid next week, I drove the new track in the sim and it looks like a proper drivers' circuit." Antonelli arrives with a 66-point lead and seven wins, and Mercedes will want to know whether their pace at Monza came from the circuit or from a car that is still pulling away from the rest. Ferrari need a response after a home weekend that went wrong from the first corner, and the question for Hamilton is whether the gap is now too big to close.
+    </p>
+
+    <!-- ===== SOURCES SECTION ===== -->
+    <section class="sources-section reveal">
+      <h2 class="sources-title">Sources</h2>
+      <p class="sources-subtitle">Primary research used for this race report.</p>
+
+      <div class="sources-group">
+        <div class="sources-group-label">Official Race Data</div>
+        <ul class="sources-list">
+          <li><a href="https://www.formula1.com/en/results/2026/races/1293/italy/race-result" target="_blank" rel="noopener">Formula1.com — 2026 Italian Grand Prix Race Result</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1293/italy/fastest-laps" target="_blank" rel="noopener">Formula1.com — Fastest Laps</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1293/italy/pit-stop-summary" target="_blank" rel="noopener">Formula1.com — Pit Stop Summary</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1293/italy/qualifying" target="_blank" rel="noopener">Formula1.com — Qualifying</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1293/italy/practice/1" target="_blank" rel="noopener">Formula1.com — Practice 1</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1293/italy/practice/2" target="_blank" rel="noopener">Formula1.com — Practice 2</a></li>
+          <li><a href="https://www.formula1.com/en/results/2026/races/1293/italy/practice/3" target="_blank" rel="noopener">Formula1.com — Practice 3</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_final_starting_grid.pdf" target="_blank" rel="noopener">FIA — Final Starting Grid</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_final_race_classification.pdf" target="_blank" rel="noopener">FIA — Final Race Classification</a></li>
+        </ul>
+      </div>
+
+      <div class="sources-group">
+        <div class="sources-group-label">Stewards&#39; Decisions</div>
+        <ul class="sources-list">
+          <li><a href="https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Italian%20Grand%20Prix" target="_blank" rel="noopener">FIA — 2026 Italian Grand Prix documents</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_12_-_changes_to_pu_elements.pdf" target="_blank" rel="noopener">FIA — Car 12, changes to power unit elements</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_23_-_changes_to_pu_elements.pdf" target="_blank" rel="noopener">FIA — Car 23, changes to power unit elements</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_30_-_change_to_pu_elements.pdf" target="_blank" rel="noopener">FIA — Car 30, change to power unit elements</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_81_-_impeding_of_car_30.pdf" target="_blank" rel="noopener">FIA — Car 81, impeding of Car 30</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_14_-_pu_elements_changed_during_parc_ferme.pdf" target="_blank" rel="noopener">FIA — Car 14, power unit elements changed during parc fermé</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_30_-_changes_made_under_parc_ferme.pdf" target="_blank" rel="noopener">FIA — Car 30, changes made under parc fermé</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_25_-_technical_non-conformity_cds.pdf" target="_blank" rel="noopener">FIA — Car 25, technical non-conformity (CDS)</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_decision_-_car_22_-_alleged_start_procedure_infringement.pdf" target="_blank" rel="noopener">FIA — Car 22, alleged start procedure infringement</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_decision_-_car_63_-_alleged_failure_to_slow_for_yellow_flags.pdf" target="_blank" rel="noopener">FIA — Car 63, alleged failure to slow for yellow flags</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_11_-_failure_to_follow_race_directors_instruction_-_turns_1_and_2.pdf" target="_blank" rel="noopener">FIA — Car 11, failure to follow the Race Director&#39;s instruction at Turns 1 and 2</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_championship_points.pdf" target="_blank" rel="noopener">FIA — Championship points after the race</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_car_presentation_submissions.pdf" target="_blank" rel="noopener">FIA — Car Presentation Submissions (each team's upgrades for Monza)</a></li>
+          <li><a href="https://www.fia.com/system/files/decision-document/2026_italian_grand_prix_-_infringement_-_car_23_-_failure_to_slow_for_double_yellow_flags.pdf" target="_blank" rel="noopener">FIA — Car 23, failure to slow for double yellow flags</a></li>
+        </ul>
+      </div>
+
+      <div class="sources-group">
+        <div class="sources-group-label">Timing Data &amp; Charts</div>
+        <ul class="sources-list">
+          <li><a href="https://openf1.org" target="_blank" rel="noopener">OpenF1 — lap, stint, telemetry and race control data used for the charts</a></li>
+        </ul>
+      </div>
+
+      <div class="sources-group">
+        <div class="sources-group-label">Tyre Strategy</div>
+        <ul class="sources-list">
+          <li><a href="https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-italian-grand-prix.7nOpWdCgvCBFDGlnODs0gk" target="_blank" rel="noopener">Formula1.com — What tyres will the teams and drivers have for the 2026 Italian Grand Prix?</a></li>
+          <li><a href="https://press.pirelli.com/pirelli-headlines-italian-grand-prix-weekend-at-monza/" target="_blank" rel="noopener">Pirelli — Pirelli headlines Italian Grand Prix weekend at Monza</a></li>
+          <li><a href="https://press.pirelli.com/russell-fastest-on-friday-as-soft-shows-promise-for-the-race/" target="_blank" rel="noopener">Pirelli — Russell fastest on Friday as Soft shows promise for the race</a></li>
+          <li><a href="https://press.pirelli.com/pierre-gasly-flies-on-the-soft-tyre-to-seize-pole-at-monza/" target="_blank" rel="noopener">Pirelli — Pierre Gasly flies on the Soft tyre to seize pole at Monza</a></li>
+          <li><a href="https://press.pirelli.com/italian-triumph-for-kimi-in-the-pirelli-grand-prix-at-monza/" target="_blank" rel="noopener">Pirelli — Italian triumph for Kimi in the Pirelli Grand Prix at Monza</a></li>
+        </ul>
+      </div>
+
+      <div class="sources-group">
+        <div class="sources-group-label">Race Report &amp; Driver Quotes</div>
+        <ul class="sources-list">
+          <li><a href="https://www.formula1.com/en/latest/article/antonelli-beats-russell-to-italian-grand-prix-win-with-stunning-comeback-drive.15WtFEBT5JEe4drdeO88t2" target="_blank" rel="noopener">Formula1.com — Antonelli beats Russell to Italian Grand Prix win with stunning comeback drive</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/italy-lowdown-all-the-key-moments-as-antonelli-wins-from-the-back-and-ferrari-face-home-struggles.5HEczFUv2tUUZXtWi2CQCQ" target="_blank" rel="noopener">Formula1.com — Italy lowdown, all the key moments</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/gasly-charges-to-sensational-maiden-f1-pole-at-monza-over-russell-and-piastri.4CKkkbvgmqL04ijMNBfuXF" target="_blank" rel="noopener">Formula1.com — Qualifying report</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-italy-2026.43DzkIlg5jfZZOc1IBjSv3" target="_blank" rel="noopener">Formula1.com — What the teams said, race day in Italy</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-italy-2026.5lH9hjhYdtN3xqlAu25I2D" target="_blank" rel="noopener">Formula1.com — What the teams said, Qualifying in Italy</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-italy-2026.75eADEoXwTvtF00hB6LMsR" target="_blank" rel="noopener">Formula1.com — What the teams said, Friday in Italy</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/driver-of-the-day-kimi-antonelli-is-the-hero-at-home-in-italy-after-securing-the-fan-vote.3VZVZpcqr0pseDLNxXtPfo" target="_blank" rel="noopener">Formula1.com — Driver of the Day</a></li>
+          <li><a href="https://www.planetf1.com/features/winners-and-losers-2026-italian-grand-prix" target="_blank" rel="noopener">PlanetF1 — Winners and losers from the 2026 Italian Grand Prix</a></li>
+          <li><a href="https://www.the-race.com/formula-1/everything-we-learned-f1-italian-grand-prix-2026/" target="_blank" rel="noopener">The Race — Everything we learned from F1&#39;s Italian Grand Prix</a></li>
+          <li><a href="https://crash.net/f1/news/1104009/1/no-longer-temple-speed-fernando-alonso-slams-monza-f1-spectacle" target="_blank" rel="noopener">Crash.net — Fernando Alonso on Monza and the Temple of Speed</a></li>
+          <li><a href="https://www.the-race.com/formula-1/slower-than-hungary-why-f1-drivers-think-italian-gp-will-be-weird/" target="_blank" rel="noopener">The Race — Why F1 drivers think the Italian GP will be weird (Piastri on super clipping)</a></li>
+        </ul>
+      </div>
+
+      <div class="sources-group">
+        <div class="sources-group-label">Technical &amp; Team Analysis</div>
+        <ul class="sources-list">
+          <li><a href="https://www.formula1.com/en/latest/article/lawson-to-replace-hadjar-again-at-red-bull-as-tsunoda-continues-to-substitute-for-racing-bulls-in-monza.4pI3a9wGM9uTDfK9DqRUMU" target="_blank" rel="noopener">Formula1.com — Lawson replaces Hadjar again, Tsunoda continues at Racing Bulls</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/leclerc-explains-monza-crash-as-he-reacts-to-way-too-close-hamilton-battle.5tBJS6iY8muL6Um6cgcnvS" target="_blank" rel="noopener">Formula1.com — Leclerc explains his Monza crash</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/nothing-would-have-stopped-him-wolff-heaps-praise-on-antonelli-for-amazing-charge-to-victory-at-monza.2DJZemwDw50G3j3tWDVYSL" target="_blank" rel="noopener">Formula1.com — Wolff on Antonelli&#39;s charge to victory</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/could-antonelli-have-won-the-italian-gp-without-the-vsc.HHjwgILFFbF2kdM2FxFXV" target="_blank" rel="noopener">Formula1.com — Could Antonelli have won the Italian GP without the VSC?</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/the-crucial-pre-existing-component-that-aided-alpine-pierre-gasly-to-monza-pole.4ykgChOicJnJ8LsMI1cNwM" target="_blank" rel="noopener">Formula1.com — The crucial pre-existing component that aided Gasly to Monza pole</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </article>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="../logo.png" alt="Apex by Milla" style="height:70px;width:auto;opacity:0.55;">
+    </div>
+    <p>© 2026 · Formula One Technical Analysis · All Rights Reserved</p>
+    <p style="font-size: 0.72rem; opacity: 0.65; margin-top: 0.5rem; font-style: italic;">Independent technical analysis. Not affiliated with Formula 1, the FIA, or any F1 team.</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+  </script>
+
+  <script>
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => observer.observe(el));
+  </script>
+  <script>
+    (function () {
+      var bar = document.getElementById('readingProgress');
+      var endEl = document.querySelector('.sources-section');
+      function update() {
+        var end = endEl ? (endEl.getBoundingClientRect().top + window.scrollY) : document.documentElement.scrollHeight;
+        var target = end - window.innerHeight;
+        var pct = target > 0 ? window.scrollY / target : 1;
+        if (pct < 0) pct = 0; if (pct > 1) pct = 1;
+        bar.style.width = (pct * 100) + '%';
+      }
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      window.addEventListener('load', update);
+      update();
+    })();
+  </script>
+  <script>
+    /* Races dropdown: hover on desktop, click on touch and keyboard. */
+    (function () {
+      var wrap = document.querySelector('.nav-races');
+      if (!wrap) return;
+      var btn = wrap.querySelector('.nav-races-toggle');
+      function setOpen(open) {
+        wrap.classList.toggle('open', open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        setOpen(!wrap.classList.contains('open'));
+      });
+      /* Checked at event time, not once at load, so narrowing a desktop
+         window to phone width hands control back to tap. */
+      var hoverCapable = window.matchMedia('(hover: hover) and (min-width: 769px)');
+      /* Short delay before closing, so a slightly wobbly mouse path from the
+         button to a race does not snap the panel shut. */
+      var closeTimer;
+      wrap.addEventListener('mouseenter', function () {
+        clearTimeout(closeTimer);
+        if (hoverCapable.matches) setOpen(true);
+      });
+      wrap.addEventListener('mouseleave', function () {
+        if (!hoverCapable.matches) return;
+        closeTimer = setTimeout(function () { setOpen(false); }, 300);
+      });
+      document.addEventListener('click', function (e) {
+        if (!wrap.contains(e.target)) setOpen(false);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') setOpen(false);
+      });
+    })();
+  </script>
+  <script>
+    /* Apex tooltip engine. Hover on desktop, tap on touch, focus for keyboard.
+       Add class="apex-tip" + an .apex-tip-box child to any element to use it. */
+    (function () {
+      var tips = document.querySelectorAll('.apex-tip');
+      if (!tips.length) return;
+      var hoverCapable = window.matchMedia('(hover: hover) and (min-width: 769px)');
+      function closeAll(except) {
+        Array.prototype.forEach.call(document.querySelectorAll('.apex-tip.open'), function (t) {
+          if (t !== except) t.classList.remove('open');
+        });
+      }
+      function open(tip, on) {
+        if (!on) { tip.classList.remove('open'); return; }
+        closeAll(tip);
+        tip.classList.add('open');
+        tip.classList.remove('tip-flip');
+        tip.classList.remove('tip-up');
+        var box = tip.querySelector('.apex-tip-box');
+        if (!box) return;
+        /* Keep the whole box on screen. Measure it at its default spot, then
+           shift it left or right by exactly the overflow, 8px from either edge. */
+        box.style.left = ''; box.style.right = '';
+        var vw = document.documentElement.clientWidth || window.innerWidth;
+        var r = box.getBoundingClientRect(), shift = 0;
+        if (r.right > vw - 8) shift = (vw - 8) - r.right;
+        if (r.left + shift < 8) shift = 8 - r.left;
+        if (shift) box.style.left = Math.round(shift) + 'px';
+        /* Open upwards instead when the box would run off the bottom of the
+           screen and there is room above (64px clears the navbar). */
+        var vh = document.documentElement.clientHeight || window.innerHeight;
+        if (r.bottom > vh - 8 && tip.getBoundingClientRect().top - r.height - 16 > 64) tip.classList.add('tip-up');
+      }
+      Array.prototype.forEach.call(tips, function (tip) {
+        /* Close after a short delay rather than straight away, so the mouse can
+           cross the gap down to the box and reach the Apex Index link
+           (the same fix as the Races dropdown). */
+        var closeTimer;
+        tip.addEventListener('mouseenter', function () {
+          if (!hoverCapable.matches) return;
+          clearTimeout(closeTimer);
+          if (!tip.classList.contains('open')) open(tip, true);
+        });
+        tip.addEventListener('mouseleave', function () {
+          if (!hoverCapable.matches) return;
+          clearTimeout(closeTimer);
+          closeTimer = setTimeout(function () { open(tip, false); }, 300);
+        });
+        /* A tap fires pointerdown, then focus, then click. Without recording the
+           state up front, focus opens the box and click immediately shuts it,
+           so tapping appears to do nothing. */
+        var wasOpen = false;
+        tip.addEventListener('pointerdown', function () {
+          wasOpen = tip.classList.contains('open');
+        });
+        tip.addEventListener('click', function (e) {
+          if (e.target.closest && e.target.closest('.apex-tip-link')) return;
+          e.stopPropagation();
+          open(tip, !wasOpen);
+        });
+        tip.addEventListener('focus', function () { open(tip, true); });
+        tip.addEventListener('blur', function () { open(tip, false); });
+      });
+      document.addEventListener('click', function () { closeAll(null); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(null); });
+      window.addEventListener('resize', function () { closeAll(null); });
+    })();
+  </script>
+
+  <!-- ===== INTERACTIVE CHARTS (Stage 3) ===== -->
+  <script type="application/json" id="apexChartData">{"drivers":{"ANT":"#2f9bff","RUS":"#ff40e0","VER":"#ffb300","NOR":"#a0ff00","PIA":"#00e5ff"},"laps":{"series":[{"id":"ANT","color":"#2f9bff","pts":[{"l":1,"t":95.76,"x":"Lap 1","c":"Hard","a":0,"g":6.965},{"l":2,"t":87.011,"x":null,"c":"Hard","a":1,"g":6.969},{"l":3,"t":146.043,"x":"Red flag","c":"Hard","a":2,"g":null},{"l":4,"t":1955.709,"x":"Red flag","c":"Medium","a":0,"g":null},{"l":5,"t":199.022,"x":"Formation lap","c":"Medium","a":1,"g":null},{"l":6,"t":140.752,"x":"Restart","c":"Medium","a":2,"g":4.511},{"l":7,"t":86.503,"x":null,"c":"Medium","a":3,"g":4.548},{"l":8,"t":86.3,"x":null,"c":"Medium","a":4,"g":4.822},{"l":9,"t":85.749,"x":null,"c":"Medium","a":5,"g":3.933},{"l":10,"t":86.352,"x":null,"c":"Medium","a":6,"g":3.978},{"l":11,"t":86.101,"x":null,"c":"Medium","a":7,"g":3.69},{"l":12,"t":85.721,"x":null,"c":"Medium","a":8,"g":2.617},{"l":13,"t":85.469,"x":null,"c":"Medium","a":9,"g":1.813},{"l":14,"t":85.828,"x":null,"c":"Medium","a":10,"g":1.375},{"l":15,"t":86.118,"x":null,"c":"Medium","a":11,"g":0.875},{"l":16,"t":85.615,"x":null,"c":"Medium","a":12,"g":0.805},{"l":17,"t":85.203,"x":null,"c":"Medium","a":13,"g":0.391},{"l":18,"t":85.224,"x":null,"c":"Medium","a":14,"g":0.0},{"l":19,"t":85.729,"x":null,"c":"Medium","a":15,"g":0.0},{"l":20,"t":85.589,"x":null,"c":"Medium","a":16,"g":0.0},{"l":21,"t":85.833,"x":null,"c":"Medium","a":17,"g":0.0},{"l":22,"t":86.536,"x":null,"c":"Medium","a":18,"g":0.0},{"l":23,"t":86.685,"x":null,"c":"Medium","a":19,"g":0.399},{"l":24,"t":85.994,"x":null,"c":"Medium","a":20,"g":0.678},{"l":25,"t":85.287,"x":null,"c":"Medium","a":21,"g":0.613},{"l":26,"t":85.402,"x":null,"c":"Medium","a":22,"g":0.575},{"l":27,"t":85.544,"x":null,"c":"Medium","a":23,"g":0.531},{"l":28,"t":108.661,"x":"Pit in","c":"Medium","a":24,"g":3.547},{"l":29,"t":109.136,"x":"Pit out","c":"Medium","a":0,"g":14.374},{"l":30,"t":84.595,"x":null,"c":"Medium","a":1,"g":13.296},{"l":31,"t":84.816,"x":null,"c":"Medium","a":2,"g":12.428},{"l":32,"t":84.672,"x":null,"c":"Medium","a":3,"g":11.772},{"l":33,"t":84.976,"x":null,"c":"Medium","a":4,"g":11.332},{"l":34,"t":84.669,"x":null,"c":"Medium","a":5,"g":10.469},{"l":35,"t":84.421,"x":null,"c":"Medium","a":6,"g":9.693},{"l":36,"t":84.684,"x":null,"c":"Medium","a":7,"g":9.154},{"l":37,"t":84.463,"x":null,"c":"Medium","a":8,"g":8.266},{"l":38,"t":84.86,"x":null,"c":"Medium","a":9,"g":7.75},{"l":39,"t":84.725,"x":null,"c":"Medium","a":10,"g":7.498},{"l":40,"t":84.613,"x":null,"c":"Medium","a":11,"g":7.078},{"l":41,"t":84.577,"x":null,"c":"Medium","a":12,"g":6.393},{"l":42,"t":84.347,"x":null,"c":"Medium","a":13,"g":5.547},{"l":43,"t":84.478,"x":null,"c":"Medium","a":14,"g":4.688},{"l":44,"t":84.344,"x":null,"c":"Medium","a":15,"g":3.889},{"l":45,"t":84.037,"x":null,"c":"Medium","a":16,"g":2.938},{"l":46,"t":83.861,"x":null,"c":"Medium","a":17,"g":1.762},{"l":47,"t":84.128,"x":null,"c":"Medium","a":18,"g":0.965},{"l":48,"t":84.572,"x":null,"c":"Medium","a":19,"g":0.236},{"l":49,"t":88.582,"x":null,"c":"Medium","a":20,"g":0.86},{"l":50,"t":84.124,"x":null,"c":"Medium","a":21,"g":0.0},{"l":51,"t":84.398,"x":null,"c":"Medium","a":22,"g":0.0},{"l":52,"t":84.305,"x":null,"c":"Medium","a":23,"g":0.0},{"l":53,"t":83.504,"x":null,"c":"Medium","a":24,"g":0.0}]},{"id":"RUS","color":"#ff40e0","pts":[{"l":1,"t":89.162,"x":"Lap 1","c":"Medium","a":0,"g":0.367},{"l":2,"t":86.651,"x":null,"c":"Medium","a":1,"g":0.0},{"l":3,"t":119.148,"x":"Red flag","c":"Medium","a":2,"g":null},{"l":4,"t":1958.319,"x":"Red flag","c":"Hard","a":0,"g":null},{"l":5,"t":200.259,"x":"Formation lap","c":"Hard","a":1,"g":null},{"l":6,"t":166.237,"x":"Restart","c":"Hard","a":2,"g":0.0},{"l":7,"t":86.44,"x":null,"c":"Hard","a":3,"g":0.0},{"l":8,"t":86.093,"x":null,"c":"Hard","a":4,"g":0.0},{"l":9,"t":86.495,"x":null,"c":"Hard","a":5,"g":0.0},{"l":10,"t":86.305,"x":null,"c":"Hard","a":6,"g":0.0},{"l":11,"t":86.63,"x":null,"c":"Hard","a":7,"g":0.0},{"l":12,"t":87.352,"x":null,"c":"Hard","a":8,"g":0.744},{"l":13,"t":86.142,"x":null,"c":"Hard","a":9,"g":0.641},{"l":14,"t":86.549,"x":null,"c":"Hard","a":10,"g":0.797},{"l":15,"t":85.773,"x":null,"c":"Hard","a":11,"g":0.0},{"l":16,"t":85.742,"x":null,"c":"Hard","a":12,"g":0.0},{"l":17,"t":85.584,"x":null,"c":"Hard","a":13,"g":0.0},{"l":18,"t":86.152,"x":null,"c":"Hard","a":14,"g":0.581},{"l":19,"t":85.802,"x":null,"c":"Hard","a":15,"g":0.594},{"l":20,"t":85.606,"x":null,"c":"Hard","a":16,"g":0.578},{"l":21,"t":85.768,"x":null,"c":"Hard","a":17,"g":0.625},{"l":22,"t":86.496,"x":null,"c":"Hard","a":18,"g":0.458},{"l":23,"t":85.827,"x":null,"c":"Hard","a":19,"g":0.0},{"l":24,"t":85.642,"x":null,"c":"Hard","a":20,"g":0.0},{"l":25,"t":85.345,"x":null,"c":"Hard","a":21,"g":0.0},{"l":26,"t":85.505,"x":null,"c":"Hard","a":22,"g":0.0},{"l":27,"t":85.517,"x":null,"c":"Hard","a":23,"g":0.0},{"l":28,"t":105.699,"x":"VSC","c":"Hard","a":24,"g":0.0},{"l":29,"t":98.375,"x":"VSC","c":"Hard","a":25,"g":0.0},{"l":30,"t":85.66,"x":null,"c":"Hard","a":26,"g":0.0},{"l":31,"t":85.569,"x":null,"c":"Hard","a":27,"g":0.0},{"l":32,"t":85.34,"x":null,"c":"Hard","a":28,"g":0.0},{"l":33,"t":85.404,"x":null,"c":"Hard","a":29,"g":0.0},{"l":34,"t":85.412,"x":null,"c":"Hard","a":30,"g":0.0},{"l":35,"t":85.296,"x":null,"c":"Hard","a":31,"g":0.0},{"l":36,"t":85.223,"x":null,"c":"Hard","a":32,"g":0.0},{"l":37,"t":85.337,"x":null,"c":"Hard","a":33,"g":0.0},{"l":38,"t":85.386,"x":null,"c":"Hard","a":34,"g":0.0},{"l":39,"t":85.018,"x":null,"c":"Hard","a":35,"g":0.0},{"l":40,"t":85.094,"x":null,"c":"Hard","a":36,"g":0.0},{"l":41,"t":85.331,"x":null,"c":"Hard","a":37,"g":0.0},{"l":42,"t":85.137,"x":null,"c":"Hard","a":38,"g":0.0},{"l":43,"t":85.261,"x":null,"c":"Hard","a":39,"g":0.0},{"l":44,"t":85.128,"x":null,"c":"Hard","a":40,"g":0.0},{"l":45,"t":85.183,"x":null,"c":"Hard","a":41,"g":0.0},{"l":46,"t":84.961,"x":null,"c":"Hard","a":42,"g":0.0},{"l":47,"t":84.861,"x":null,"c":"Hard","a":43,"g":0.0},{"l":48,"t":85.276,"x":null,"c":"Hard","a":44,"g":0.0},{"l":49,"t":87.975,"x":null,"c":"Hard","a":45,"g":0.0},{"l":50,"t":86.206,"x":null,"c":"Hard","a":46,"g":1.313},{"l":51,"t":84.39,"x":null,"c":"Hard","a":47,"g":1.282},{"l":52,"t":84.977,"x":null,"c":"Hard","a":48,"g":1.96},{"l":53,"t":85.486,"x":null,"c":"Hard","a":49,"g":3.942}]},{"id":"VER","color":"#ffb300","pts":[{"l":1,"t":89.896,"x":"Lap 1","c":"Soft","a":0,"g":1.101},{"l":2,"t":87.174,"x":null,"c":"Soft","a":1,"g":1.469},{"l":3,"t":125.983,"x":"Red flag","c":"Soft","a":2,"g":null},{"l":4,"t":1956.913,"x":"Red flag","c":"Medium","a":0,"g":null},{"l":5,"t":198.4,"x":"Formation lap","c":"Medium","a":1,"g":null},{"l":6,"t":162.824,"x":"Restart","c":"Medium","a":2,"g":1.563},{"l":7,"t":86.328,"x":null,"c":"Medium","a":3,"g":1.277},{"l":8,"t":86.407,"x":null,"c":"Medium","a":4,"g":1.756},{"l":9,"t":86.096,"x":null,"c":"Medium","a":5,"g":1.3},{"l":10,"t":85.609,"x":null,"c":"Medium","a":6,"g":0.666},{"l":11,"t":86.154,"x":null,"c":"Medium","a":7,"g":0.216},{"l":12,"t":86.438,"x":null,"c":"Medium","a":8,"g":0.0},{"l":13,"t":86.28,"x":null,"c":"Medium","a":9,"g":0.0},{"l":14,"t":86.411,"x":null,"c":"Medium","a":10,"g":0.0},{"l":15,"t":86.958,"x":null,"c":"Medium","a":11,"g":0.391},{"l":16,"t":86.445,"x":null,"c":"Medium","a":12,"g":1.187},{"l":17,"t":85.419,"x":null,"c":"Medium","a":13,"g":1.079},{"l":18,"t":85.467,"x":null,"c":"Medium","a":14,"g":0.889},{"l":19,"t":86.426,"x":null,"c":"Medium","a":15,"g":1.594},{"l":20,"t":86.073,"x":null,"c":"Medium","a":16,"g":2.016},{"l":21,"t":86.171,"x":null,"c":"Medium","a":17,"g":2.375},{"l":22,"t":86.062,"x":null,"c":"Medium","a":18,"g":1.809},{"l":23,"t":85.85,"x":null,"c":"Medium","a":19,"g":1.413},{"l":24,"t":85.725,"x":null,"c":"Medium","a":20,"g":1.477},{"l":25,"t":85.377,"x":null,"c":"Medium","a":21,"g":1.533},{"l":26,"t":85.706,"x":null,"c":"Medium","a":22,"g":1.643},{"l":27,"t":85.81,"x":null,"c":"Medium","a":23,"g":2.0},{"l":28,"t":109.197,"x":"Pit in","c":"Medium","a":24,"g":5.594},{"l":29,"t":108.394,"x":"Pit out","c":"Hard","a":0,"g":15.484},{"l":30,"t":85.13,"x":null,"c":"Hard","a":1,"g":15.135},{"l":31,"t":84.514,"x":null,"c":"Hard","a":2,"g":13.903},{"l":32,"t":85.391,"x":null,"c":"Hard","a":3,"g":13.96},{"l":33,"t":84.9,"x":null,"c":"Hard","a":4,"g":13.504},{"l":34,"t":85.025,"x":null,"c":"Hard","a":5,"g":13.037},{"l":35,"t":84.816,"x":null,"c":"Hard","a":6,"g":12.491},{"l":36,"t":84.677,"x":null,"c":"Hard","a":7,"g":12.078},{"l":37,"t":84.242,"x":null,"c":"Hard","a":8,"g":10.969},{"l":38,"t":84.705,"x":null,"c":"Hard","a":9,"g":10.25},{"l":39,"t":84.614,"x":null,"c":"Hard","a":10,"g":9.882},{"l":40,"t":86.643,"x":null,"c":"Hard","a":11,"g":11.523},{"l":41,"t":87.132,"x":null,"c":"Hard","a":12,"g":13.239},{"l":42,"t":85.533,"x":null,"c":"Hard","a":13,"g":13.672},{"l":43,"t":85.03,"x":null,"c":"Hard","a":14,"g":13.255},{"l":44,"t":85.158,"x":null,"c":"Hard","a":15,"g":13.471},{"l":45,"t":85.411,"x":null,"c":"Hard","a":16,"g":13.782},{"l":46,"t":85.235,"x":null,"c":"Hard","a":17,"g":13.877},{"l":47,"t":85.209,"x":null,"c":"Hard","a":18,"g":14.19},{"l":48,"t":84.844,"x":null,"c":"Hard","a":19,"g":13.946},{"l":49,"t":85.023,"x":null,"c":"Hard","a":20,"g":10.875},{"l":50,"t":85.392,"x":null,"c":"Hard","a":21,"g":11.428},{"l":51,"t":85.419,"x":null,"c":"Hard","a":22,"g":12.408},{"l":52,"t":85.373,"x":null,"c":"Hard","a":23,"g":13.412},{"l":53,"t":84.804,"x":null,"c":"Hard","a":24,"g":14.712}]},{"id":"NOR","color":"#a0ff00","pts":[{"l":1,"t":92.016,"x":"Lap 1","c":"Medium","a":0,"g":3.221},{"l":2,"t":86.915,"x":null,"c":"Medium","a":1,"g":3.109},{"l":3,"t":135.827,"x":"Red flag","c":"Medium","a":2,"g":null},{"l":4,"t":1953.175,"x":"Red flag","c":"Hard","a":0,"g":null},{"l":5,"t":197.849,"x":"Formation lap","c":"Hard","a":1,"g":null},{"l":6,"t":158.44,"x":"Restart","c":"Hard","a":2,"g":4.264},{"l":7,"t":86.993,"x":null,"c":"Hard","a":3,"g":4.896},{"l":8,"t":86.433,"x":null,"c":"Hard","a":4,"g":5.215},{"l":9,"t":86.203,"x":null,"c":"Hard","a":5,"g":4.892},{"l":10,"t":86.591,"x":null,"c":"Hard","a":6,"g":5.239},{"l":11,"t":86.238,"x":null,"c":"Hard","a":7,"g":4.863},{"l":12,"t":86.213,"x":null,"c":"Hard","a":8,"g":4.491},{"l":13,"t":86.07,"x":null,"c":"Hard","a":9,"g":4.345},{"l":14,"t":86.06,"x":null,"c":"Hard","a":10,"g":3.984},{"l":15,"t":86.201,"x":null,"c":"Hard","a":11,"g":3.578},{"l":16,"t":86.262,"x":null,"c":"Hard","a":12,"g":4.237},{"l":17,"t":86.549,"x":null,"c":"Hard","a":13,"g":5.079},{"l":18,"t":86.456,"x":null,"c":"Hard","a":14,"g":5.981},{"l":19,"t":86.99,"x":null,"c":"Hard","a":15,"g":7.281},{"l":20,"t":88.809,"x":null,"c":"Hard","a":16,"g":10.328},{"l":21,"t":86.728,"x":null,"c":"Hard","a":17,"g":11.317},{"l":22,"t":87.1,"x":null,"c":"Hard","a":18,"g":11.758},{"l":23,"t":85.706,"x":null,"c":"Hard","a":19,"g":11.397},{"l":24,"t":85.988,"x":null,"c":"Hard","a":20,"g":11.615},{"l":25,"t":86.13,"x":null,"c":"Hard","a":21,"g":12.394},{"l":26,"t":85.864,"x":null,"c":"Hard","a":22,"g":12.686},{"l":27,"t":86.106,"x":null,"c":"Hard","a":23,"g":13.399},{"l":28,"t":111.146,"x":"VSC","c":"Hard","a":24,"g":18.795},{"l":29,"t":91.49,"x":"VSC","c":"Hard","a":25,"g":11.827},{"l":30,"t":86.322,"x":null,"c":"Hard","a":26,"g":12.761},{"l":31,"t":86.391,"x":null,"c":"Hard","a":27,"g":13.324},{"l":32,"t":85.685,"x":null,"c":"Hard","a":28,"g":13.678},{"l":33,"t":86.434,"x":null,"c":"Hard","a":29,"g":14.723},{"l":34,"t":85.191,"x":null,"c":"Hard","a":30,"g":14.453},{"l":35,"t":84.971,"x":null,"c":"Hard","a":31,"g":14.09},{"l":36,"t":85.352,"x":null,"c":"Hard","a":32,"g":14.265},{"l":37,"t":85.22,"x":null,"c":"Hard","a":33,"g":14.178},{"l":38,"t":85.288,"x":null,"c":"Hard","a":34,"g":14.0},{"l":39,"t":85.213,"x":null,"c":"Hard","a":35,"g":14.414},{"l":40,"t":85.162,"x":null,"c":"Hard","a":36,"g":14.351},{"l":41,"t":86.173,"x":null,"c":"Hard","a":37,"g":15.279},{"l":42,"t":85.067,"x":null,"c":"Hard","a":38,"g":15.063},{"l":43,"t":85.482,"x":null,"c":"Hard","a":39,"g":15.329},{"l":44,"t":85.215,"x":null,"c":"Hard","a":40,"g":15.441},{"l":45,"t":84.873,"x":null,"c":"Hard","a":41,"g":15.235},{"l":46,"t":85.143,"x":null,"c":"Hard","a":42,"g":15.371},{"l":47,"t":85.234,"x":null,"c":"Hard","a":43,"g":15.624},{"l":48,"t":84.864,"x":null,"c":"Hard","a":44,"g":15.279},{"l":49,"t":86.503,"x":null,"c":"Hard","a":45,"g":14.235},{"l":50,"t":85.327,"x":null,"c":"Hard","a":46,"g":14.217},{"l":51,"t":86.589,"x":null,"c":"Hard","a":47,"g":16.408},{"l":52,"t":85.316,"x":null,"c":"Hard","a":48,"g":17.297},{"l":53,"t":85.21,"x":null,"c":"Hard","a":49,"g":19.003}]},{"id":"PIA","color":"#00e5ff","pts":[{"l":1,"t":90.345,"x":"Lap 1","c":"Medium","a":0,"g":1.55},{"l":2,"t":87.486,"x":null,"c":"Medium","a":1,"g":2.062},{"l":3,"t":133.714,"x":"Red flag","c":"Medium","a":2,"g":null},{"l":4,"t":1954.257,"x":"Red flag","c":"Hard","a":0,"g":null},{"l":5,"t":196.62,"x":"Formation lap","c":"Hard","a":1,"g":null},{"l":6,"t":160.368,"x":"Restart","c":"Hard","a":2,"g":3.046},{"l":7,"t":87.432,"x":null,"c":"Hard","a":3,"g":3.94},{"l":8,"t":86.051,"x":null,"c":"Hard","a":4,"g":3.923},{"l":9,"t":85.978,"x":null,"c":"Hard","a":5,"g":3.469},{"l":10,"t":86.321,"x":null,"c":"Hard","a":6,"g":3.414},{"l":11,"t":86.086,"x":null,"c":"Hard","a":7,"g":2.999},{"l":12,"t":85.975,"x":null,"c":"Hard","a":8,"g":2.267},{"l":13,"t":86.547,"x":null,"c":"Hard","a":9,"g":2.641},{"l":14,"t":86.111,"x":null,"c":"Hard","a":10,"g":2.328},{"l":15,"t":86.233,"x":null,"c":"Hard","a":11,"g":1.938},{"l":16,"t":86.723,"x":null,"c":"Hard","a":12,"g":2.994},{"l":17,"t":86.552,"x":null,"c":"Hard","a":13,"g":4.001},{"l":18,"t":86.764,"x":null,"c":"Hard","a":14,"g":5.13},{"l":19,"t":85.646,"x":null,"c":"Hard","a":15,"g":5.063},{"l":20,"t":86.094,"x":null,"c":"Hard","a":16,"g":5.453},{"l":21,"t":86.231,"x":null,"c":"Hard","a":17,"g":5.859},{"l":22,"t":86.083,"x":null,"c":"Hard","a":18,"g":5.491},{"l":23,"t":86.811,"x":null,"c":"Hard","a":19,"g":5.964},{"l":24,"t":85.926,"x":null,"c":"Hard","a":20,"g":6.232},{"l":25,"t":85.884,"x":null,"c":"Hard","a":21,"g":6.799},{"l":26,"t":86.143,"x":null,"c":"Hard","a":22,"g":7.405},{"l":27,"t":86.106,"x":null,"c":"Hard","a":23,"g":7.984},{"l":28,"t":109.065,"x":"VSC","c":"Hard","a":24,"g":11.34},{"l":29,"t":92.536,"x":"VSC","c":"Hard","a":25,"g":5.386},{"l":30,"t":85.915,"x":null,"c":"Hard","a":26,"g":5.887},{"l":31,"t":85.967,"x":null,"c":"Hard","a":27,"g":6.208},{"l":32,"t":86.02,"x":null,"c":"Hard","a":28,"g":6.864},{"l":33,"t":86.251,"x":null,"c":"Hard","a":29,"g":7.645},{"l":34,"t":86.035,"x":null,"c":"Hard","a":30,"g":8.297},{"l":35,"t":85.597,"x":null,"c":"Hard","a":31,"g":8.485},{"l":36,"t":85.544,"x":null,"c":"Hard","a":32,"g":8.855},{"l":37,"t":86.128,"x":null,"c":"Hard","a":33,"g":9.719},{"l":38,"t":85.315,"x":null,"c":"Hard","a":34,"g":9.562},{"l":39,"t":86.325,"x":null,"c":"Hard","a":35,"g":10.991},{"l":40,"t":86.156,"x":null,"c":"Hard","a":36,"g":12.039},{"l":41,"t":86.152,"x":null,"c":"Hard","a":37,"g":12.864},{"l":42,"t":85.692,"x":null,"c":"Hard","a":38,"g":13.563},{"l":43,"t":86.242,"x":null,"c":"Hard","a":39,"g":14.383},{"l":44,"t":85.194,"x":null,"c":"Hard","a":40,"g":14.409},{"l":45,"t":85.125,"x":null,"c":"Hard","a":41,"g":14.422},{"l":46,"t":85.313,"x":null,"c":"Hard","a":42,"g":14.7},{"l":47,"t":85.385,"x":null,"c":"Hard","a":43,"g":15.214},{"l":48,"t":85.755,"x":null,"c":"Hard","a":44,"g":15.78},{"l":49,"t":85.458,"x":null,"c":"Hard","a":45,"g":13.11},{"l":50,"t":85.525,"x":null,"c":"Hard","a":46,"g":13.844},{"l":51,"t":86.314,"x":null,"c":"Hard","a":47,"g":15.783},{"l":52,"t":85.521,"x":null,"c":"Hard","a":48,"g":16.911},{"l":53,"t":85.834,"x":null,"c":"Hard","a":49,"g":19.241}]}],"bands":[[3,5,"Red flag"],[28,29,"VSC"]],"leaders":{"1":"GAS","2":"RUS","3":"RUS","4":"RUS","5":"RUS","6":"RUS","7":"RUS","8":"RUS","9":"RUS","10":"RUS","11":"RUS","12":"VER","13":"VER","14":"VER","15":"RUS","16":"RUS","17":"RUS","18":"ANT","19":"ANT","20":"ANT","21":"ANT","22":"ANT","23":"RUS","24":"RUS","25":"RUS","26":"RUS","27":"RUS","28":"RUS","29":"RUS","30":"RUS","31":"RUS","32":"RUS","33":"RUS","34":"RUS","35":"RUS","36":"RUS","37":"RUS","38":"RUS","39":"RUS","40":"RUS","41":"RUS","42":"RUS","43":"RUS","44":"RUS","45":"RUS","46":"RUS","47":"RUS","48":"RUS","49":"RUS","50":"ANT","51":"ANT","52":"ANT","53":"ANT"},"total":53},"raceStints":{"rows":[{"id":"ANT","pos":"P1","dnf":false,"laps":53,"stints":[{"n":1,"c":"Hard","a":1,"b":3,"age":0},{"n":2,"c":"Medium","a":4,"b":28,"age":0},{"n":3,"c":"Medium","a":29,"b":53,"age":0}],"pits":[{"lap":28,"lane":24.963}]},{"id":"RUS","pos":"P2","dnf":false,"laps":53,"stints":[{"n":1,"c":"Medium","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":53,"age":0}],"pits":[]},{"id":"VER","pos":"P3","dnf":false,"laps":53,"stints":[{"n":1,"c":"Soft","a":1,"b":3,"age":0},{"n":2,"c":"Medium","a":4,"b":28,"age":0},{"n":3,"c":"Hard","a":29,"b":53,"age":0}],"pits":[{"lap":28,"lane":24.933}]},{"id":"NOR","pos":"P4","dnf":false,"laps":53,"stints":[{"n":1,"c":"Medium","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":53,"age":0}],"pits":[]},{"id":"PIA","pos":"P5","dnf":false,"laps":53,"stints":[{"n":1,"c":"Medium","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":53,"age":0}],"pits":[]},{"id":"HAM","pos":"P6","dnf":false,"laps":53,"stints":[{"n":1,"c":"Soft","a":1,"b":3,"age":0},{"n":2,"c":"Medium","a":4,"b":53,"age":0}],"pits":[]},{"id":"GAS","pos":"P7","dnf":false,"laps":53,"stints":[{"n":1,"c":"Medium","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":53,"age":0}],"pits":[]},{"id":"LIN","pos":"P8","dnf":false,"laps":53,"stints":[{"n":1,"c":"Medium","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":53,"age":0}],"pits":[]},{"id":"COL","pos":"P9","dnf":false,"laps":53,"stints":[{"n":1,"c":"Medium","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":53,"age":0}],"pits":[]},{"id":"TSU","pos":"P10","dnf":false,"laps":53,"stints":[{"n":1,"c":"Hard","a":1,"b":3,"age":0},{"n":2,"c":"Medium","a":4,"b":53,"age":0}],"pits":[]},{"id":"BOR","pos":"P11","dnf":false,"laps":53,"stints":[{"n":1,"c":"Soft","a":1,"b":3,"age":0},{"n":2,"c":"Medium","a":4,"b":53,"age":0}],"pits":[]},{"id":"HUL","pos":"P12","dnf":false,"laps":53,"stints":[{"n":1,"c":"Medium","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":27,"age":0},{"n":3,"c":"Medium","a":28,"b":53,"age":3}],"pits":[{"lap":27,"lane":24.246}]},{"id":"SAI","pos":"P13","dnf":false,"laps":53,"stints":[{"n":1,"c":"Soft","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":27,"age":0},{"n":3,"c":"Medium","a":28,"b":53,"age":0}],"pits":[{"lap":27,"lane":24.57}]},{"id":"LAW","pos":"P14","dnf":false,"laps":53,"stints":[{"n":1,"c":"Medium","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":12,"age":0},{"n":3,"c":"Medium","a":13,"b":53,"age":3}],"pits":[{"lap":12,"lane":31.197}]},{"id":"BEA","pos":"P15","dnf":false,"laps":53,"stints":[{"n":1,"c":"Soft","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":53,"age":0}],"pits":[]},{"id":"OCO","pos":"P16","dnf":false,"laps":52,"stints":[{"n":1,"c":"Soft","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":27,"age":0},{"n":3,"c":"Medium","a":28,"b":52,"age":0}],"pits":[{"lap":27,"lane":27.2}]},{"id":"ALB","pos":"P17","dnf":false,"laps":52,"stints":[{"n":1,"c":"Medium","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":46,"age":0},{"n":3,"c":"Soft","a":47,"b":52,"age":0}],"pits":[{"lap":46,"lane":26.394}]},{"id":"PER","pos":"P18","dnf":false,"laps":52,"stints":[{"n":1,"c":"Soft","a":1,"b":3,"age":0},{"n":2,"c":"Soft","a":4,"b":27,"age":0},{"n":3,"c":"Medium","a":28,"b":52,"age":0}],"pits":[{"lap":27,"lane":28.458}]},{"id":"BOT","pos":"P19","dnf":false,"laps":51,"stints":[{"n":1,"c":"Soft","a":1,"b":3,"age":0},{"n":2,"c":"Medium","a":4,"b":27,"age":0},{"n":3,"c":"Soft","a":28,"b":51,"age":0}],"pits":[{"lap":27,"lane":35.251}]},{"id":"STR","pos":"DNF","dnf":true,"laps":26,"stints":[{"n":1,"c":"Soft","a":1,"b":3,"age":0},{"n":2,"c":"Hard","a":4,"b":26,"age":0}],"pits":[]},{"id":"ALO","pos":"DNF","dnf":true,"laps":23,"stints":[{"n":1,"c":"Hard","a":1,"b":3,"age":0},{"n":2,"c":"Soft","a":4,"b":23,"age":0}],"pits":[]},{"id":"LEC","pos":"DNF","dnf":true,"laps":1,"stints":[{"n":1,"c":"Soft","a":1,"b":1,"age":0}],"pits":[]}],"total":53},"telemetry":{"what":"fastest race laps","series":[{"id":"ANT","color":"#2f9bff","lap":53,"time":"1:23.504","tyre":"Medium"},{"id":"RUS","color":"#ff40e0","lap":51,"time":"1:24.390","tyre":"Hard"}],"data":{"ANT":{"d":[0,39,61,90,112,133,155,177,203,225,244,269,295,314,343,358,380,406,428,443,472,487,531,567,600,614,636,675,689,717,738,765,777,793,806,824,838,845,857,868,877,882,887,893,897,903,907,914,917,922,927,934,939,945,953,963,973,982,992,1006,1016,1028,1037,1051,1060,1077,1095,1119,1133,1155,1167,1182,1200,1215,1230,1249,1284,1320,1346,1366,1383,1409,1423,1483,1503,1524,1537,1554,1574,1605,1635,1661,1688,1701,1714,1738,1758,1774,1798,1818,1841,1872,1901,1918,1944,1963,1979,2000,2017,2029,2044,2058,2068,2076,2086,2100,2112,2126,2132,2146,2156,2162,2174,2186,2197,2205,2219,2237,2262,2280,2292,2301,2319,2346,2363,2378,2391,2411,2437,2483,2505,2517,2532,2546,2574,2597,2609,2631,2646,2661,2671,2681,2696,2709,2727,2738,2750,2779,2788,2797,2814,2830,2842,2850,2864,2875,2892,2906,2937,2953,2969,2985,3018,3047,3062,3074,3095,3124,3220,3250,3290,3324,3341,3371,3401,3425,3442,3463,3483,3507,3524,3548,3573,3603,3624,3655,3676,3690,3710,3740,3753,3770,3792,3805,3824,3839,3856,3872,3886,3902,3913,3928,3941,3962,3971,3980,3991,4008,4020,4040,4055,4073,4084,4098,4120,4146,4160,4189,4207,4228,4243,4268,4286,4299,4315,4331,4344,4374,4397,4417,4441,4468,4496,4530,4555,4576,4594,4612,4629,4654,4668,4686,4704,4722,4747,4768,4797,4818,4846,4878,4914,4942,4970,5000,5030,5048,5065,5081,5108,5129,5143,5161,5180,5196,5223,5245,5267,5277,5290,5309,5331,5345,5371,5403,5415,5430,5442,5455,5479,5508,5527,5563,5597,5613,5627,5644,5658,5671,5695,5723,5740,5758,5775,5793],"s":[317,320,321,322,324,324,326,327,327,328,329,329,329,330,329,329,328,327,327,326,327,326,325,324,324,323,323,315,312,307,302,293,284,252,223,175,146,137,115,99,93,89,86,79,78,81,80,77,76,72,71,75,78,91,98,114,128,138,153,169,179,189,198,206,213,224,230,242,248,256,260,265,269,273,277,282,287,291,294,296,296,298,299,300,301,301,301,300,300,299,298,295,295,296,296,296,297,297,298,298,299,299,295,292,288,283,279,264,226,201,171,155,140,131,122,114,111,123,124,126,132,134,148,158,167,169,177,185,195,201,204,204,212,216,221,224,226,229,225,207,199,199,202,203,207,212,215,218,221,223,225,227,229,231,229,229,225,204,195,192,185,179,177,177,182,189,200,208,223,232,238,245,253,262,266,269,275,280,294,297,298,299,300,301,302,303,303,304,305,305,306,307,307,307,307,307,307,305,302,294,292,289,285,282,279,266,242,218,207,197,195,187,187,192,203,205,207,214,216,225,231,233,243,246,251,255,258,262,266,267,272,275,280,282,285,288,290,294,297,299,303,306,309,311,314,315,316,317,316,316,317,317,317,317,317,317,317,317,318,317,317,312,304,297,282,262,239,232,213,203,203,194,196,200,208,214,226,230,234,240,249,253,258,266,266,270,273,275,278,284,289,295,298,300,302,304,305,305,308,310,310,311,313,313],"th":[100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,0,0,0,0,0,2,17,19,0,0,1,9,12,18,39,50,57,58,69,76,85,92,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,55,0,0,0,0,0,0,0,0,0,2,39,56,45,50,59,67,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,7,50,55,72,74,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,13,29,46,61,78,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,10,0,0,0,1,2,2,9,43,60,86,81,76,76,82,85,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,86,0,0,0,0,0,0,17,21,48,67,71,79,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100],"g":[8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,7,7,7,5,3,3,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,5,3,3,2,2,2,2,2,2,2,2,2,3,3,3,3,3,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,4,5,5,6,6,6,6,6,6,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,7,7,7,7,7,7,7,5,5,4,4,4,4,4,4,4,5,5,5,5,5,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,7,6,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8]},"RUS":{"d":[0,21,36,65,90,115,129,147,176,209,252,278,299,329,361,405,419,438,478,507,540,565,587,624,646,682,703,720,745,761,786,797,808,822,834,841,854,863,873,880,890,904,913,918,923,929,935,943,947,951,957,963,967,972,976,982,988,995,1000,1010,1023,1042,1057,1072,1089,1111,1124,1151,1165,1185,1209,1221,1249,1277,1313,1326,1362,1392,1416,1433,1457,1471,1488,1512,1536,1568,1589,1610,1623,1655,1679,1707,1735,1773,1794,1826,1840,1882,1906,1934,1958,1977,1993,2005,2024,2048,2062,2072,2086,2100,2106,2115,2122,2128,2136,2142,2157,2165,2170,2176,2187,2196,2208,2218,2239,2249,2265,2276,2289,2300,2320,2330,2356,2378,2401,2411,2424,2439,2456,2466,2479,2493,2508,2527,2535,2591,2611,2620,2636,2646,2655,2665,2677,2694,2704,2717,2730,2743,2763,2785,2808,2821,2837,2845,2857,2872,2892,2909,2924,2938,2958,2976,2991,3005,3027,3042,3071,3093,3121,3133,3153,3166,3189,3216,3236,3250,3274,3291,3312,3333,3351,3380,3394,3422,3451,3472,3487,3519,3541,3570,3595,3613,3628,3667,3682,3714,3740,3757,3785,3809,3833,3851,3869,3884,3894,3920,3930,3950,3960,3969,3984,4001,4014,4032,4042,4053,4063,4077,4092,4110,4140,4156,4185,4208,4219,4237,4249,4264,4280,4299,4318,4343,4373,4400,4413,4440,4454,4474,4495,4509,4578,4603,4624,4641,4673,4694,4715,4747,4768,4793,4811,4825,4839,4857,4882,4900,4915,4939,4978,5018,5041,5056,5067,5093,5115,5140,5148,5157,5168,5185,5194,5204,5213,5224,5233,5245,5266,5278,5295,5311,5335,5351,5368,5388,5412,5427,5439,5464,5502,5515,5528,5541,5555,5575,5599,5613,5634,5669,5694,5731,5767,5793],"s":[319,320,320,320,321,322,321,322,322,323,324,323,324,324,324,324,324,324,325,325,326,326,327,326,324,317,314,311,307,297,260,233,222,191,173,157,139,123,115,105,97,86,78,77,80,76,72,67,66,68,74,82,88,94,98,106,114,124,133,143,157,178,192,205,217,228,235,247,252,260,267,271,279,285,292,293,298,301,303,304,306,307,306,308,309,311,311,310,311,311,310,310,311,311,312,312,313,312,311,305,302,292,269,259,228,191,164,151,131,119,114,111,106,104,109,116,119,118,122,125,133,133,154,161,176,181,187,191,195,199,206,210,215,221,225,227,230,226,213,210,201,196,190,186,186,197,200,204,209,211,213,217,219,222,224,226,229,230,226,214,191,186,179,175,173,174,181,192,203,211,222,232,239,244,255,260,269,274,282,286,290,293,296,302,304,306,308,310,313,315,316,317,317,318,319,320,320,322,322,323,323,323,323,324,324,321,318,316,308,305,284,250,232,209,203,185,181,174,176,178,188,195,200,204,206,209,212,218,227,235,243,248,255,260,262,267,267,274,277,282,285,291,296,299,301,303,305,308,308,308,311,311,312,312,314,314,314,316,316,317,318,318,318,319,320,320,318,315,307,297,276,255,247,223,206,197,192,191,191,191,193,194,197,200,201,205,213,219,228,232,242,247,255,259,267,272,274,279,286,291,293,297,300,304,308,309,314,318,321,325,328,329],"th":[100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,1,0,0,0,0,0,0,0,0,0,0,0,0,0,21,4,0,0,7,14,25,39,46,49,53,59,64,67,73,82,83,97,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,0,0,0,0,3,24,41,55,25,37,46,50,75,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,8,0,0,0,0,7,56,57,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,3,5,42,56,65,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,37,56,67,81,72,64,70,71,75,79,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,14,29,37,47,55,62,65,68,72,73,76,88,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100],"g":[8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,7,7,7,7,7,7,7,6,3,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,3,4,4,5,5,5,5,6,6,6,6,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,7,7,7,7,7,6,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,4,4,4,4,4,4,4,5,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,4,4,4,4,4,4,5,5,5,6,6,6,6,6,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,7,7,7,5,4,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,5,4,4,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,6,6,6,6,6,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8]}}},"poleTelemetry":{"what":"best qualifying laps","series":[{"id":"GAS","color":"#ff8a8a","lap":17,"time":"1:21.786","tyre":"Soft"},{"id":"RUS","color":"#ff40e0","lap":16,"time":"1:21.846","tyre":"Soft"}],"data":{"GAS":{"d":[0,20,34,65,82,103,118,150,172,190,223,238,264,301,338,376,398,413,432,451,469,503,522,544,559,585,600,618,633,659,689,703,722,764,783,797,812,830,844,855,861,866,874,886,890,898,904,910,915,923,926,932,936,939,943,946,951,958,966,971,977,986,998,1009,1021,1035,1047,1063,1083,1104,1122,1142,1159,1173,1188,1215,1234,1262,1278,1294,1323,1339,1356,1375,1399,1422,1448,1472,1488,1502,1529,1545,1559,1572,1596,1613,1646,1663,1679,1703,1716,1733,1750,1780,1811,1838,1861,1889,1906,1923,1943,1963,1987,2014,2068,2095,2112,2143,2156,2184,2207,2224,2236,2241,2250,2261,2269,2277,2289,2311,2319,2341,2350,2376,2387,2396,2410,2422,2434,2456,2471,2486,2501,2511,2529,2544,2559,2576,2587,2596,2610,2621,2642,2651,2667,2682,2691,2703,2720,2737,2755,2772,2782,2800,2813,2827,2837,2853,2875,2885,2900,2915,2925,2938,2956,2976,2999,3014,3040,3064,3083,3109,3127,3148,3163,3189,3201,3227,3257,3284,3301,3322,3350,3381,3399,3434,3456,3474,3492,3510,3535,3550,3576,3590,3612,3641,3670,3692,3710,3724,3753,3774,3796,3821,3839,3857,3885,3955,3975,3998,4019,4029,4052,4063,4075,4085,4094,4109,4120,4133,4152,4171,4196,4216,4243,4258,4275,4300,4312,4334,4356,4375,4407,4424,4450,4470,4507,4538,4579,4599,4624,4651,4679,4692,4713,4737,4810,4831,4855,4883,4904,4925,4960,4995,5037,5061,5085,5113,5133,5149,5174,5186,5198,5207,5219,5240,5257,5284,5294,5304,5320,5335,5346,5359,5373,5392,5411,5422,5450,5476,5488,5508,5525,5537,5557,5575,5596,5608,5632,5653,5668,5684,5711,5730,5761,5793],"s":[303,308,310,316,319,322,325,328,330,332,334,335,337,338,340,341,341,341,342,340,340,339,339,338,338,337,337,336,336,336,334,334,333,305,272,243,203,173,146,125,115,107,98,92,87,83,82,83,79,76,74,71,73,77,82,87,94,101,116,120,131,142,159,176,186,199,208,220,230,239,247,256,261,265,270,278,282,288,290,293,295,297,298,300,301,302,302,303,304,304,305,305,305,305,305,305,303,303,303,304,304,304,306,307,308,308,308,308,308,308,308,308,308,308,308,308,308,308,308,308,308,118,125,127,129,134,142,149,157,178,180,191,193,203,206,209,212,216,219,224,226,229,232,234,232,223,219,213,209,207,205,206,210,211,213,214,216,218,222,224,228,231,233,235,237,239,241,239,214,204,197,192,187,184,191,207,217,226,238,249,258,265,272,277,282,290,292,298,304,308,311,314,316,320,321,324,326,328,329,330,330,331,330,330,330,328,330,328,328,328,327,326,326,326,325,326,316,210,195,186,191,197,208,210,216,223,225,232,236,240,249,254,257,262,268,270,273,277,280,284,289,292,297,298,301,304,307,310,312,312,313,312,313,314,314,314,316,316,316,317,318,318,319,318,315,313,293,268,251,238,223,219,212,211,212,215,221,226,231,231,235,238,241,243,246,248,252,254,258,260,262,263,264,265,267,268,271,272,275,276,278,280,281,283,286,288],"th":[100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,0,0,0,0,0,8,20,0,0,0,0,22,41,46,48,55,61,72,77,82,97,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,104,104,104,104,104,104,104,104,104,104,104,104,104,60,45,48,56,76,86,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,21,0,1,15,8,26,86,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,38,69,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,5,0,2,55,86,100,81,87,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,94,0,0,0,0,0,13,51,68,76,82,100,94,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100],"g":[7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,5,3,3,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,3,3,4,4,4,5,5,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,3,2,2,2,2,2,3,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,5,4,4,4,4,4,4,5,5,5,6,6,6,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,4,4,4,4,5,5,5,5,5,5,5,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,6,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7]},"RUS":{"d":[0,24,52,66,94,123,149,182,216,235,257,295,322,348,364,383,413,440,471,528,558,577,600,630,661,691,721,736,765,789,812,827,836,849,858,865,880,892,899,903,912,917,922,926,934,939,944,951,954,960,968,978,990,998,1003,1011,1020,1029,1047,1057,1071,1080,1097,1107,1120,1131,1150,1172,1184,1198,1235,1253,1269,1288,1317,1343,1366,1383,1396,1419,1456,1470,1501,1521,1545,1565,1596,1610,1634,1651,1665,1678,1692,1709,1729,1752,1766,1780,1800,1824,1844,1865,1889,1906,1930,1958,1985,2008,2029,2045,2056,2066,2082,2092,2105,2112,2118,2129,2136,2142,2150,2159,2169,2181,2192,2200,2207,2222,2232,2240,2248,2263,2274,2298,2310,2322,2339,2349,2362,2374,2397,2421,2442,2461,2481,2493,2506,2520,2534,2550,2568,2606,2625,2637,2659,2669,2690,2708,2726,2750,2761,2777,2797,2810,2821,2837,2863,2871,2895,2904,2931,2944,2954,2970,2983,2997,3022,3040,3058,3076,3089,3111,3130,3150,3173,3190,3204,3224,3242,3273,3287,3312,3334,3348,3366,3392,3417,3443,3469,3484,3509,3528,3546,3561,3583,3616,3631,3657,3682,3701,3723,3756,3789,3825,3846,3876,3899,3915,3935,3947,3962,3972,3989,3998,4017,4039,4059,4072,4088,4110,4136,4150,4180,4198,4213,4228,4243,4265,4278,4300,4314,4333,4360,4387,4408,4425,4439,4467,4488,4510,4535,4552,4570,4599,4686,4718,4758,4795,4813,4849,4867,4886,4900,4915,4937,4951,4970,4995,5020,5051,5073,5098,5111,5126,5145,5155,5171,5187,5200,5224,5236,5256,5271,5300,5323,5356,5372,5392,5414,5437,5449,5466,5486,5548,5566,5587,5611,5629,5648,5679,5710,5748,5770,5793],"s":[303,309,314,317,321,325,329,331,335,336,337,339,341,342,342,343,342,342,342,340,340,339,339,339,338,337,336,336,320,280,239,214,192,174,156,139,119,105,99,95,87,83,80,81,82,78,74,71,69,71,82,95,113,123,135,146,158,169,185,194,207,211,222,230,235,238,247,255,260,264,275,279,282,285,290,294,296,298,299,300,302,303,304,305,306,306,306,306,307,304,304,303,301,301,302,303,303,303,304,305,305,306,307,308,308,309,303,282,253,215,192,172,147,135,127,119,114,110,109,113,122,126,130,133,143,151,160,171,179,182,189,197,203,212,215,218,222,224,226,229,232,235,238,234,224,218,215,210,206,205,208,212,216,218,223,225,228,232,235,239,239,240,227,214,204,196,189,188,192,198,218,225,228,238,245,250,258,266,270,277,279,286,290,295,301,303,305,309,311,315,316,319,320,323,325,326,328,330,330,330,330,330,330,329,329,329,329,329,328,328,328,326,327,320,298,243,212,201,190,186,185,188,199,206,213,221,228,235,240,252,257,260,267,271,273,273,273,283,286,291,292,297,301,305,309,311,312,315,317,318,319,320,322,323,323,324,324,324,325,326,326,326,327,326,326,326,327,324,321,295,262,237,226,219,211,205,203,205,209,216,219,224,226,234,238,245,248,250,254,257,257,257,259,265,267,269,273,275,276,279,282,285,287,288],"th":[100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,0,0,0,0,0,0,5,21,30,0,0,0,2,12,31,46,59,77,80,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,0,0,0,19,38,56,46,40,49,57,88,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,95,14,10,7,23,31,52,47,69,100,100,100,100,100,100,100,100,100,100,100,7,0,0,0,46,58,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,47,62,78,91,90,74,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,8,39,60,72,72,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,92],"g":[7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,3,3,4,4,4,5,5,5,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,3,2,2,2,2,2,2,2,2,2,2,2,3,3,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,4,4,4,5,5,5,6,6,6,6,6,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,6,4,4,4,4,4,4,4,5,5,5,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,6,5,5,4,4,4,4,4,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7]}}},"qualiTelemetry":{"what":"best qualifying laps","series":[{"id":"RUS","color":"#ff40e0","lap":16,"time":"1:21.846","tyre":"Soft"},{"id":"ANT","color":"#2f9bff","lap":10,"time":"1:21.882","tyre":"Soft"}],"data":{"RUS":{"d":[0,24,52,66,94,123,149,182,216,235,257,295,322,348,364,383,413,440,471,528,558,577,600,630,661,691,721,736,765,789,812,827,836,849,858,865,880,892,899,903,912,917,922,926,934,939,944,951,954,960,968,978,990,998,1003,1011,1020,1029,1047,1057,1071,1080,1097,1107,1120,1131,1150,1172,1184,1198,1235,1253,1269,1288,1317,1343,1366,1383,1396,1419,1456,1470,1501,1521,1545,1565,1596,1610,1634,1651,1665,1678,1692,1709,1729,1752,1766,1780,1800,1824,1844,1865,1889,1906,1930,1958,1985,2008,2029,2045,2056,2066,2082,2092,2105,2112,2118,2129,2136,2142,2150,2159,2169,2181,2192,2200,2207,2222,2232,2240,2248,2263,2274,2298,2310,2322,2339,2349,2362,2374,2397,2421,2442,2461,2481,2493,2506,2520,2534,2550,2568,2606,2625,2637,2659,2669,2690,2708,2726,2750,2761,2777,2797,2810,2821,2837,2863,2871,2895,2904,2931,2944,2954,2970,2983,2997,3022,3040,3058,3076,3089,3111,3130,3150,3173,3190,3204,3224,3242,3273,3287,3312,3334,3348,3366,3392,3417,3443,3469,3484,3509,3528,3546,3561,3583,3616,3631,3657,3682,3701,3723,3756,3789,3825,3846,3876,3899,3915,3935,3947,3962,3972,3989,3998,4017,4039,4059,4072,4088,4110,4136,4150,4180,4198,4213,4228,4243,4265,4278,4300,4314,4333,4360,4387,4408,4425,4439,4467,4488,4510,4535,4552,4570,4599,4686,4718,4758,4795,4813,4849,4867,4886,4900,4915,4937,4951,4970,4995,5020,5051,5073,5098,5111,5126,5145,5155,5171,5187,5200,5224,5236,5256,5271,5300,5323,5356,5372,5392,5414,5437,5449,5466,5486,5548,5566,5587,5611,5629,5648,5679,5710,5748,5770,5793],"s":[303,309,314,317,321,325,329,331,335,336,337,339,341,342,342,343,342,342,342,340,340,339,339,339,338,337,336,336,320,280,239,214,192,174,156,139,119,105,99,95,87,83,80,81,82,78,74,71,69,71,82,95,113,123,135,146,158,169,185,194,207,211,222,230,235,238,247,255,260,264,275,279,282,285,290,294,296,298,299,300,302,303,304,305,306,306,306,306,307,304,304,303,301,301,302,303,303,303,304,305,305,306,307,308,308,309,303,282,253,215,192,172,147,135,127,119,114,110,109,113,122,126,130,133,143,151,160,171,179,182,189,197,203,212,215,218,222,224,226,229,232,235,238,234,224,218,215,210,206,205,208,212,216,218,223,225,228,232,235,239,239,240,227,214,204,196,189,188,192,198,218,225,228,238,245,250,258,266,270,277,279,286,290,295,301,303,305,309,311,315,316,319,320,323,325,326,328,330,330,330,330,330,330,329,329,329,329,329,328,328,328,326,327,320,298,243,212,201,190,186,185,188,199,206,213,221,228,235,240,252,257,260,267,271,273,273,273,283,286,291,292,297,301,305,309,311,312,315,317,318,319,320,322,323,323,324,324,324,325,326,326,326,327,326,326,326,327,324,321,295,262,237,226,219,211,205,203,205,209,216,219,224,226,234,238,245,248,250,254,257,257,257,259,265,267,269,273,275,276,279,282,285,287,288],"th":[100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,0,0,0,0,0,0,5,21,30,0,0,0,2,12,31,46,59,77,80,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,0,0,0,19,38,56,46,40,49,57,88,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,95,14,10,7,23,31,52,47,69,100,100,100,100,100,100,100,100,100,100,100,7,0,0,0,46,58,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,47,62,78,91,90,74,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,8,39,60,72,72,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,92],"g":[7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,3,3,4,4,4,5,5,5,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,3,2,2,2,2,2,2,2,2,2,2,2,3,3,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,4,4,4,5,5,5,6,6,6,6,6,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,6,4,4,4,4,4,4,4,5,5,5,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,6,5,5,4,4,4,4,4,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7]},"ANT":{"d":[0,35,49,71,110,143,173,203,233,252,267,301,316,331,350,373,392,411,442,465,487,506,540,559,582,608,630,652,675,697,715,738,766,788,812,835,849,866,872,883,887,891,899,905,909,914,918,922,929,934,937,942,948,955,961,966,975,987,999,1015,1025,1038,1064,1079,1097,1113,1126,1140,1151,1166,1178,1195,1217,1254,1267,1283,1309,1325,1338,1361,1378,1395,1415,1438,1472,1509,1537,1557,1581,1608,1628,1645,1672,1692,1705,1725,1748,1765,1789,1802,1829,1849,1877,1897,1928,1945,1981,1998,2016,2043,2057,2071,2080,2092,2101,2110,2119,2125,2132,2137,2144,2160,2169,2178,2194,2211,2221,2234,2244,2253,2267,2279,2288,2298,2310,2330,2343,2356,2376,2390,2408,2419,2437,2447,2480,2504,2516,2525,2544,2561,2580,2594,2614,2634,2649,2659,2682,2700,2721,2734,2764,2789,2801,2813,2830,2843,2865,2880,2889,2932,2948,2966,2977,2988,3011,3026,3047,3068,3084,3100,3116,3135,3165,3192,3226,3240,3257,3289,3310,3331,3345,3363,3377,3399,3424,3438,3456,3474,3496,3510,3539,3575,3604,3625,3643,3668,3683,3704,3729,3762,3780,3812,3832,3855,3869,3888,3898,3912,3923,3943,3954,3977,4003,4013,4023,4038,4053,4077,4096,4113,4130,4150,4168,4198,4219,4241,4257,4296,4312,4332,4349,4362,4383,4400,4414,4428,4456,4488,4523,4544,4573,4598,4638,4667,4685,4714,4746,4768,4786,4800,4833,4865,4901,4934,4963,4987,5012,5044,5077,5089,5109,5133,5143,5155,5172,5181,5190,5211,5230,5247,5262,5280,5298,5314,5332,5354,5382,5401,5427,5438,5453,5464,5479,5493,5511,5529,5549,5561,5576,5588,5600,5622,5640,5667,5686,5711,5733,5748,5767,5793],"s":[307,315,316,319,324,329,331,333,336,336,336,338,338,339,339,339,339,338,338,338,337,337,335,334,333,332,332,331,330,329,328,327,312,252,209,160,133,115,105,100,93,93,85,82,78,75,72,69,66,70,74,80,89,100,109,114,130,147,165,180,189,198,217,224,232,240,246,249,253,261,261,267,273,280,285,287,290,291,293,296,297,298,298,301,301,301,303,302,301,301,301,298,296,297,297,298,298,299,299,301,300,301,302,303,303,302,294,288,252,187,168,142,134,124,117,112,109,114,120,123,126,129,132,144,163,176,183,189,195,201,206,209,213,218,220,225,227,229,232,234,236,237,233,227,216,211,210,208,211,212,215,215,218,224,224,227,229,232,236,236,238,220,206,200,193,191,189,195,201,227,234,243,246,251,256,262,270,276,281,285,288,290,297,301,306,308,309,311,313,316,316,318,318,320,320,320,321,320,321,320,320,320,320,320,320,319,319,319,319,319,318,314,303,266,254,219,214,205,201,197,198,207,214,214,220,225,234,239,248,250,250,262,264,271,276,280,281,291,296,298,299,304,305,307,310,310,312,315,317,318,319,321,321,321,321,320,320,321,321,321,321,321,321,321,319,318,315,312,277,254,248,224,220,214,210,208,207,209,214,220,224,226,231,235,237,243,248,251,255,256,258,259,260,259,261,263,264,265,267,267,269,270,272,274,276,278,279,281,282,284],"th":[100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,0,0,0,3,0,0,0,3,4,16,30,39,48,58,70,75,75,82,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,0,0,0,0,0,0,12,38,48,59,43,44,60,76,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,41,42,44,63,100,92,100,100,100,100,100,100,100,100,100,100,100,0,0,7,29,37,73,85,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,0,0,1,3,4,12,27,52,61,80,75,79,88,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,80,0,0,0,0,15,21,28,43,61,74,85,89,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100],"g":[8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,4,3,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,3,3,4,4,5,5,5,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,6,3,3,2,2,2,2,2,2,2,2,2,2,2,2,3,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,4,4,4,4,5,5,6,6,6,6,6,6,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,6,6,5,5,5,5,5,5,5,5,5,5,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,7,6,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7]}}}}</script>
+  <script>
+/* Apex by Milla · interactive race charts (Stage 3, Silverstone onward)
+   Plain JS, no libraries. Each <figure class="chart-figure" data-chart="..."> gets an
+   interactive SVG built from the JSON in #apexChartData. If anything fails, the PNG stays. */
+(function () {
+  'use strict';
+  var dataEl = document.getElementById('apexChartData');
+  if (!dataEl) return;
+  var DATA;
+  try { DATA = JSON.parse(dataEl.textContent); } catch (e) { return; }
+
+  var NS = 'http://www.w3.org/2000/svg';
+  var INK = '#f0f0f0', MUTED = '#888888', GRID = '#2a2a2a', SURF = '#0a0a0a';
+  var COMPOUND = { Soft: '#E10600', Medium: '#F5C842', Hard: '#f0f0f0', Intermediate: '#43B02A', Wet: '#0067AD' };
+
+  function svgEl(tag, attrs, parent) {
+    var n = document.createElementNS(NS, tag);
+    for (var k in attrs) n.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(n);
+    return n;
+  }
+  function htmlEl(tag, cls, parent, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    if (parent) parent.appendChild(n);
+    return n;
+  }
+  function fmtLap(s) {
+    if (s == null) return '–';
+    var m = Math.floor(s / 60), r = s - m * 60;
+    return m + ':' + (r < 10 ? '0' : '') + r.toFixed(3);
+  }
+  function niceTicks(lo, hi, n) {
+    var span = hi - lo, step = Math.pow(10, Math.floor(Math.log10(span / n)));
+    var err = span / n / step;
+    if (err >= 7.5) step *= 10; else if (err >= 3.5) step *= 5; else if (err >= 1.5) step *= 2;
+    var out = [];
+    for (var v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* ---------- shared tooltip ---------- */
+  function makeTip(wrap) {
+    var tip = htmlEl('div', 'ichart-tip', wrap);
+    tip.setAttribute('role', 'status');
+    tip.hidden = true;
+    return {
+      show: function (title, rows, x, y) {
+        tip.textContent = '';
+        htmlEl('div', 'ichart-tip-title', tip, title);
+        rows.forEach(function (r) {
+          var row = htmlEl('div', 'ichart-tip-row', tip);
+          if (r.color) { var k = htmlEl('span', 'ichart-tip-key', row); k.style.background = r.color; }
+          htmlEl('strong', null, row, r.value);
+          htmlEl('span', 'ichart-tip-label', row, r.label);
+          if (r.note) htmlEl('span', 'ichart-tip-note', row, r.note);
+        });
+        tip.hidden = false;
+        var W = wrap.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight;
+        var left = x + 14; if (left + tw > W - 4) left = Math.max(4, x - tw - 14);
+        var top = Math.max(4, y - th / 2);
+        tip.style.left = left + 'px'; tip.style.top = top + 'px';
+      },
+      hide: function () { tip.hidden = true; }
+    };
+  }
+
+  function legend(wrap, items, shape) {
+    var lg = htmlEl('div', 'ichart-legend', wrap);
+    items.forEach(function (it) {
+      var s = htmlEl('span', 'ichart-legend-item', lg);
+      var k = htmlEl('span', 'ichart-legend-key ' + (shape || 'line'), s);
+      k.style.background = it.color;
+      htmlEl('span', null, s, it.label);
+    });
+    return lg;
+  }
+
+  function dataTable(wrap, caption, head, rows) {
+    var det = htmlEl('details', 'ichart-table', wrap);
+    htmlEl('summary', null, det, 'Show the data as a table');
+    var sc = htmlEl('div', 'ichart-table-scroll', det);
+    var t = htmlEl('table', null, sc);
+    htmlEl('caption', null, t, caption);
+    var tr = htmlEl('tr', null, htmlEl('thead', null, t));
+    head.forEach(function (h) { htmlEl('th', null, tr, h); });
+    var tb = htmlEl('tbody', null, t);
+    rows.forEach(function (r) { var row = htmlEl('tr', null, tb); r.forEach(function (c) { htmlEl('td', null, row, c); }); });
+  }
+
+  /* ---------- line chart with crosshair (laps, gap) ---------- */
+  function lineChart(wrap, opt) {
+    var holder = htmlEl('div', 'ichart-plot', wrap);
+    var tip = makeTip(holder);
+    var lgd = wrap.querySelector('.ichart-legend');
+    if (lgd && !lgd.querySelector('.ichart-pit-key') && opt.series.some(function (s) { return s.pts.some(function (p) { return p.x === 'Pit in'; }); })) {
+      var pk = htmlEl('span', 'ichart-legend-item ichart-pit-key', lgd);
+      htmlEl('span', null, pk).style.cssText = 'display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box;';
+      htmlEl('span', null, pk, 'Pit stop');
+    }
+    var svg;
+    function draw() {
+      if (svg) svg.remove();
+      var W = Math.max(300, holder.clientWidth), H = Math.round(Math.min(460, Math.max(260, W * 0.52)));
+      var m = { l: W < 500 ? 46 : 62, r: 12, t: 22, b: 34 };
+      svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: 'img', 'aria-label': opt.aria, tabindex: 0, class: 'ichart-svg' });
+      holder.insertBefore(svg, holder.firstChild);
+      var x0 = opt.xMin, x1 = opt.xMax, y0 = opt.yMin, y1 = opt.yMax;
+      var X = function (v) { return m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r); };
+      var Y = opt.invert
+        ? function (v) { return m.t + (v - y0) / (y1 - y0) * (H - m.t - m.b); }
+        : function (v) { return H - m.b - (v - y0) / (y1 - y0) * (H - m.t - m.b); };
+      (opt.bands || []).forEach(function (b) {
+        svgEl('rect', { x: X(b[0] - 0.5), y: m.t, width: X(b[1] + 0.5) - X(b[0] - 0.5), height: H - m.t - m.b, fill: INK, 'fill-opacity': 0.07 }, svg);
+        var t = svgEl('text', { x: (X(b[0] - 0.5) + X(b[1] + 0.5)) / 2, y: m.t - 7, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); t.textContent = b[2];
+      });
+      niceTicks(y0, y1, 5).forEach(function (v) {
+        svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: GRID, 'stroke-width': 1 }, svg);
+        var t = svgEl('text', { x: m.l - 8, y: Y(v) + 4, 'text-anchor': 'end', class: 'ichart-axis' }, svg); t.textContent = opt.yFmt(v);
+      });
+      niceTicks(x0, x1, W < 500 ? 5 : 10).forEach(function (v) {
+        var t = svgEl('text', { x: X(v), y: H - m.b + 18, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); t.textContent = v;
+      });
+      var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); xl.textContent = opt.xLabel;
+      opt.series.forEach(function (s) {
+        var d = '', pen = false;
+        s.pts.forEach(function (p) {
+          var v = opt.val(p);
+          if (v == null) { pen = false; return; }
+          var vy = Math.max(Math.min(v, Math.max(y0, y1)), Math.min(y0, y1));
+          d += (pen ? 'L' : 'M') + X(p.l).toFixed(1) + ',' + Y(vy).toFixed(1); pen = true;
+        });
+        svgEl('path', { d: d, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, svg);
+        /* pit stop marker: a hollow dot where the line breaks for a stop (added 2026-11-29) */
+        var pv = function (q) { var v = opt.val(q); return v == null ? null : Math.max(Math.min(v, Math.max(y0, y1)), Math.min(y0, y1)); };
+        s.pts.forEach(function (p, k) {
+          if (p.x !== 'Pit in') return;
+          var a = null, b = null, j;
+          for (j = k; j >= 0; j--) { if (pv(s.pts[j]) != null) { a = s.pts[j]; break; } }
+          for (j = k + 1; j < s.pts.length; j++) { if (pv(s.pts[j]) != null) { b = s.pts[j]; break; } }
+          if (!a && !b) return;
+          var xm = p.l + 0.5, ym = a && b ? pv(a) + (pv(b) - pv(a)) * (xm - a.l) / (b.l - a.l) : pv(a || b);
+          svgEl('circle', { cx: X(xm).toFixed(1), cy: Y(ym).toFixed(1), r: 4, fill: SURF, stroke: s.color, 'stroke-width': 2, class: 'ichart-pit' }, svg);
+        });
+      });
+      var cross = svgEl('line', { y1: m.t, y2: H - m.b, stroke: MUTED, 'stroke-width': 1, 'stroke-dasharray': '3 3', visibility: 'hidden' }, svg);
+      var dots = opt.series.map(function (s) { return svgEl('circle', { r: 4.5, fill: s.color, stroke: SURF, 'stroke-width': 2, visibility: 'hidden' }, svg); });
+      var hit = svgEl('rect', { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: 'transparent' }, svg);
+      var cur = null;
+      function at(lap) {
+        lap = Math.max(x0, Math.min(x1, Math.round(lap))); cur = lap;
+        cross.setAttribute('x1', X(lap)); cross.setAttribute('x2', X(lap)); cross.setAttribute('visibility', 'visible');
+        var rows = [], ys = [];
+        opt.series.forEach(function (s, i) {
+          var p = s.pts.filter(function (q) { return q.l === lap; })[0];
+          var v = p ? opt.val(p) : null;
+          if (v != null && v >= Math.min(y0, y1) && v <= Math.max(y0, y1)) {
+            dots[i].setAttribute('cx', X(lap)); dots[i].setAttribute('cy', Y(v)); dots[i].setAttribute('visibility', 'visible'); ys.push(Y(v));
+          } else dots[i].setAttribute('visibility', 'hidden');
+          rows.push(opt.row(s, p));
+        });
+        rows.sort(opt.sort || function () { return 0; });
+        var y = ys.length ? ys.reduce(function (a, b) { return a + b; }, 0) / ys.length : H / 2;
+        tip.show(opt.title(lap), rows, X(lap), y);
+      }
+      function off() { cross.setAttribute('visibility', 'hidden'); dots.forEach(function (d) { d.setAttribute('visibility', 'hidden'); }); tip.hide(); }
+      function fromEvent(e) {
+        var r = svg.getBoundingClientRect();
+        var px = (e.clientX - r.left) * (W / r.width);
+        return x0 + (px - m.l) / (W - m.l - m.r) * (x1 - x0);
+      }
+      hit.addEventListener('pointermove', function (e) { at(fromEvent(e)); });
+      hit.addEventListener('pointerdown', function (e) { at(fromEvent(e)); });
+      hit.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') off(); });
+      svg.addEventListener('focus', function () { at(cur == null ? x0 + 1 : cur); });
+      svg.addEventListener('blur', off);
+      svg.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault(); at((cur == null ? x0 : cur) + (e.key === 'ArrowRight' ? 1 : -1));
+        } else if (e.key === 'Escape') off();
+      });
+    }
+    draw();
+    return draw;
+  }
+
+  /* ---------- tyre stint chart ---------- */
+  function stintChart(wrap, data, label) {
+    var holder = htmlEl('div', 'ichart-plot', wrap);
+    var tip = makeTip(holder);
+    var svg;
+    function draw() {
+      if (svg) svg.remove();
+      var W = Math.max(300, holder.clientWidth), rowH = W < 500 ? 18 : 22;
+      var m = { l: W < 500 ? 70 : 92, r: 10, t: 6, b: 34 };
+      var rows = data.rows, H = m.t + m.b + rows.length * rowH;
+      svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: 'img', 'aria-label': label, class: 'ichart-svg' });
+      holder.insertBefore(svg, holder.firstChild);
+      var X = function (v) { return m.l + v / data.total * (W - m.l - m.r); };
+      niceTicks(0, data.total, W < 500 ? 5 : 10).forEach(function (v) {
+        svgEl('line', { x1: X(v), x2: X(v), y1: m.t, y2: H - m.b, stroke: GRID, 'stroke-width': 1 }, svg);
+        var t = svgEl('text', { x: X(v), y: H - m.b + 16, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); t.textContent = v;
+      });
+      var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); xl.textContent = 'Lap';
+      rows.forEach(function (r, i) {
+        var y = m.t + i * rowH;
+        var t = svgEl('text', { x: m.l - 8, y: y + rowH / 2 + 4, 'text-anchor': 'end', class: 'ichart-row-label' }, svg);
+        t.textContent = r.id + '  ' + r.pos;
+        r.stints.forEach(function (s, j) {
+          var x = X(s.a - 1) + 1, w = Math.max(2, X(s.b) - X(s.a - 1) - 2);
+          var g = svgEl('g', { tabindex: 0, class: 'ichart-seg', role: 'button' }, svg);
+          var col = COMPOUND[s.c] || MUTED;
+          svgEl('rect', { x: x, y: y + 3, width: w, height: rowH - 6, rx: 3, fill: col }, g);
+          var n = s.b - s.a + 1;
+          if (w > 22) {
+            var lt = svgEl('text', { x: x + w / 2, y: y + rowH / 2 + 4, 'text-anchor': 'middle', class: 'ichart-seg-label', fill: (s.c === 'Soft' ? INK : SURF) }, g);
+            lt.textContent = n;
+          }
+          var pit = r.pits.filter(function (p) { return p.lap === s.b; })[0];
+          var info = [
+            { value: s.c, label: 'compound', color: col },
+            { value: 'Laps ' + s.a + '–' + s.b, label: '(' + n + (n === 1 ? ' lap)' : ' laps)') },
+            { value: s.age === 0 ? 'New set' : s.age + ' laps old', label: 'when fitted' }
+          ];
+          if (pit && j < r.stints.length - 1) info.push({ value: pit.lane.toFixed(3) + 's', label: 'pit lane time, Lap ' + pit.lap });
+          function show(px, py) { tip.show(r.id + (r.dnf ? ' (DNF)' : '') + ' · Stint ' + s.n, info, px, py); }
+          g.addEventListener('pointermove', function (e) { var b = svg.getBoundingClientRect(); show(e.clientX - b.left, e.clientY - b.top); });
+          g.addEventListener('pointerdown', function (e) { var b = svg.getBoundingClientRect(); show(e.clientX - b.left, e.clientY - b.top); });
+          g.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') tip.hide(); });
+          g.addEventListener('focus', function () { var b = svg.getBoundingClientRect(); var sx = b.width / W; show((x + w / 2) * sx, (y + rowH / 2) * sx); });
+          g.addEventListener('blur', function () { tip.hide(); });
+        });
+      });
+    }
+    draw();
+    return draw;
+  }
+
+  /* ---------- telemetry (speed + throttle, shared crosshair) ---------- */
+  function telemetryChart(wrap, T) {
+    var holder = htmlEl('div', 'ichart-plot', wrap);
+    var tip = makeTip(holder);
+    var svg;
+    var maxD = Math.max.apply(null, T.series.map(function (s) { var a = T.data[s.id].d; return a[a.length - 1]; }));
+    function nearest(arr, v) {
+      var lo = 0, hi = arr.length - 1;
+      while (hi - lo > 1) { var mid = (lo + hi) >> 1; if (arr[mid] < v) lo = mid; else hi = mid; }
+      return (v - arr[lo] < arr[hi] - v) ? lo : hi;
+    }
+    function draw() {
+      if (svg) svg.remove();
+      var W = Math.max(300, holder.clientWidth), H = Math.round(Math.min(520, Math.max(320, W * 0.6)));
+      var m = { l: W < 500 ? 42 : 56, r: 12, t: 10, b: 34 }, gap = 26;
+      var hTop = (H - m.t - m.b - gap) * 0.68, hBot = H - m.t - m.b - gap - hTop;
+      svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: 'img', 'aria-label': 'Speed and throttle telemetry for ' + T.series.map(function (q) { return q.id; }).join(' and ') + ' on their ' + (T.what || 'fastest race laps'), tabindex: 0, class: 'ichart-svg' });
+      holder.insertBefore(svg, holder.firstChild);
+      var X = function (v) { return m.l + v / maxD * (W - m.l - m.r); };
+      var sMin = 60, sMax = 330;
+      var YS = function (v) { return m.t + hTop - (v - sMin) / (sMax - sMin) * hTop; };
+      var bTop = m.t + hTop + gap;
+      var YT = function (v) { return bTop + hBot - v / 100 * hBot; };
+      [100, 150, 200, 250, 300].forEach(function (v) {
+        svgEl('line', { x1: m.l, x2: W - m.r, y1: YS(v), y2: YS(v), stroke: GRID }, svg);
+        var t = svgEl('text', { x: m.l - 6, y: YS(v) + 4, 'text-anchor': 'end', class: 'ichart-axis' }, svg); t.textContent = v;
+      });
+      [0, 50, 100].forEach(function (v) {
+        svgEl('line', { x1: m.l, x2: W - m.r, y1: YT(v), y2: YT(v), stroke: GRID }, svg);
+        var t = svgEl('text', { x: m.l - 6, y: YT(v) + 4, 'text-anchor': 'end', class: 'ichart-axis' }, svg); t.textContent = v + '%';
+      });
+      var a1 = svgEl('text', { x: m.l, y: m.t + 10, class: 'ichart-axis', 'text-anchor': 'start', dx: 6 }, svg); a1.textContent = 'Speed (km/h)';
+      var a2 = svgEl('text', { x: m.l, y: bTop - 6, class: 'ichart-axis', dx: 6 }, svg); a2.textContent = 'Throttle';
+      niceTicks(0, maxD, W < 500 ? 4 : 8).forEach(function (v) {
+        var t = svgEl('text', { x: X(v), y: H - m.b + 16, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); t.textContent = v;
+      });
+      var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', class: 'ichart-axis' }, svg); xl.textContent = 'Distance (m)';
+      T.series.forEach(function (s) {
+        var D = T.data[s.id], d1 = '', d2 = '';
+        D.d.forEach(function (dv, i) {
+          d1 += (i ? 'L' : 'M') + X(dv).toFixed(1) + ',' + YS(D.s[i]).toFixed(1);
+          d2 += (i ? 'L' : 'M') + X(dv).toFixed(1) + ',' + YT(D.th[i]).toFixed(1);
+        });
+        svgEl('path', { d: d1, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-linejoin': 'round' }, svg);
+        svgEl('path', { d: d2, fill: 'none', stroke: s.color, 'stroke-width': 1.6, 'stroke-linejoin': 'round' }, svg);
+      });
+      var cross = svgEl('line', { y1: m.t, y2: H - m.b, stroke: MUTED, 'stroke-dasharray': '3 3', visibility: 'hidden' }, svg);
+      var dots = T.series.map(function (s) { return svgEl('circle', { r: 4.5, fill: s.color, stroke: SURF, 'stroke-width': 2, visibility: 'hidden' }, svg); });
+      var hit = svgEl('rect', { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: 'transparent' }, svg);
+      var cur = null;
+      function at(dist) {
+        dist = Math.max(0, Math.min(maxD, dist)); cur = dist;
+        cross.setAttribute('x1', X(dist)); cross.setAttribute('x2', X(dist)); cross.setAttribute('visibility', 'visible');
+        var rows = [], sp = [];
+        T.series.forEach(function (s, i) {
+          var D = T.data[s.id], k = nearest(D.d, dist);
+          sp.push(D.s[k]);
+          dots[i].setAttribute('cx', X(D.d[k])); dots[i].setAttribute('cy', YS(D.s[k])); dots[i].setAttribute('visibility', 'visible');
+          rows.push({ color: s.color, value: D.s[k] + ' km/h', label: s.id, note: 'throttle ' + D.th[k] + '%' + (D.g[k] ? ', gear ' + D.g[k] : '') });
+        });
+        var diff = sp[0] - sp[1];
+        rows.push({ value: (diff > 0 ? '+' : '') + diff + ' km/h', label: T.series[0].id + ' vs ' + T.series[1].id });
+        tip.show('Around ' + Math.round(dist / 10) * 10 + ' m into the lap', rows, X(dist), m.t + hTop / 2);
+      }
+      function off() { cross.setAttribute('visibility', 'hidden'); dots.forEach(function (d) { d.setAttribute('visibility', 'hidden'); }); tip.hide(); }
+      function fromEvent(e) { var r = svg.getBoundingClientRect(); return ((e.clientX - r.left) * (W / r.width) - m.l) / (W - m.l - m.r) * maxD; }
+      hit.addEventListener('pointermove', function (e) { at(fromEvent(e)); });
+      hit.addEventListener('pointerdown', function (e) { at(fromEvent(e)); });
+      hit.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') off(); });
+      svg.addEventListener('focus', function () { at(cur == null ? 0 : cur); });
+      svg.addEventListener('blur', off);
+      svg.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); at((cur || 0) + (e.key === 'ArrowRight' ? 50 : -50)); }
+        else if (e.key === 'Escape') off();
+      });
+    }
+    draw();
+    return draw;
+  }
+
+  /* ---------- build each figure ---------- */
+  var L = DATA.laps;
+  function lapRow(s, p) {
+    if (!p) return { color: s.color, value: '–', label: s.id };
+    var tyre = p.c ? p.c + ', ' + ageTxt(p.a) : '';
+    return { color: s.color, value: fmtLap(p.t), label: s.id, note: p.x ? p.x + (tyre ? ' · ' + tyre : '') : tyre, sortv: p.x ? 9e9 : p.t };
+  }
+  function ageTxt(a) { return a === 0 ? 'new set' : a === 1 ? '1 lap old' : a + ' laps old'; }
+  function bandAt(lap) { for (var i = 0; i < L.bands.length; i++) if (lap >= L.bands[i][0] && lap <= L.bands[i][1]) return ' · ' + L.bands[i][2]; return ''; }
+  /* Gap axis sized to this race's largest gap (rounded up to the next 5s) */
+  function gapMax() { var m = 0; L.series.forEach(function (s) { s.pts.forEach(function (p) { if (p.g != null && p.g > m) m = p.g; }); }); return Math.max(10, Math.ceil((m + 1) / 5) * 5); }
+  var builders = {
+    'race-lap-times': function (wrap) {
+      legend(wrap, L.series.map(function (s) { return { color: s.color, label: s.id }; }));
+      var clean = [];
+      L.series.forEach(function (s) { s.pts.forEach(function (p) { if (!p.x && p.t != null) clean.push(p.t); }); });
+      var lo = Math.min.apply(null, clean) - 0.4, hi = Math.max.apply(null, clean) + 0.4;
+      var redraw = lineChart(wrap, {
+        aria: 'Lap times for the top five finishers, with pit, Safety Car and VSC laps removed',
+        series: L.series, xMin: 1, xMax: L.total, yMin: lo, yMax: hi, xLabel: 'Lap',
+        yFmt: function (v) { return fmtLap(v).replace(/(\.\d)\d\d$/, '$1'); }, bands: L.bands,
+        val: function (p) { return p.x ? null : p.t; },
+        title: function (lap) { return 'Lap ' + lap + bandAt(lap); },
+        row: lapRow, sort: function (a, b) { return (a.sortv || 9e9) - (b.sortv || 9e9); }
+      });
+      var rows = [];
+      for (var l = 1; l <= L.total; l++) rows.push([String(l)].concat(L.series.map(function (s) {
+        var p = s.pts.filter(function (q) { return q.l === l; })[0];
+        return p ? fmtLap(p.t) + (p.x ? ' (' + p.x + ')' : '') : '–';
+      })));
+      dataTable(wrap, 'Lap times by lap, top five finishers', ['Lap'].concat(L.series.map(function (s) { return s.id; })), rows);
+      return redraw;
+    },
+    'race-gap-to-leader': function (wrap) {
+      legend(wrap, L.series.map(function (s) { return { color: s.color, label: s.id }; }));
+      var redraw = lineChart(wrap, {
+        aria: 'Gap to the race leader at the end of each lap for the top five finishers',
+        series: L.series, xMin: 1, xMax: L.total, yMin: -1, yMax: gapMax(), invert: true, xLabel: 'Lap',
+        yFmt: function (v) { return v + 's'; }, bands: L.bands,
+        val: function (p) { return p.g; },
+        title: function (lap) { return 'Lap ' + lap + bandAt(lap) + ' · leader ' + (L.leaders[lap] || '–'); },
+        row: function (s, p) {
+          var g = p && p.g != null ? (p.g === 0 ? 'Leading' : '+' + p.g.toFixed(1) + 's') : '–';
+          return { color: s.color, value: g, label: s.id, note: (p && p.x === 'Pit in' ? 'Pit stop, ' : '') + (p && p.c ? p.c + ', ' + ageTxt(p.a) : ''), sortv: p && p.g != null ? p.g : 9e9 };
+        },
+        sort: function (a, b) { return a.sortv - b.sortv; }
+      });
+      var rows = [];
+      for (var l = 1; l <= L.total; l++) rows.push([String(l), L.leaders[l] || '–'].concat(L.series.map(function (s) {
+        var p = s.pts.filter(function (q) { return q.l === l; })[0];
+        return p && p.g != null ? p.g.toFixed(1) : '–';
+      })));
+      dataTable(wrap, 'Gap to the leader in seconds at the end of each lap', ['Lap', 'Leader'].concat(L.series.map(function (s) { return s.id; })), rows);
+      return redraw;
+    },
+    'race-tyre-strategy': function (wrap) { return stints(wrap, DATA.raceStints, 'Race tyre strategy for every driver, in finishing order'); },
+    'sprint-tyre-strategy': function (wrap) { return stints(wrap, DATA.sprintStints, 'Sprint tyre strategy for every driver, in finishing order'); },
+    'race-telemetry': function (wrap) { return telBuild(wrap, DATA.telemetry, function (s) { return s.id + ' · ' + s.time + ' on Lap ' + s.lap + ' (' + s.tyre + ')'; }); },
+    'pole-telemetry': function (wrap) {
+      if (!DATA.poleTelemetry) throw new Error('no pole telemetry');
+      return telBuild(wrap, DATA.poleTelemetry, function (s) { return s.id + ' · ' + s.time + ' (' + s.tyre + ')'; });
+    },
+    'quali-telemetry': function (wrap) {
+      if (!DATA.qualiTelemetry) throw new Error('no qualifying telemetry yet');
+      return telBuild(wrap, DATA.qualiTelemetry, function (s) { return s.id + ' · ' + s.time + ' (' + s.tyre + ')'; });
+    }
+  };
+  function telBuild(wrap, T, lbl) {
+    {
+      legend(wrap, T.series.map(function (s) { return { color: s.color, label: lbl(s) }; }));
+      var redraw = telemetryChart(wrap, T);
+      var A = T.data[T.series[0].id], rows = [];
+      for (var i = 0; i < A.d.length; i += 4) rows.push([String(A.d[i])].concat(T.series.map(function (s) {
+        var D = T.data[s.id], lo = 0, best = 0, bd = 1e9;
+        for (var k = 0; k < D.d.length; k++) { var dd = Math.abs(D.d[k] - A.d[i]); if (dd < bd) { bd = dd; best = k; } }
+        return D.s[best] + ' km/h, ' + D.th[best] + '%';
+      })));
+      dataTable(wrap, 'Speed and throttle every few metres (sampled about four times a second)', ['Distance (m)'].concat(T.series.map(function (s) { return s.id; })), rows);
+      return redraw;
+    }
+  }
+  function stints(wrap, D, label) {
+    var used = {};
+    D.rows.forEach(function (r) { r.stints.forEach(function (s) { used[s.c] = 1; }); });
+    legend(wrap, ['Soft', 'Medium', 'Hard', 'Intermediate', 'Wet'].filter(function (c) { return used[c]; }).map(function (c) { return { color: COMPOUND[c], label: c }; }), 'box');
+    var redraw = stintChart(wrap, D, label);
+    dataTable(wrap, label, ['Driver', 'Result', 'Stints (compound, laps)', 'Pit stops (lap, pit lane time)'], D.rows.map(function (r) {
+      return [r.id, r.pos,
+        r.stints.map(function (s) { return s.c + ' ' + s.a + '–' + s.b; }).join(', '),
+        r.pits.map(function (p) { return 'Lap ' + p.lap + ', ' + p.lane.toFixed(3) + 's'; }).join('; ') || '–'];
+    }));
+    return redraw;
+  }
+
+  document.querySelectorAll('figure.chart-figure[data-chart]').forEach(function (fig) {
+    var build = builders[fig.getAttribute('data-chart')];
+    if (!build) return;
+    try {
+      var wrap = document.createElement('div');
+      wrap.className = 'ichart';
+      fig.insertBefore(wrap, fig.querySelector('figcaption'));
+      var redraw = build(wrap);
+      fig.classList.add('is-live');
+      var lastW = wrap.clientWidth;
+      if (window.ResizeObserver) new ResizeObserver(function () {
+        if (Math.abs(wrap.clientWidth - lastW) > 4) { lastW = wrap.clientWidth; redraw(); }
+      }).observe(wrap);
+    } catch (e) { if (wrap && wrap.parentNode) wrap.remove(); fig.classList.remove('is-live'); }
+  });
+  document.addEventListener('pointerdown', function (e) {
+    if (!e.target.closest || !e.target.closest('.ichart-plot')) document.querySelectorAll('.ichart-tip').forEach(function (t) { t.hidden = true; });
+  });
+})();
+
+  </script>
+  <script>
+    /* Reading tracker (Stage 3): remembers how far this visitor has read this report,
+       in their own browser only (localStorage, nothing is sent anywhere). The homepage
+       race cards read it to show "Finished" or "x% read". Same end point as the progress bar.
+       The first time a reader reaches the end, a small "Finished · See all races" pill fades in
+       for a few seconds, its tick in the race's signature colour (taken from the reading progress bar). */
+    (function () {
+      var slug = (location.pathname.split('/').pop() || '').replace(/\.html$/, '');
+      if (!slug || slug === 'NEW-RACE-TEMPLATE') return;
+      var KEY = 'apexReading', DONE = 95, best = 0, timer = null, toasted = false;
+      function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+      function pct() {
+        var endEl = document.querySelector('.sources-section');
+        var end = endEl ? endEl.getBoundingClientRect().top + window.scrollY : document.documentElement.scrollHeight;
+        var target = end - window.innerHeight;
+        var p = target > 0 ? window.scrollY / target : 1;
+        return Math.round(Math.max(0, Math.min(1, p)) * 100);
+      }
+      function toast() {
+        if (toasted) return; toasted = true;
+        var bar = document.getElementById('readingProgress');
+        var colour = bar ? getComputedStyle(bar).backgroundColor : '#E10600';
+        var css = document.createElement('style');
+        css.textContent =
+          '.apex-done{position:fixed;left:50%;bottom:1rem;z-index:95;transform:translate(-50%,10px);opacity:0;' +
+          'display:inline-flex;align-items:center;gap:0.5rem;white-space:nowrap;padding:0.45rem 0.95rem;' +
+          'background:rgba(17,17,17,0.92);border:1px solid #2a2a2a;border-radius:999px;' +
+          'font-family:Inter,sans-serif;font-size:0.76rem;font-weight:500;letter-spacing:0.02em;color:#888;' +
+          'box-shadow:0 6px 18px rgba(0,0,0,0.4);transition:transform 0.4s ease,opacity 0.4s ease;}' +
+          '.apex-done.show{transform:translate(-50%,0);opacity:1;}' +
+          '.apex-done-tick{color:var(--done-colour,#E10600);font-weight:700;}' +
+          '.apex-done-sep{color:#2a2a2a;}' +
+          '.apex-done a{color:#f0f0f0;text-decoration:none;}' +
+          '.apex-done a:hover{color:var(--done-colour,#E10600);}' +
+          '@media (prefers-reduced-motion: reduce){.apex-done{transition:opacity 0.2s;transform:translate(-50%,0);}}';
+        document.head.appendChild(css);
+        var box = document.createElement('div');
+        box.className = 'apex-done';
+        box.setAttribute('role', 'status');
+        box.style.setProperty('--done-colour', colour);
+        box.innerHTML = '<span class="apex-done-tick" aria-hidden="true">✓</span><span>Finished</span>' +
+          '<span class="apex-done-sep" aria-hidden="true">·</span><a href="../index.html#season-progress">See all races →</a>';
+        document.body.appendChild(box);
+        function hide() { box.classList.remove('show'); setTimeout(function () { box.remove(); }, 450); }
+        requestAnimationFrame(function () { requestAnimationFrame(function () { box.classList.add('show'); }); });
+        var t = setTimeout(hide, 6000);
+        box.addEventListener('mouseenter', function () { clearTimeout(t); });
+        box.addEventListener('mouseleave', function () { t = setTimeout(hide, 2500); });
+      }
+      function save() {
+        timer = null;
+        var p = pct();
+        if (p <= best) return;
+        var before = best;
+        best = p;
+        if (p >= DONE && before < DONE) toast();
+        var all = load();
+        if (!all[slug] || p > all[slug]) {
+          all[slug] = p;
+          try { localStorage.setItem(KEY, JSON.stringify(all)); } catch (e) {}
+        }
+      }
+      best = load()[slug] || 0;
+      window.addEventListener('scroll', function () { if (!timer) timer = setTimeout(save, 400); }, { passive: true });
+      window.addEventListener('pagehide', save);
+    })();
+  </script>
+</body>
+</html>
