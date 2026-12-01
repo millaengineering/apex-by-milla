@@ -745,6 +745,18 @@ img { max-width: 100%; display: block; }
 .standings-table td.st-pos { width: 2rem; color: var(--muted); font-weight: 600; }
 .standings-table td.st-pts { text-align: right; font-weight: 600; color: var(--white); white-space: nowrap; }
 .standings-table td.st-move { width: 2.6rem; text-align: right; font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+/* Email signup box at the end of the report (hidden until Buttondown is set up) */
+.signup-box[hidden] { display: none; }
+.signup-box { background: var(--card); border: 1px solid var(--border); border-top: 3px solid var(--sig); border-radius: 0 0 6px 6px; padding: 1.4rem 1.6rem; margin: 2.5rem 0 1rem; text-align: center; }
+.signup-box-title { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 0.04em; color: var(--white); margin: 0 0 0.3rem; }
+.signup-box p { color: var(--muted); font-size: 0.88rem; margin: 0 0 1rem; }
+.signup-box form { display: flex; gap: 0.6rem; max-width: 440px; margin: 0 auto; }
+.signup-box label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.signup-box input[type="email"] { flex: 1; min-width: 0; padding: 0.7rem 0.85rem; font: inherit; font-size: 0.92rem; color: var(--white); background: #0f0f0f; border: 1px solid var(--border); border-radius: 6px; }
+.signup-box input[type="email"]:focus { outline: 2px solid var(--sig); outline-offset: 1px; border-color: transparent; }
+.signup-box button { padding: 0.7rem 1.2rem; font: inherit; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #fff; background: var(--sig); border: none; border-radius: 6px; cursor: pointer; }
+.signup-box .signup-box-note { font-size: 0.72rem; margin: 0.8rem 0 0; }
+@media (max-width: 520px) { .signup-box form { flex-direction: column; } }
 .st-up { color: #43B02A; }
 .st-down { color: #E10600; }
 .standings-note { grid-column: 1 / -1; font-size: 0.75rem; color: var(--muted); margin: 0 !important; }
@@ -1378,6 +1390,20 @@ img { max-width: 100%; display: block; }
     <p>
       [Championship and team storylines into the next race.]
     </p>
+
+    <!-- [STAGE 4 ▸ NEW] EMAIL SIGNUP (Buttondown)
+         ✏️ TO SWITCH ON: replace BUTTONDOWN_USERNAME with the real username and delete the word hidden. -->
+    <aside class="signup-box" id="get-notified" hidden>
+      <div class="signup-box-title">Get the next report in your inbox</div>
+      <p>One short email with a direct link each time a new race report goes live.</p>
+      <form action="https://buttondown.com/api/emails/embed-subscribe/BUTTONDOWN_USERNAME" method="post" target="_blank">
+        <label for="signupEmail">Email address</label>
+        <input type="email" name="email" id="signupEmail" required placeholder="you@example.com" autocomplete="email" />
+        <input type="hidden" name="embed" value="1" />
+        <button type="submit">Notify me</button>
+      </form>
+      <p class="signup-box-note">You'll get a confirmation email first, and you can unsubscribe at any time. Sent with Buttondown.</p>
+    </aside>
 
     <!-- ===== SOURCES SECTION ===== -->
     <section class="sources-section reveal">
