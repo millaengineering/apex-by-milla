@@ -291,6 +291,31 @@ img { max-width: 100%; display: block; }
 .grid-car figcaption a { color: var(--muted); border-bottom: 1px dotted var(--border); }
 .grid-car figcaption a:hover { color: var(--text); }
 
+/* ---------- Collapsible sections + Grid layout (Stage 4) ---------- */
+.section-toggle {
+  margin-left: auto; align-self: center; flex-shrink: 0;
+  width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--card, #181818); border: 1px solid var(--border); color: var(--text);
+  font-size: 1rem; line-height: 1; cursor: pointer; transition: transform 0.2s, border-color 0.2s;
+}
+.section-toggle:hover, .section-toggle:focus-visible { border-color: var(--red); outline: none; }
+.category-section.collapsed .section-toggle { transform: rotate(-90deg); }
+.category-section.collapsed > :not(.category-header) { display: none; }
+.category-section.collapsed .category-header { margin-bottom: 0; }
+.toggle-all {
+  margin-left: auto; background: transparent; border: 1px solid var(--border); color: var(--muted);
+  border-radius: 4px; padding: 0.35rem 0.7rem; font: inherit; font-size: 0.75rem; cursor: pointer;
+}
+.toggle-all:hover { color: var(--text); border-color: var(--red); }
+.grid-cars { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem 1.8rem; }
+.grid-cars .term { display: flex; flex-direction: column; margin-bottom: 0; background: var(--card, #181818); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1rem 0.9rem; }
+.grid-cars .grid-car { order: -1; margin: 0 0 0.7rem; max-width: none; }
+.grid-cars .grid-car figcaption { display: none; }
+.grid-cars .grid-credit { margin-top: 0.5rem; font-size: 0.68rem; color: var(--muted); }
+.grid-cars .grid-credit a { color: var(--muted); border-bottom: 1px dotted var(--border); }
+.grid-cars .term-definition { font-size: 0.9rem; }
+@media (max-width: 640px) { .grid-cars { grid-template-columns: 1fr; } }
+
 /* ---------- Footer ---------- */
 .footer {
   padding: 2.5rem 2rem; text-align: center;
@@ -389,14 +414,15 @@ img { max-width: 100%; display: block; }
   <!-- ===== CATEGORY NAV (sticky jump links) ===== -->
   <div class="category-nav">
     <div class="category-nav-inner">
+      <a href="#the-grid">🏎️ The Grid</a>
+      <a href="#people-of-relevance">👥 People of Relevance</a>
       <a href="#power-unit">⚡ Power Unit &amp; Energy</a>
       <a href="#aerodynamics">💨 Aerodynamics</a>
       <a href="#tyres">🛞 Tyres &amp; Compounds</a>
       <a href="#braking-chassis">🛡️ Braking &amp; Chassis</a>
       <a href="#strategy">♟️ Strategy &amp; Race Craft</a>
       <a href="#race-control">🏁 Race Control &amp; Rules</a>
-      <a href="#the-grid">🏎️ The Grid</a>
-      <a href="#people-of-relevance">👥 People of Relevance</a>
+      <button type="button" class="toggle-all" id="toggleAll" aria-pressed="false">Collapse all</button>
     </div>
   </div>
 
@@ -405,11 +431,306 @@ img { max-width: 100%; display: block; }
 
     <p class="search-no-results" id="searchNoResults">No terms match your search. Try another word.</p>
 
+    <!-- ============= THE GRID ============= -->
+    <section class="category-section" id="the-grid">
+      <div class="category-header">
+        <h2>The Grid</h2>
+        <span>The 2026 cars of all eleven teams, photographed side-on at the Austrian Grand Prix</span>
+        <button type="button" class="section-toggle" aria-expanded="true" aria-controls="the-grid" aria-label="Hide or show this section"><span aria-hidden="true">▾</span></button>
+      </div>
+      <div class="grid-cars">
+
+      <div class="term" id="car-mercedes">
+        <div class="term-name">Mercedes <span class="abbr">(W17)</span></div>
+        <p class="term-definition">Mercedes' 2026 challenger, carrying on their W-plus-number naming.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/mercedes.webp" type="image/webp" />
+            <img src="images/grid/mercedes.png" alt="Side view of the Mercedes W17 driven by Kimi Antonelli at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="447" />
+          </picture>
+          <figcaption>Kimi Antonelli, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._12_Antonelli_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Kimi Antonelli, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._12_Antonelli_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-ferrari">
+        <div class="term-name">Ferrari <span class="abbr">(SF-26)</span></div>
+        <p class="term-definition">Ferrari's 2026 car. SF stands for Scuderia Ferrari, followed by the year.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/ferrari.webp" type="image/webp" />
+            <img src="images/grid/ferrari.png" alt="Side view of the Ferrari SF-26 driven by Lewis Hamilton at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="416" />
+          </picture>
+          <figcaption>Lewis Hamilton, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._44_Hamilton_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Lewis Hamilton, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._44_Hamilton_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-redbull">
+        <div class="term-name">Red Bull Racing <span class="abbr">(RB22)</span></div>
+        <p class="term-definition">Red Bull's 2026 car, the first of the new regulations for the team.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/redbull.webp" type="image/webp" />
+            <img src="images/grid/redbull.png" alt="Side view of the Red Bull RB22 driven by Max Verstappen at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="450" />
+          </picture>
+          <figcaption>Max Verstappen, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._3_Verstappen_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Max Verstappen, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._3_Verstappen_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-mclaren">
+        <div class="term-name">McLaren <span class="abbr">(MCL40)</span></div>
+        <p class="term-definition">McLaren's 2026 challenger, continuing their MCL naming.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/mclaren.webp" type="image/webp" />
+            <img src="images/grid/mclaren.png" alt="Side view of the McLaren MCL40 driven by Lando Norris at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="473" />
+          </picture>
+          <figcaption>Lando Norris, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._1_Norris_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Lando Norris, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._1_Norris_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-racingbulls">
+        <div class="term-name">Racing Bulls <span class="abbr">(VCARB 03)</span></div>
+        <p class="term-definition">The 2026 car of Red Bull's sister team, Visa Cash App Racing Bulls.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/racingbulls.webp" type="image/webp" />
+            <img src="images/grid/racingbulls.png" alt="Side view of the Racing Bulls VCARB 03 driven by Arvid Lindblad at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="426" />
+          </picture>
+          <figcaption>Arvid Lindblad, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._41_Lindblad_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Arvid Lindblad, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._41_Lindblad_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-alpine">
+        <div class="term-name">Alpine <span class="abbr">(A526)</span></div>
+        <p class="term-definition">Alpine's 2026 challenger.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/alpine.webp" type="image/webp" />
+            <img src="images/grid/alpine.png" alt="Side view of the Alpine A526 driven by Pierre Gasly at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="455" />
+          </picture>
+          <figcaption>Pierre Gasly, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._10_Gasly_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Pierre Gasly, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._10_Gasly_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-haas">
+        <div class="term-name">Haas <span class="abbr">(VF-26)</span></div>
+        <p class="term-definition">Haas' 2026 car. VF traces back to the team owner's first product, the VF-1 machine tool.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/haas.webp" type="image/webp" />
+            <img src="images/grid/haas.png" alt="Side view of the Haas VF-26 driven by Oliver Bearman at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="461" />
+          </picture>
+          <figcaption>Oliver Bearman, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._87_Bearman_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Oliver Bearman, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._87_Bearman_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-audi">
+        <div class="term-name">Audi <span class="abbr">(R26)</span></div>
+        <p class="term-definition">Audi's first car as a full works team, taking over from Sauber for 2026.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/audi.webp" type="image/webp" />
+            <img src="images/grid/audi.png" alt="Side view of the Audi R26 driven by Nico Hulkenberg at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="447" />
+          </picture>
+          <figcaption>Nico Hulkenberg, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._27_H%C3%BClkenberg_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Nico Hulkenberg, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._27_H%C3%BClkenberg_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-williams">
+        <div class="term-name">Williams <span class="abbr">(FW48)</span></div>
+        <p class="term-definition">Williams' 2026 car, carrying the FW initials of founder Frank Williams.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/williams.webp" type="image/webp" />
+            <img src="images/grid/williams.png" alt="Side view of the Williams FW48 driven by Alex Albon at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="443" />
+          </picture>
+          <figcaption>Alex Albon, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._23_Albon_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Alex Albon, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._23_Albon_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-aston">
+        <div class="term-name">Aston Martin <span class="abbr">(AMR26)</span></div>
+        <p class="term-definition">Aston Martin Racing's 2026 car.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/aston.webp" type="image/webp" />
+            <img src="images/grid/aston.png" alt="Side view of the Aston Martin AMR26 driven by Fernando Alonso at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="442" />
+          </picture>
+          <figcaption>Fernando Alonso, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._14_Alonso_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Fernando Alonso, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._14_Alonso_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+
+      <div class="term" id="car-cadillac">
+        <div class="term-name">Cadillac <span class="abbr">(MAC-26)</span></div>
+        <p class="term-definition">The 2026 car of Cadillac, the eleventh team joining the grid this season.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/cadillac.webp" type="image/webp" />
+            <img src="images/grid/cadillac.png" alt="Side view of the Cadillac MAC-26 driven by Valtteri Bottas at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="449" />
+          </picture>
+          <figcaption>Valtteri Bottas, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._77_Bottas_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
+        <p class="grid-credit">Valtteri Bottas, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._77_Bottas_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</p>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============= PEOPLE OF RELEVANCE (Stage 4, added 30 Nov 2026) =============
+         Technical and role facts only: no rumours, contracts, salaries or personal life.
+         Every name checked against two sources (research brief in apex-tools/data/stage4).
+         Anchors #people-<team> are what the people tooltips in Stage 4 reports link to.
+         ✏️ Update "Correct as of" and the Changes line after every race. -->
+    <section class="category-section" id="people-of-relevance">
+      <div class="category-header">
+        <h2>People of Relevance</h2>
+        <span>The engineers and leaders behind each team, correct as of the 2026 Qatar Grand Prix (29 November)</span>
+        <button type="button" class="section-toggle" aria-expanded="true" aria-controls="people-of-relevance" aria-label="Hide or show this section"><span aria-hidden="true">▾</span></button>
+      </div>
+
+      <div class="people-intro">
+        <p><strong>Team Principal</strong> leads the whole team, at the track and back at the factory, and makes the final calls on strategy, people, and budget.</p>
+        <p><strong>Technical Director</strong> (or technical chief) leads the design and development of the car, from the concept to every upgrade.</p>
+        <p><strong>Race engineer</strong> is the driver’s main voice on the radio. They run the car’s setup and the plan for each session, and turn the driver’s feedback into changes.</p>
+      </div>
+
+      <div class="term people-card" id="people-mercedes">
+        <div class="term-name">Mercedes</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>Toto Wolff</strong>. In charge of the team since 2013</dd></div>
+          <div class="people-row"><dt>Technical Director</dt><dd><strong>James Allison</strong></dd></div>
+          <div class="people-row"><dt>#63 George Russell</dt><dd><strong>Marcus Dudley</strong>. Started at Honda in 2006, then Marussia, and Mercedes from 2013. Russell’s race engineer since 2023</dd></div>
+          <div class="people-row"><dt>#12 Kimi Antonelli</dt><dd><strong>Peter Bonnington</strong>. Worked at Jordan, Honda, Brawn, and Mercedes, and spent years as Lewis Hamilton’s engineer. With Antonelli since his 2025 debut</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> None.</p>
+      </div>
+
+      <div class="term people-card" id="people-ferrari">
+        <div class="term-name">Ferrari</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>Frédéric Vasseur</strong>. Ran junior-category teams, then led the Renault and Sauber F1 teams before Ferrari</dd></div>
+          <div class="people-row"><dt>Technical Directors</dt><dd><strong>Loïc Serra (chassis) and Enrico Gualtieri (power unit)</strong></dd></div>
+          <div class="people-row"><dt>#16 Charles Leclerc</dt><dd><strong>Bryan Bozzi</strong>. Joined Ferrari in 2012, became Leclerc’s performance engineer in 2019 and his race engineer in May 2024</dd></div>
+          <div class="people-row"><dt>#44 Lewis Hamilton</dt><dd><strong>Carlo Santi</strong>. Kimi Räikkönen’s race engineer in 2018, later head of Ferrari’s remote engineering</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> Carlo Santi started 2026 as Hamilton’s interim race engineer after Riccardo Adami moved to the Ferrari Driver Academy, and Ferrari kept him in the role for the rest of the season.</p>
+      </div>
+
+      <div class="term people-card" id="people-redbull">
+        <div class="term-name">Red Bull Racing</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>Laurent Mekies</strong>. Started as an engine race engineer at Arrows in 2001, then held chief engineer and vehicle performance roles, and worked at the FIA and Ferrari</dd></div>
+          <div class="people-row"><dt>Technical Director</dt><dd><strong>Pierre Waché</strong></dd></div>
+          <div class="people-row"><dt>#3 Max Verstappen</dt><dd><strong>Gianpiero Lambiase</strong>. Worked at Jordan and Force India before Red Bull. Verstappen’s race engineer since 2016 and head of race engineering</dd></div>
+          <div class="people-row"><dt>#6 Isack Hadjar</dt><dd><strong>Richard Wood</strong>. At Red Bull since 2012, first as Sergio Pérez’s performance engineer, then race engineer to Liam Lawson and Yuki Tsunoda</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> Hadjar missed the Dutch, Italian, and Spanish Grands Prix with a wrist injury, and Liam Lawson drove for Red Bull in his place. Tom Hart engineered Verstappen at the United States, São Paulo, and Las Vegas Grands Prix to prepare for taking over the role in 2027, as Lambiase is moving to McLaren.</p>
+      </div>
+
+      <div class="term people-card" id="people-mclaren">
+        <div class="term-name">McLaren</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>Andrea Stella</strong>. Joined Ferrari in 2000 as a test team performance engineer and became race engineer to Kimi Räikkönen and Fernando Alonso. Team Principal since December 2022</dd></div>
+          <div class="people-row"><dt>Technical Directors</dt><dd><strong>Peter Prodromou (aerodynamics) and Neil Houldey (engineering)</strong></dd></div>
+          <div class="people-row"><dt>#1 Lando Norris</dt><dd><strong>Will Joseph</strong>. Over 20 years at McLaren, including work with Hamilton and Alonso. With Norris since his 2019 debut, and McLaren’s Director of Race Engineering</dd></div>
+          <div class="people-row"><dt>#81 Oscar Piastri</dt><dd><strong>Tom Stallard</strong>. Engineered Jenson Button, Stoffel Vandoorne, Carlos Sainz, and Daniel Ricciardo. With Piastri since his 2023 debut</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> None.</p>
+      </div>
+
+      <div class="term people-card" id="people-racingbulls">
+        <div class="term-name">Racing Bulls</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>Alan Permane</strong>. Did an electronic engineering apprenticeship and joined Benetton in 1989, rising from race engineer to sporting director</dd></div>
+          <div class="people-row"><dt>Technical chief</dt><dd><strong>Tim Goss</strong></dd></div>
+          <div class="people-row"><dt>#30 Liam Lawson</dt><dd><strong>Alexandre Iliopoulos</strong>. Ten years at the team after working at Michelin, moving up from trackside engineer to senior performance engineer. First season as a race engineer</dd></div>
+          <div class="people-row"><dt>#41 Arvid Lindblad</dt><dd><strong>Pierre Hamelin</strong>. Started at Renault and has been a race engineer at Faenza since 2016, working with Daniil Kvyat, Pierre Gasly, Lawson, and Isack Hadjar</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> Lawson drove for Red Bull at the Dutch, Italian, and Spanish Grands Prix, and Yuki Tsunoda raced for Racing Bulls in his place.</p>
+      </div>
+
+      <div class="term people-card" id="people-alpine">
+        <div class="term-name">Alpine</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team leadership</dt><dd><strong>Flavio Briatore (Executive Advisor) and Steve Nielsen (Managing Director)</strong>. Nielsen spent much of his early career at the Enstone team, then worked for F1 and the FIA</dd></div>
+          <div class="people-row"><dt>Technical chief</dt><dd><strong>David Sanchez</strong></dd></div>
+          <div class="people-row"><dt>#10 Pierre Gasly</dt><dd><strong>Josh Peckett</strong>. Started at Manor and was Esteban Ocon’s race engineer at Renault, including his 2021 Hungarian Grand Prix win. With Gasly since 2025</dd></div>
+          <div class="people-row"><dt>#43 Franco Colapinto</dt><dd><strong>Stuart Barlow</strong>. Won Le Mans as a performance engineer with Audi Joest. At Enstone since 2019</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> None.</p>
+      </div>
+
+      <div class="term people-card" id="people-haas">
+        <div class="term-name">Haas</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>Ayao Komatsu</strong>. Joined BAR as an engineer in 2003, was a performance and race engineer at Renault, then Haas Trackside Engineering Director</dd></div>
+          <div class="people-row"><dt>Technical Director</dt><dd><strong>Andrea De Zordo</strong></dd></div>
+          <div class="people-row"><dt>#87 Oliver Bearman</dt><dd><strong>Ronan O’Hare</strong>. Worked at Brawn, Mercedes, Toro Rosso, and Williams before joining Haas in 2022. With Bearman since 2025</dd></div>
+          <div class="people-row"><dt>#51 Rafael Câmara</dt><dd><strong>Not yet confirmed</strong>. Esteban Ocon’s race engineer was Laura Müller, who joined Haas as a performance engineer in 2022</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> Esteban Ocon (#31) raced until the Mexico City Grand Prix. Ryo Hirakawa drove from the Saturday of that weekend, and Rafael Câmara has raced the car from the São Paulo Grand Prix.</p>
+      </div>
+
+      <div class="term people-card" id="people-audi">
+        <div class="term-name">Audi</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>Mattia Binotto</strong>. Former Ferrari Team Principal and Head of the Audi F1 Project</dd></div>
+          <div class="people-row"><dt>Technical Director</dt><dd><strong>James Key</strong></dd></div>
+          <div class="people-row"><dt>#27 Nico Hulkenberg</dt><dd><strong>Steven Petrik</strong>. Joined Ferrari in 2015, then moved to Sauber. With Hulkenberg since 2025</dd></div>
+          <div class="people-row"><dt>#5 Gabriel Bortoleto</dt><dd><strong>José Manuel López</strong>. Worked at McLaren, including as Lando Norris’s performance engineer</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> Jonathan Wheatley left as Team Principal on 20 March 2026, after the second round. Binotto took on the role from the Japanese Grand Prix.</p>
+      </div>
+
+      <div class="term people-card" id="people-williams">
+        <div class="term-name">Williams</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>James Vowles</strong>. Started as an engineer at BAR in 2001 and worked through Honda, Brawn, and Mercedes, including a strategy role in Brawn’s 2009 title season</dd></div>
+          <div class="people-row"><dt>Technical chief</dt><dd><strong>Pat Fry</strong></dd></div>
+          <div class="people-row"><dt>#23 Alex Albon</dt><dd><strong>James Urwin</strong>. At Williams since 2014, previously engineering Lance Stroll and George Russell. With Albon since 2022</dd></div>
+          <div class="people-row"><dt>#55 Carlos Sainz</dt><dd><strong>Gaëtan Jego</strong>. Trained at ESTACA and worked at Renault and ART before Williams, engineering Nicholas Latifi, Logan Sargeant, and Colapinto. With Sainz since 2025</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> None.</p>
+      </div>
+
+      <div class="term people-card" id="people-aston">
+        <div class="term-name">Aston Martin</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>Adrian Newey</strong>. The designer behind championship-winning Williams, McLaren, and Red Bull cars. Joined Aston Martin in 2025 and became Team Principal for 2026</dd></div>
+          <div class="people-row"><dt>Technical chief</dt><dd><strong>Enrico Cardile</strong></dd></div>
+          <div class="people-row"><dt>#14 Fernando Alonso</dt><dd><strong>Andrew Vizard, with Chris Cronin as senior race engineer</strong>. Vizard worked at McLaren, Manor, and Williams before joining in 2023</dd></div>
+          <div class="people-row"><dt>#18 Lance Stroll</dt><dd><strong>Stephen Glass, with Gary Gannon as senior race engineer</strong>. Glass joined the team in 2019 and moved up from performance engineer. Gannon spent ten seasons at Haas before joining in 2025</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> None. The two-engineer set-up on both cars started at the beginning of 2026.</p>
+      </div>
+
+      <div class="term people-card" id="people-cadillac">
+        <div class="term-name">Cadillac</div>
+        <dl class="people-list">
+          <div class="people-row"><dt>Team Principal</dt><dd><strong>Marcin Budkowski</strong>. Worked at Ferrari, McLaren, and Renault in technical and sporting roles, and at the FIA, including as Deputy Race Director</dd></div>
+          <div class="people-row"><dt>Chief Technical Officer</dt><dd><strong>Nick Chester</strong></dd></div>
+          <div class="people-row"><dt>#77 Valtteri Bottas</dt><dd><strong>John Howard</strong>. Nearly 16 years at Enstone, engineering Carlos Sainz, Nico Hulkenberg, and Fernando Alonso. Joined Cadillac in 2025</dd></div>
+          <div class="people-row"><dt>#11 Sergio Pérez</dt><dd><strong>Carlo Pasetti</strong>. Was Pérez’s performance engineer at Racing Point in 2020</dd></div>
+        </dl>
+        <p class="people-changes"><span>Changes in 2026</span> Graeme Lowdon was Team Principal until the summer break. Marcin Budkowski took over from the Dutch Grand Prix.</p>
+      </div>
+    </section>
+
     <!-- ============= POWER UNIT & ENERGY ============= -->
     <section class="category-section" id="power-unit">
       <div class="category-header">
         <h2>Power Unit &amp; Energy</h2>
         <span>The engine, hybrid systems and energy management that drive the car</span>
+        <button type="button" class="section-toggle" aria-expanded="true" aria-controls="power-unit" aria-label="Hide or show this section"><span aria-hidden="true">▾</span></button>
       </div>
 
       <div class="term" id="ice">
@@ -513,6 +834,7 @@ img { max-width: 100%; display: block; }
       <div class="category-header">
         <h2>Aerodynamics</h2>
         <span>How the car uses airflow to generate grip and reduce drag</span>
+        <button type="button" class="section-toggle" aria-expanded="true" aria-controls="aerodynamics" aria-label="Hide or show this section"><span aria-hidden="true">▾</span></button>
       </div>
 
       <div class="term" id="active-aero">
@@ -591,6 +913,7 @@ img { max-width: 100%; display: block; }
       <div class="category-header">
         <h2>Tyres &amp; Compounds</h2>
         <span>Pirelli's rubber, and how it wears, grips and drives strategy</span>
+        <button type="button" class="section-toggle" aria-expanded="true" aria-controls="tyres" aria-label="Hide or show this section"><span aria-hidden="true">▾</span></button>
       </div>
 
       <div class="term" id="compounds">
@@ -679,6 +1002,7 @@ img { max-width: 100%; display: block; }
       <div class="category-header">
         <h2>Braking &amp; Chassis</h2>
         <span>The car's physical structure, braking and the systems that protect the driver</span>
+        <button type="button" class="section-toggle" aria-expanded="true" aria-controls="braking-chassis" aria-label="Hide or show this section"><span aria-hidden="true">▾</span></button>
       </div>
 
       <div class="term" id="front-axle">
@@ -757,6 +1081,7 @@ img { max-width: 100%; display: block; }
       <div class="category-header">
         <h2>Strategy &amp; Race Craft</h2>
         <span>The tactical calls and racing dynamics that shape where drivers finish</span>
+        <button type="button" class="section-toggle" aria-expanded="true" aria-controls="strategy" aria-label="Hide or show this section"><span aria-hidden="true">▾</span></button>
       </div>
 
       <div class="term" id="overtake-mode">
@@ -820,6 +1145,7 @@ img { max-width: 100%; display: block; }
       <div class="category-header">
         <h2>Race Control &amp; Rules</h2>
         <span>The sessions, officials, penalties and flags that govern a race</span>
+        <button type="button" class="section-toggle" aria-expanded="true" aria-controls="race-control" aria-label="Hide or show this section"><span aria-hidden="true">▾</span></button>
       </div>
 
       <div class="term" id="sessions">
@@ -908,284 +1234,7 @@ img { max-width: 100%; display: block; }
       </div>
     </section>
 
-    <!-- ============= THE GRID ============= -->
-    <section class="category-section" id="the-grid">
-      <div class="category-header">
-        <h2>The Grid</h2>
-        <span>The 2026 cars of all eleven teams, photographed side-on at the Austrian Grand Prix</span>
-      </div>
 
-      <div class="term" id="car-mercedes">
-        <div class="term-name">Mercedes <span class="abbr">(W17)</span></div>
-        <p class="term-definition">Mercedes' 2026 challenger, carrying on their W-plus-number naming.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/mercedes.webp" type="image/webp" />
-            <img src="images/grid/mercedes.png" alt="Side view of the Mercedes W17 driven by Kimi Antonelli at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="447" />
-          </picture>
-          <figcaption>Kimi Antonelli, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._12_Antonelli_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-ferrari">
-        <div class="term-name">Ferrari <span class="abbr">(SF-26)</span></div>
-        <p class="term-definition">Ferrari's 2026 car. SF stands for Scuderia Ferrari, followed by the year.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/ferrari.webp" type="image/webp" />
-            <img src="images/grid/ferrari.png" alt="Side view of the Ferrari SF-26 driven by Lewis Hamilton at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="416" />
-          </picture>
-          <figcaption>Lewis Hamilton, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._44_Hamilton_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-redbull">
-        <div class="term-name">Red Bull Racing <span class="abbr">(RB22)</span></div>
-        <p class="term-definition">Red Bull's 2026 car, the first of the new regulations for the team.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/redbull.webp" type="image/webp" />
-            <img src="images/grid/redbull.png" alt="Side view of the Red Bull RB22 driven by Max Verstappen at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="450" />
-          </picture>
-          <figcaption>Max Verstappen, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._3_Verstappen_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-mclaren">
-        <div class="term-name">McLaren <span class="abbr">(MCL40)</span></div>
-        <p class="term-definition">McLaren's 2026 challenger, continuing their MCL naming.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/mclaren.webp" type="image/webp" />
-            <img src="images/grid/mclaren.png" alt="Side view of the McLaren MCL40 driven by Lando Norris at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="473" />
-          </picture>
-          <figcaption>Lando Norris, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._1_Norris_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-aston">
-        <div class="term-name">Aston Martin <span class="abbr">(AMR26)</span></div>
-        <p class="term-definition">Aston Martin Racing's 2026 car.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/aston.webp" type="image/webp" />
-            <img src="images/grid/aston.png" alt="Side view of the Aston Martin AMR26 driven by Fernando Alonso at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="442" />
-          </picture>
-          <figcaption>Fernando Alonso, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._14_Alonso_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-alpine">
-        <div class="term-name">Alpine <span class="abbr">(A526)</span></div>
-        <p class="term-definition">Alpine's 2026 challenger.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/alpine.webp" type="image/webp" />
-            <img src="images/grid/alpine.png" alt="Side view of the Alpine A526 driven by Pierre Gasly at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="455" />
-          </picture>
-          <figcaption>Pierre Gasly, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._10_Gasly_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-williams">
-        <div class="term-name">Williams <span class="abbr">(FW48)</span></div>
-        <p class="term-definition">Williams' 2026 car, carrying the FW initials of founder Frank Williams.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/williams.webp" type="image/webp" />
-            <img src="images/grid/williams.png" alt="Side view of the Williams FW48 driven by Alex Albon at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="443" />
-          </picture>
-          <figcaption>Alex Albon, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._23_Albon_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-racingbulls">
-        <div class="term-name">Racing Bulls <span class="abbr">(VCARB 03)</span></div>
-        <p class="term-definition">The 2026 car of Red Bull's sister team, Visa Cash App Racing Bulls.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/racingbulls.webp" type="image/webp" />
-            <img src="images/grid/racingbulls.png" alt="Side view of the Racing Bulls VCARB 03 driven by Arvid Lindblad at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="426" />
-          </picture>
-          <figcaption>Arvid Lindblad, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._41_Lindblad_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-haas">
-        <div class="term-name">Haas <span class="abbr">(VF-26)</span></div>
-        <p class="term-definition">Haas' 2026 car. VF traces back to the team owner's first product, the VF-1 machine tool.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/haas.webp" type="image/webp" />
-            <img src="images/grid/haas.png" alt="Side view of the Haas VF-26 driven by Oliver Bearman at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="461" />
-          </picture>
-          <figcaption>Oliver Bearman, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._87_Bearman_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-audi">
-        <div class="term-name">Audi <span class="abbr">(R26)</span></div>
-        <p class="term-definition">Audi's first car as a full works team, taking over from Sauber for 2026.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/audi.webp" type="image/webp" />
-            <img src="images/grid/audi.png" alt="Side view of the Audi R26 driven by Nico Hulkenberg at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="447" />
-          </picture>
-          <figcaption>Nico Hulkenberg, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._27_H%C3%BClkenberg_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-
-      <div class="term" id="car-cadillac">
-        <div class="term-name">Cadillac <span class="abbr">(MAC-26)</span></div>
-        <p class="term-definition">The 2026 car of Cadillac, the eleventh team joining the grid this season.</p>
-        <figure class="grid-car">
-          <picture>
-            <source srcset="images/grid/cadillac.webp" type="image/webp" />
-            <img src="images/grid/cadillac.png" alt="Side view of the Cadillac MAC-26 driven by Valtteri Bottas at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="449" />
-          </picture>
-          <figcaption>Valtteri Bottas, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._77_Bottas_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ============= PEOPLE OF RELEVANCE (Stage 4, added 30 Nov 2026) =============
-         Technical and role facts only: no rumours, contracts, salaries or personal life.
-         Every name checked against two sources (research brief in apex-tools/data/stage4).
-         Anchors #people-<team> are what the people tooltips in Stage 4 reports link to.
-         ✏️ Update "Correct as of" and the Changes line after every race. -->
-    <section class="category-section" id="people-of-relevance">
-      <div class="category-header">
-        <h2>People of Relevance</h2>
-        <span>The engineers and leaders behind each team, correct as of the 2026 Qatar Grand Prix (29 November)</span>
-      </div>
-
-      <div class="people-intro">
-        <p><strong>Team Principal</strong> leads the whole team, at the track and back at the factory, and makes the final calls on strategy, people, and budget.</p>
-        <p><strong>Technical Director</strong> (or technical chief) leads the design and development of the car, from the concept to every upgrade.</p>
-        <p><strong>Race engineer</strong> is the driver’s main voice on the radio. They run the car’s setup and the plan for each session, and turn the driver’s feedback into changes.</p>
-      </div>
-
-      <div class="term people-card" id="people-mercedes">
-        <div class="term-name">Mercedes</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>Toto Wolff</strong>. In charge of the team since 2013</dd></div>
-          <div class="people-row"><dt>Technical Director</dt><dd><strong>James Allison</strong></dd></div>
-          <div class="people-row"><dt>#63 George Russell</dt><dd><strong>Marcus Dudley</strong>. Started at Honda in 2006, then Marussia, and Mercedes from 2013. Russell’s race engineer since 2023</dd></div>
-          <div class="people-row"><dt>#12 Kimi Antonelli</dt><dd><strong>Peter Bonnington</strong>. Worked at Jordan, Honda, Brawn, and Mercedes, and spent years as Lewis Hamilton’s engineer. With Antonelli since his 2025 debut</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> None.</p>
-      </div>
-
-      <div class="term people-card" id="people-ferrari">
-        <div class="term-name">Ferrari</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>Frédéric Vasseur</strong>. Ran junior-category teams, then led the Renault and Sauber F1 teams before Ferrari</dd></div>
-          <div class="people-row"><dt>Technical Directors</dt><dd><strong>Loïc Serra (chassis) and Enrico Gualtieri (power unit)</strong></dd></div>
-          <div class="people-row"><dt>#16 Charles Leclerc</dt><dd><strong>Bryan Bozzi</strong>. Joined Ferrari in 2012, became Leclerc’s performance engineer in 2019 and his race engineer in May 2024</dd></div>
-          <div class="people-row"><dt>#44 Lewis Hamilton</dt><dd><strong>Carlo Santi</strong>. Kimi Räikkönen’s race engineer in 2018, later head of Ferrari’s remote engineering</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> Carlo Santi started 2026 as Hamilton’s interim race engineer after Riccardo Adami moved to the Ferrari Driver Academy, and Ferrari kept him in the role for the rest of the season.</p>
-      </div>
-
-      <div class="term people-card" id="people-redbull">
-        <div class="term-name">Red Bull Racing</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>Laurent Mekies</strong>. Started as an engine race engineer at Arrows in 2001, then held chief engineer and vehicle performance roles, and worked at the FIA and Ferrari</dd></div>
-          <div class="people-row"><dt>Technical Director</dt><dd><strong>Pierre Waché</strong></dd></div>
-          <div class="people-row"><dt>#3 Max Verstappen</dt><dd><strong>Gianpiero Lambiase</strong>. Worked at Jordan and Force India before Red Bull. Verstappen’s race engineer since 2016 and head of race engineering</dd></div>
-          <div class="people-row"><dt>#6 Isack Hadjar</dt><dd><strong>Richard Wood</strong>. At Red Bull since 2012, first as Sergio Pérez’s performance engineer, then race engineer to Liam Lawson and Yuki Tsunoda</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> Hadjar missed the Dutch, Italian, and Spanish Grands Prix with a wrist injury, and Liam Lawson drove for Red Bull in his place. Tom Hart engineered Verstappen at the United States, São Paulo, and Las Vegas Grands Prix to prepare for taking over the role in 2027, as Lambiase is moving to McLaren.</p>
-      </div>
-
-      <div class="term people-card" id="people-mclaren">
-        <div class="term-name">McLaren</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>Andrea Stella</strong>. Joined Ferrari in 2000 as a test team performance engineer and became race engineer to Kimi Räikkönen and Fernando Alonso. Team Principal since December 2022</dd></div>
-          <div class="people-row"><dt>Technical Directors</dt><dd><strong>Peter Prodromou (aerodynamics) and Neil Houldey (engineering)</strong></dd></div>
-          <div class="people-row"><dt>#1 Lando Norris</dt><dd><strong>Will Joseph</strong>. Over 20 years at McLaren, including work with Hamilton and Alonso. With Norris since his 2019 debut, and McLaren’s Director of Race Engineering</dd></div>
-          <div class="people-row"><dt>#81 Oscar Piastri</dt><dd><strong>Tom Stallard</strong>. Engineered Jenson Button, Stoffel Vandoorne, Carlos Sainz, and Daniel Ricciardo. With Piastri since his 2023 debut</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> None.</p>
-      </div>
-
-      <div class="term people-card" id="people-aston">
-        <div class="term-name">Aston Martin</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>Adrian Newey</strong>. The designer behind championship-winning Williams, McLaren, and Red Bull cars. Joined Aston Martin in 2025 and became Team Principal for 2026</dd></div>
-          <div class="people-row"><dt>Technical chief</dt><dd><strong>Enrico Cardile</strong></dd></div>
-          <div class="people-row"><dt>#14 Fernando Alonso</dt><dd><strong>Andrew Vizard, with Chris Cronin as senior race engineer</strong>. Vizard worked at McLaren, Manor, and Williams before joining in 2023</dd></div>
-          <div class="people-row"><dt>#18 Lance Stroll</dt><dd><strong>Stephen Glass, with Gary Gannon as senior race engineer</strong>. Glass joined the team in 2019 and moved up from performance engineer. Gannon spent ten seasons at Haas before joining in 2025</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> None. The two-engineer set-up on both cars started at the beginning of 2026.</p>
-      </div>
-
-      <div class="term people-card" id="people-alpine">
-        <div class="term-name">Alpine</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team leadership</dt><dd><strong>Flavio Briatore (Executive Advisor) and Steve Nielsen (Managing Director)</strong>. Nielsen spent much of his early career at the Enstone team, then worked for F1 and the FIA</dd></div>
-          <div class="people-row"><dt>Technical chief</dt><dd><strong>David Sanchez</strong></dd></div>
-          <div class="people-row"><dt>#10 Pierre Gasly</dt><dd><strong>Josh Peckett</strong>. Started at Manor and was Esteban Ocon’s race engineer at Renault, including his 2021 Hungarian Grand Prix win. With Gasly since 2025</dd></div>
-          <div class="people-row"><dt>#43 Franco Colapinto</dt><dd><strong>Stuart Barlow</strong>. Won Le Mans as a performance engineer with Audi Joest. At Enstone since 2019</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> None.</p>
-      </div>
-
-      <div class="term people-card" id="people-williams">
-        <div class="term-name">Williams</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>James Vowles</strong>. Started as an engineer at BAR in 2001 and worked through Honda, Brawn, and Mercedes, including a strategy role in Brawn’s 2009 title season</dd></div>
-          <div class="people-row"><dt>Technical chief</dt><dd><strong>Pat Fry</strong></dd></div>
-          <div class="people-row"><dt>#23 Alex Albon</dt><dd><strong>James Urwin</strong>. At Williams since 2014, previously engineering Lance Stroll and George Russell. With Albon since 2022</dd></div>
-          <div class="people-row"><dt>#55 Carlos Sainz</dt><dd><strong>Gaëtan Jego</strong>. Trained at ESTACA and worked at Renault and ART before Williams, engineering Nicholas Latifi, Logan Sargeant, and Colapinto. With Sainz since 2025</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> None.</p>
-      </div>
-
-      <div class="term people-card" id="people-racingbulls">
-        <div class="term-name">Racing Bulls</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>Alan Permane</strong>. Did an electronic engineering apprenticeship and joined Benetton in 1989, rising from race engineer to sporting director</dd></div>
-          <div class="people-row"><dt>Technical chief</dt><dd><strong>Tim Goss</strong></dd></div>
-          <div class="people-row"><dt>#30 Liam Lawson</dt><dd><strong>Alexandre Iliopoulos</strong>. Ten years at the team after working at Michelin, moving up from trackside engineer to senior performance engineer. First season as a race engineer</dd></div>
-          <div class="people-row"><dt>#41 Arvid Lindblad</dt><dd><strong>Pierre Hamelin</strong>. Started at Renault and has been a race engineer at Faenza since 2016, working with Daniil Kvyat, Pierre Gasly, Lawson, and Isack Hadjar</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> Lawson drove for Red Bull at the Dutch, Italian, and Spanish Grands Prix, and Yuki Tsunoda raced for Racing Bulls in his place.</p>
-      </div>
-
-      <div class="term people-card" id="people-haas">
-        <div class="term-name">Haas</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>Ayao Komatsu</strong>. Joined BAR as an engineer in 2003, was a performance and race engineer at Renault, then Haas Trackside Engineering Director</dd></div>
-          <div class="people-row"><dt>Technical Director</dt><dd><strong>Andrea De Zordo</strong></dd></div>
-          <div class="people-row"><dt>#87 Oliver Bearman</dt><dd><strong>Ronan O’Hare</strong>. Worked at Brawn, Mercedes, Toro Rosso, and Williams before joining Haas in 2022. With Bearman since 2025</dd></div>
-          <div class="people-row"><dt>#51 Rafael Câmara</dt><dd><strong>Not yet confirmed</strong>. Esteban Ocon’s race engineer was Laura Müller, who joined Haas as a performance engineer in 2022</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> Esteban Ocon (#31) raced until the Mexico City Grand Prix. Ryo Hirakawa drove from the Saturday of that weekend, and Rafael Câmara has raced the car from the São Paulo Grand Prix.</p>
-      </div>
-
-      <div class="term people-card" id="people-audi">
-        <div class="term-name">Audi</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>Mattia Binotto</strong>. Former Ferrari Team Principal and Head of the Audi F1 Project</dd></div>
-          <div class="people-row"><dt>Technical Director</dt><dd><strong>James Key</strong></dd></div>
-          <div class="people-row"><dt>#27 Nico Hulkenberg</dt><dd><strong>Steven Petrik</strong>. Joined Ferrari in 2015, then moved to Sauber. With Hulkenberg since 2025</dd></div>
-          <div class="people-row"><dt>#5 Gabriel Bortoleto</dt><dd><strong>José Manuel López</strong>. Worked at McLaren, including as Lando Norris’s performance engineer</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> Jonathan Wheatley left as Team Principal on 20 March 2026, after the second round. Binotto took on the role from the Japanese Grand Prix.</p>
-      </div>
-
-      <div class="term people-card" id="people-cadillac">
-        <div class="term-name">Cadillac</div>
-        <dl class="people-list">
-          <div class="people-row"><dt>Team Principal</dt><dd><strong>Marcin Budkowski</strong>. Worked at Ferrari, McLaren, and Renault in technical and sporting roles, and at the FIA, including as Deputy Race Director</dd></div>
-          <div class="people-row"><dt>Chief Technical Officer</dt><dd><strong>Nick Chester</strong></dd></div>
-          <div class="people-row"><dt>#77 Valtteri Bottas</dt><dd><strong>John Howard</strong>. Nearly 16 years at Enstone, engineering Carlos Sainz, Nico Hulkenberg, and Fernando Alonso. Joined Cadillac in 2025</dd></div>
-          <div class="people-row"><dt>#11 Sergio Pérez</dt><dd><strong>Carlo Pasetti</strong>. Was Pérez’s performance engineer at Racing Point in 2020</dd></div>
-        </dl>
-        <p class="people-changes"><span>Changes in 2026</span> Graeme Lowdon was Team Principal until the summer break. Marcin Budkowski took over from the Dutch Grand Prix.</p>
-      </div>
-    </section>
 
     <!-- ============= SOURCES ============= -->
     <section class="category-section" style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border);">
@@ -1330,6 +1379,47 @@ img { max-width: 100%; display: block; }
       });
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') setOpen(false);
+      });
+    })();
+  </script>
+
+  <!-- Collapsible sections (Stage 4): open by default, links and search always open the right section -->
+  <script>
+    (function () {
+      var sections = Array.prototype.slice.call(document.querySelectorAll('.index-content .category-section[id]'));
+      var allBtn = document.getElementById('toggleAll');
+      function set(sec, open) {
+        sec.classList.toggle('collapsed', !open);
+        var b = sec.querySelector('.section-toggle'); if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      function syncAll() {
+        var anyOpen = sections.some(function (s) { return !s.classList.contains('collapsed'); });
+        allBtn.textContent = anyOpen ? 'Collapse all' : 'Expand all';
+        allBtn.setAttribute('aria-pressed', anyOpen ? 'false' : 'true');
+      }
+      sections.forEach(function (sec) {
+        var b = sec.querySelector('.section-toggle');
+        if (b) b.addEventListener('click', function () { set(sec, sec.classList.contains('collapsed')); syncAll(); });
+      });
+      allBtn.addEventListener('click', function () {
+        var anyOpen = sections.some(function (s) { return !s.classList.contains('collapsed'); });
+        sections.forEach(function (s) { set(s, !anyOpen); }); syncAll();
+      });
+      function openFor(hash) {
+        if (!hash || hash.length < 2) return;
+        var el = document.getElementById(decodeURIComponent(hash.slice(1))); if (!el) return;
+        var sec = el.closest ? el.closest('.category-section[id]') : null;
+        if (sec && sec.classList.contains('collapsed')) { set(sec, true); syncAll(); requestAnimationFrame(function () { el.scrollIntoView(); }); }
+      }
+      window.addEventListener('hashchange', function () { openFor(location.hash); });
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href^="#"]'); if (a) openFor(a.getAttribute('href'));
+      });
+      openFor(location.hash);
+      var input = document.getElementById('termSearch');
+      if (input) input.addEventListener('input', function () {
+        if (!input.value.trim()) return;
+        sections.forEach(function (s) { if (s.classList.contains('collapsed')) set(s, true); }); syncAll();
       });
     })();
   </script>
