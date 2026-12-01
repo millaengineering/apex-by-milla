@@ -292,6 +292,8 @@ img { max-width: 100%; display: block; }
 .grid-car figcaption a:hover { color: var(--text); }
 
 /* ---------- Collapsible sections + Grid layout (Stage 4) ---------- */
+.category-header h2 { white-space: nowrap; flex-shrink: 0; }
+@media (max-width: 600px) { .category-header { flex-wrap: wrap; row-gap: 0.2rem; } .category-header span { order: 3; flex-basis: 100%; } }
 .section-toggle {
   margin-left: auto; align-self: center; flex-shrink: 0;
   width: 2rem; height: 2rem; border-radius: 50%;
@@ -593,7 +595,7 @@ img { max-width: 100%; display: block; }
     <section class="category-section" id="people-of-relevance">
       <div class="category-header">
         <h2>People of Relevance</h2>
-        <span>The engineers and leaders behind each team, correct as of the 2026 Qatar Grand Prix (29 November)</span>
+        <span>The engineers and leaders behind each team</span>
         <button type="button" class="section-toggle" aria-expanded="true" aria-controls="people-of-relevance" aria-label="Hide or show this section"><span aria-hidden="true">▾</span></button>
       </div>
 
