@@ -284,6 +284,13 @@ img { max-width: 100%; display: block; }
 .people-changes span { color: var(--muted); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-right: 0.4rem; }
 @media (max-width: 600px) { .people-row { grid-template-columns: 1fr; gap: 0.1rem; } }
 
+/* ---------- The Grid car photos (Stage 4) ---------- */
+.grid-car { margin: 0.8rem 0 0; max-width: 560px; }
+.grid-car img { display: block; width: 100%; height: auto; }
+.grid-car figcaption { margin-top: 0.35rem; font-size: 0.72rem; color: var(--muted); }
+.grid-car figcaption a { color: var(--muted); border-bottom: 1px dotted var(--border); }
+.grid-car figcaption a:hover { color: var(--text); }
+
 /* ---------- Footer ---------- */
 .footer {
   padding: 2.5rem 2rem; text-align: center;
@@ -905,62 +912,139 @@ img { max-width: 100%; display: block; }
     <section class="category-section" id="the-grid">
       <div class="category-header">
         <h2>The Grid</h2>
-        <span>The 2026 chassis names for all eleven teams</span>
+        <span>The 2026 cars of all eleven teams, photographed side-on at the Austrian Grand Prix</span>
       </div>
 
       <div class="term" id="car-mercedes">
         <div class="term-name">Mercedes <span class="abbr">(W17)</span></div>
         <p class="term-definition">Mercedes' 2026 challenger, carrying on their W-plus-number naming.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/mercedes.webp" type="image/webp" />
+            <img src="images/grid/mercedes.png" alt="Side view of the Mercedes W17 driven by Kimi Antonelli at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="447" />
+          </picture>
+          <figcaption>Kimi Antonelli, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._12_Antonelli_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-ferrari">
         <div class="term-name">Ferrari <span class="abbr">(SF-26)</span></div>
         <p class="term-definition">Ferrari's 2026 car. SF stands for Scuderia Ferrari, followed by the year.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/ferrari.webp" type="image/webp" />
+            <img src="images/grid/ferrari.png" alt="Side view of the Ferrari SF-26 driven by Lewis Hamilton at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="416" />
+          </picture>
+          <figcaption>Lewis Hamilton, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._44_Hamilton_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-redbull">
         <div class="term-name">Red Bull Racing <span class="abbr">(RB22)</span></div>
         <p class="term-definition">Red Bull's 2026 car, the first of the new regulations for the team.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/redbull.webp" type="image/webp" />
+            <img src="images/grid/redbull.png" alt="Side view of the Red Bull RB22 driven by Max Verstappen at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="450" />
+          </picture>
+          <figcaption>Max Verstappen, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._3_Verstappen_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-mclaren">
         <div class="term-name">McLaren <span class="abbr">(MCL40)</span></div>
         <p class="term-definition">McLaren's 2026 challenger, continuing their MCL naming.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/mclaren.webp" type="image/webp" />
+            <img src="images/grid/mclaren.png" alt="Side view of the McLaren MCL40 driven by Lando Norris at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="473" />
+          </picture>
+          <figcaption>Lando Norris, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._1_Norris_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-aston">
         <div class="term-name">Aston Martin <span class="abbr">(AMR26)</span></div>
         <p class="term-definition">Aston Martin Racing's 2026 car.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/aston.webp" type="image/webp" />
+            <img src="images/grid/aston.png" alt="Side view of the Aston Martin AMR26 driven by Fernando Alonso at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="442" />
+          </picture>
+          <figcaption>Fernando Alonso, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._14_Alonso_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-alpine">
         <div class="term-name">Alpine <span class="abbr">(A526)</span></div>
         <p class="term-definition">Alpine's 2026 challenger.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/alpine.webp" type="image/webp" />
+            <img src="images/grid/alpine.png" alt="Side view of the Alpine A526 driven by Pierre Gasly at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="455" />
+          </picture>
+          <figcaption>Pierre Gasly, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._10_Gasly_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-williams">
         <div class="term-name">Williams <span class="abbr">(FW48)</span></div>
         <p class="term-definition">Williams' 2026 car, carrying the FW initials of founder Frank Williams.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/williams.webp" type="image/webp" />
+            <img src="images/grid/williams.png" alt="Side view of the Williams FW48 driven by Alex Albon at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="443" />
+          </picture>
+          <figcaption>Alex Albon, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._23_Albon_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-racingbulls">
         <div class="term-name">Racing Bulls <span class="abbr">(VCARB 03)</span></div>
         <p class="term-definition">The 2026 car of Red Bull's sister team, Visa Cash App Racing Bulls.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/racingbulls.webp" type="image/webp" />
+            <img src="images/grid/racingbulls.png" alt="Side view of the Racing Bulls VCARB 03 driven by Arvid Lindblad at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="426" />
+          </picture>
+          <figcaption>Arvid Lindblad, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._41_Lindblad_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-haas">
         <div class="term-name">Haas <span class="abbr">(VF-26)</span></div>
         <p class="term-definition">Haas' 2026 car. VF traces back to the team owner's first product, the VF-1 machine tool.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/haas.webp" type="image/webp" />
+            <img src="images/grid/haas.png" alt="Side view of the Haas VF-26 driven by Oliver Bearman at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="461" />
+          </picture>
+          <figcaption>Oliver Bearman, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._87_Bearman_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-audi">
         <div class="term-name">Audi <span class="abbr">(R26)</span></div>
         <p class="term-definition">Audi's first car as a full works team, taking over from Sauber for 2026.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/audi.webp" type="image/webp" />
+            <img src="images/grid/audi.png" alt="Side view of the Audi R26 driven by Nico Hulkenberg at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="447" />
+          </picture>
+          <figcaption>Nico Hulkenberg, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._27_H%C3%BClkenberg_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
 
       <div class="term" id="car-cadillac">
         <div class="term-name">Cadillac <span class="abbr">(MAC-26)</span></div>
         <p class="term-definition">The 2026 car of Cadillac, the eleventh team joining the grid this season.</p>
+        <figure class="grid-car">
+          <picture>
+            <source srcset="images/grid/cadillac.webp" type="image/webp" />
+            <img src="images/grid/cadillac.png" alt="Side view of the Cadillac MAC-26 driven by Valtteri Bottas at the 2026 Austrian Grand Prix" loading="lazy" width="1400" height="449" />
+          </picture>
+          <figcaption>Valtteri Bottas, 2026 Austrian Grand Prix. Photo: <a href="https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._77_Bottas_%281%29.jpg" target="_blank" rel="noopener">Lukas Raich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons, background removed.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -1124,6 +1208,7 @@ img { max-width: 100%; display: block; }
         <li style="margin-bottom: 0.4rem;"><a href="https://www.audi.com/en/press-releases/new-management-structure-for-the-audi-f1-project-17076" target="_blank" rel="noopener" style="color: var(--text); border-bottom: 1px dotted var(--border);">Audi — New management structure for the Audi F1 Project</a></li>
         <li style="margin-bottom: 0.4rem;"><a href="https://www.formula1.com/en/latest/article/analysis-why-have-cadillac-decided-to-replace-lowdon-with-budkowski.7Lv7lPfpp4UgBuhcoRDFh3" target="_blank" rel="noopener" style="color: var(--text); border-bottom: 1px dotted var(--border);">Formula1.com — Cadillac Team Principal change</a></li>
         <li style="margin-bottom: 0.4rem;"><a href="https://www.formula1.com/en/results/2026/races/1301/qatar/race-result" target="_blank" rel="noopener" style="color: var(--text); border-bottom: 1px dotted var(--border);">Formula1.com — 2026 Qatar Grand Prix race result (line-ups and car numbers)</a></li>
+        <li style="margin-bottom: 0.4rem;"><a href="https://commons.wikimedia.org/wiki/Category:2026_Formula_One_season_cars" target="_blank" rel="noopener" style="color: var(--text); border-bottom: 1px dotted var(--border);">Wikimedia Commons — 2026 car photos by Lukas Raich (CC BY-SA 4.0), backgrounds removed by Apex by Milla. The edited images are shared under the same licence.</a></li>
       </ul>
     </section>
 
