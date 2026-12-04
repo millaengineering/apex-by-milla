@@ -1198,19 +1198,20 @@ img { max-width: 100%; display: block; }
 
     <!-- [STAGE 4 ▸ NEW] COMPONENT DIAGRAM. Original simplified drawing of a 2026 power unit (no team parts, no copied images). -->
     <figure class="component-figure reveal">
-      <svg viewBox="0 0 800 440" role="img" aria-label="Labelled diagram of a 2026 Formula 1 power unit: V6 engine, exhaust, turbine, compressor, no MGU-H, MGU-K, and battery">
+      <svg viewBox="0 0 800 440" role="img" aria-label="Labelled diagram of a 2026 Formula 1 power unit: V6 engine, exhaust, turbine and compressor on one shaft with no MGU-H, MGU-K, and battery, with energy flowing both ways between the MGU-K and the battery">
         <rect class="cd-part" x="250" y="170" width="220" height="130" rx="10" />
         <path class="cd-part" d="M275,190 L360,280 L445,190" />
         <path class="cd-part" d="M470,200 L560,200 L560,150" />
         <circle class="cd-part" cx="560" cy="120" r="30" />
         <circle class="cd-part" cx="680" cy="120" r="30" />
+        <rect class="cd-part" x="606" y="106" width="28" height="28" rx="4" style="stroke-dasharray: 4 3; stroke: #888888;" />
+        <path class="cd-part" d="M610,110 L630,130 M630,110 L610,130" style="stroke: #888888; stroke-width: 1.5;" />
         <line class="cd-part" x1="590" y1="120" x2="650" y2="120" />
-        <circle class="cd-part" cx="620" cy="120" r="14" style="stroke-dasharray: 4 4; stroke: #888888;" />
-        <path class="cd-part" d="M611,111 L629,129 M629,111 L611,129" style="stroke: #888888;" />
         <rect class="cd-part" x="170" y="230" width="60" height="50" rx="6" />
         <line class="cd-part" x1="230" y1="255" x2="250" y2="255" />
         <rect class="cd-part" x="170" y="350" width="140" height="50" rx="6" />
-        <line class="cd-part" x1="200" y1="280" x2="200" y2="350" />
+        <defs><marker id="cdArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#f0f0f0" /></marker></defs>
+        <line class="cd-part" x1="200" y1="286" x2="200" y2="344" marker-start="url(#cdArrow)" marker-end="url(#cdArrow)" />
 
         <circle class="cd-dot" cx="300" cy="200" r="5" />
         <line class="cd-line" x1="300" y1="200" x2="210" y2="96" />
@@ -1228,14 +1229,14 @@ img { max-width: 100%; display: block; }
         <text class="cd-sub" x="310" y="122">Slows when the driver lifts</text>
 
         <circle class="cd-dot" cx="706" cy="132" r="5" />
-        <line class="cd-line" x1="706" y1="132" x2="700" y2="190" />
-        <text class="cd-label" x="620" y="214">Compressor</text>
-        <text class="cd-sub" x="620" y="236">Pushes extra air in</text>
+        <line class="cd-line" x1="706" y1="132" x2="690" y2="192" />
+        <text class="cd-label" x="560" y="214">Compressor</text>
+        <text class="cd-sub" x="560" y="236">Same shaft as the turbine</text>
 
-        <circle class="cd-dot" cx="626" cy="106" r="5" />
-        <line class="cd-line" x1="626" y1="106" x2="626" y2="74" />
+        <circle class="cd-dot" cx="620" cy="104" r="5" />
+        <line class="cd-line" x1="620" y1="104" x2="620" y2="74" />
         <text class="cd-label" x="560" y="40">No MGU-H in 2026</text>
-        <text class="cd-sub" x="560" y="62">Nothing spins the turbo</text>
+        <text class="cd-sub" x="560" y="62">No motor keeps it spinning</text>
 
         <circle class="cd-dot" cx="185" cy="242" r="5" />
         <line class="cd-line" x1="185" y1="242" x2="110" y2="206" />
@@ -1245,7 +1246,7 @@ img { max-width: 100%; display: block; }
         <circle class="cd-dot" cx="300" cy="375" r="5" />
         <line class="cd-line" x1="300" y1="375" x2="340" y2="375" />
         <text class="cd-label" x="350" y="370">Battery</text>
-        <text class="cd-sub" x="350" y="392">Stores the MGU-K's energy</text>
+        <text class="cd-sub" x="350" y="392">Charged and drained by the MGU-K</text>
       </svg>
       <figcaption>A simplified 2026 power unit, not to scale. Without an MGU-H, nothing electric keeps the turbo spinning when the driver lifts, so the turbine has to be spun back up by the exhaust gas alone. Original diagram for Apex by Milla.</figcaption>
     </figure>
