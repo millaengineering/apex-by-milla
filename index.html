@@ -510,7 +510,7 @@ img {
 
 .progress-fill {
   height: 100%;
-  width: 63.6%; /* 14 of 22 */
+  width: 68.2%; /* 15 of 22 */
   background: linear-gradient(90deg, var(--red-dark), var(--red));
   border-radius: 2px;
   position: relative;
@@ -1442,6 +1442,8 @@ img {
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
 .stage-banner .hat { font-size: 1.05rem; }
+a.stage-banner-live { text-decoration: none; transition: filter 0.2s ease; }
+a.stage-banner-live:hover, a.stage-banner-live:focus-visible { filter: brightness(1.15); }
 .loading-dots span { opacity: 0; animation: dotSeq 1.6s infinite; }
 .loading-dots span:nth-child(1) { animation-delay: 0s; }
 .loading-dots span:nth-child(2) { animation-delay: 0.25s; }
@@ -1602,6 +1604,7 @@ img {
             <a href="races/netherlands.html">🇳🇱 Netherlands</a>
             <a href="races/italy.html">🇮🇹 Italy</a>
             <a href="races/madrid.html">🇪🇸 Madrid</a>
+            <a href="races/azerbaijan.html">🇦🇿 Azerbaijan</a>
           </div>
         </div>
       </li>
@@ -1625,13 +1628,13 @@ img {
     The "NEW" badge automatically pulses for 7 days from the publish date,
     then auto-switches to "LATEST" with a calmer look. No edits needed for that.
   -->
-  <!-- ===== STAGE 4 UNDER-CONSTRUCTION BANNER (added 2026-11-30) =====
-       The Antonelli champion banner is kept below, commented out. -->
-  <div class="stage-banner" role="status">
-    <span class="hat">🏗️</span>
-    <span>Stage 4 in development, preparing for launch<span class="loading-dots"><span>.</span><span>.</span><span>.</span></span></span>
-    <span class="hat">🏗️</span>
-  </div>
+  <!-- ===== STAGE 4 IS LIVE BANNER (added 2026-12-04, replaced the "Stage 4 in development" banner) =====
+       Links to the first Stage 4 report. The Antonelli champion banner is kept below, commented out. -->
+  <a class="stage-banner stage-banner-live" href="races/azerbaijan.html">
+    <span class="hat">🏁</span>
+    <span>Stage 4 is live · Full Technical Reports from Round 15 · Read the Azerbaijan GP →</span>
+    <span class="hat">🏁</span>
+  </a>
   <!-- CHAMPION BANNER (Antonelli, 2026 title, added 2026-11-08), retired 2026-11-30
   <div class="champ-banner" role="status">
     <div class="confetti" aria-hidden="true">
@@ -1738,7 +1741,7 @@ img {
       </div>
       <div class="project-cards">
         <!-- ✏️ Update this href to the newest race page every time a new race goes live -->
-        <a href="races/madrid.html" class="project-card reveal" style="text-decoration:none;cursor:pointer;">
+        <a href="races/azerbaijan.html" class="project-card reveal" style="text-decoration:none;cursor:pointer;">
           <div class="project-card-icon">🔬</div>
           <h3>Technical Analysis</h3>
           <p>Every race broken down from an engineering perspective: power units, active aero, ERS management, and tyre science.</p>
@@ -1773,7 +1776,7 @@ img {
         </div>
         <div class="about-stats-row">
           <div class="about-stat-box">
-            <div class="about-stat-box-num">14</div>
+            <div class="about-stat-box-num">15</div>
             <div class="about-stat-box-label">Races</div>
           </div>
           <div class="about-stat-box">
@@ -1862,7 +1865,7 @@ img {
       <div class="season-progress reveal" id="season-progress">
         <div class="season-progress-header">
           <span class="season-progress-label">2026 Season Progress</span>
-          <span class="season-progress-count"><span>14</span> / 22 Races</span>
+          <span class="season-progress-count"><span>15</span> / 22 Races</span>
         </div>
         <div class="progress-track">
           <div class="progress-fill"></div>
@@ -2173,9 +2176,8 @@ img {
           </div>
         </a>
 
-        <!-- Card 14: Madrid, Spanish GP (NEW). Last Stage 3 report. -->
+        <!-- Card 14: Madrid, Spanish GP. Last Stage 3 report. -->
         <a href="races/madrid.html" class="race-card reveal reveal-delay-2" style="position:relative;">
-          <span class="card-new-badge">New</span>
           <div class="card-flag">🇪🇸</div>
           <div class="card-body">
             <div class="card-round">Round 14 · Madring</div>
@@ -2195,6 +2197,39 @@ img {
           </div>
         </a>
 
+
+        </div>
+      </div>
+
+      <!-- ═══ STAGE 4 · FULL TECHNICAL REPORT (from Round 15) ═══ -->
+      <div class="stage-group">
+        <div class="stage-group-header">
+          <span class="stage-group-num">Stage 4</span>
+          <span class="stage-group-desc">Full Technical Report</span>
+        </div>
+        <div class="races-grid">
+
+        <!-- Card 15: Azerbaijan (NEW). First Stage 4 report. -->
+        <a href="races/azerbaijan.html" class="race-card reveal" style="position:relative;">
+          <span class="card-new-badge">New</span>
+          <div class="card-flag">🇦🇿</div>
+          <div class="card-body">
+            <div class="card-round">Round 15 · Baku</div>
+            <h3 class="card-title">Azerbaijan Grand Prix</h3>
+            <p class="card-excerpt">
+              George Russell leads every lap from pole and holds off Max Verstappen by 0.196s, after lifting for a yellow flag on the final lap left him with turbo lag.
+            </p>
+          </div>
+          <div class="card-winner">
+            <span class="card-winner-label">Winner</span>
+            <span class="card-winner-name">George Russell</span>
+            <span class="card-winner-team">Mercedes</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-date">26 September 2026</span>
+            <span class="card-arrow">Read →</span>
+          </div>
+        </a>
 
         </div>
       </div>
@@ -2308,6 +2343,7 @@ img {
           <li><a href="races/netherlands.html">🇳🇱 Dutch GP</a></li>
           <li><a href="races/italy.html">🇮🇹 Italian GP</a></li>
           <li><a href="races/madrid.html">🇪🇸 Spanish GP</a></li>
+          <li><a href="races/azerbaijan.html">🇦🇿 Azerbaijan GP</a></li>
           <li style="margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px solid var(--border);"><a href="apex-index.html">📖 The Apex Index</a></li>
         </ul>
       </div>

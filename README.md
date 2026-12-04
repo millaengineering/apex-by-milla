@@ -20,8 +20,8 @@ The analytical depth of the writing is deliberately scaled across the season, in
 
 - **Stage 1 (Rounds 1-3 — complete):** Foundations. Race overview, qualifying breakdown, technical breakdown covering tyre strategy and aerodynamics, race results, and DNF analysis.
 - **Stage 2 (Rounds 4-8 — complete):** Comparative and quantitative analysis. Added a Pace & Performance table comparing drivers by fastest lap, pit stop time, and gap at flag. Added an Engineering Question of the Race section that picks one specific pit-wall moment and dissects the trade-off. Added a Race Engineer's View paragraph offering my own pit-wall verdict. Added Sources sections citing primary FIA, F1, and Pirelli references.
-- **Stage 3 (Rounds 9-14 — in progress, from the British GP):** Technical deep dive. Each report now opens with an "In short:" summary and adds a Practice section, a Compound Choice section with Pirelli's allocation, a Driver of the Day pick, and points and gap columns on the result grids. Interactive charts built from official timing data (lap times, gap to leader, tyre strategy, and telemetry) show the details for each lap on hover or tap, and technical terms in the text open glossary tooltips linked to The Apex Index.
-- **Stage 4 (Rounds 15-22 — planned):** Cross-race trend analysis, team upgrade tracking, season-long championship context.
+- **Stage 3 (Rounds 9-14 — complete, from the British GP):** Technical deep dive. Each report now opens with an "In short:" summary and adds a Practice section, a Compound Choice section with Pirelli's allocation, a Driver of the Day pick, and points and gap columns on the result grids. Interactive charts built from official timing data (lap times, gap to leader, tyre strategy, and telemetry) show the details for each lap on hover or tap, and technical terms in the text open glossary tooltips linked to The Apex Index.
+- **Stage 4 (Rounds 15-22 — in progress, from the Azerbaijan GP):** Full technical reports of 30 to 45 minutes. Cross-race trend analysis (a Season Trends section charting every team's qualifying gap to pole across the season), team upgrade tracking (an Upgrade Breakdown from the FIA's car presentation documents, with verdicts backed by data, and a season upgrade tracker that grows every race), and season-long championship context (a standings box after the result and a points-gap chart for the whole season). Each report also adds a Track Analysis box with Pirelli's circuit ratings, extra telemetry comparisons, an original labelled component diagram in the Engineering Question, and tooltips for the engineers and team principals quoted, linked to People of Relevance in The Apex Index.
 
 ---
 
@@ -74,15 +74,17 @@ apex-by-milla/
 │   ├── hungary.html                Round 11 — Hungarian GP
 │   ├── netherlands.html            Round 12 — Dutch GP (Sprint)
 │   ├── italy.html                  Round 13 — Italian GP
-│   ├── madrid.html                 Round 14 — Spanish GP (Madring)
-│   └── NEW-RACE-TEMPLATE.html      Stage 3 template for future races
+│   ├── madrid.html                 Round 14 — Spanish GP (Madring, last Stage 3 post)
+│   ├── azerbaijan.html             Round 15 — Azerbaijan GP (first Stage 4 post)
+│   └── NEW-RACE-TEMPLATE.html      Stage 4 template for future races
 ├── images/
 │   ├── silverstone/                Race charts and track outline for the British GP
 │   ├── belgium/                    Race charts for the Belgian GP
 │   ├── hungary/                    Race charts for the Hungarian GP
 │   ├── netherlands/                Race charts for the Dutch GP
 │   ├── italy/                      Race charts for the Italian GP
-│   └── madrid/                     Race charts for the Spanish GP
+│   ├── madrid/                     Race charts for the Spanish GP
+│   └── azerbaijan/                 Race and season charts for the Azerbaijan GP
 ├── apex-index.html                 The Apex Index (technical glossary)
 ├── logo.png                        Site logo (transparent background)
 ├── social-share.png                1200×630 link-preview image (solid dark bg)

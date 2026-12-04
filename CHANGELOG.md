@@ -4,6 +4,17 @@ A summary of significant changes to Apex by Milla, listed newest first.
 
 ---
 
+## v4.0 — December 2026 (Stage 4 launch, Azerbaijan GP)
+
+- Stage 4 launched with the Azerbaijan GP race report (Round 15), the first "Stage 4 · Full Technical Report" post, with Old City Sandstone (#C9A66B) as its signature colour and the Baku City Circuit outline in the hero
+- New report sections: a Track Analysis box with Pirelli's circuit ratings, an Upgrade Breakdown from the FIA's car presentation documents with a season upgrade tracker, a Season Trends section, a championship standings box, and an original labelled component diagram in the Engineering Question
+- New interactive charts: each team's qualifying gap to pole for every round of 2026, the points gap to the championship leader all season, a team-mate telemetry comparison (Hadjar against Verstappen), and the final-lap telemetry behind the Engineering Question
+- People tooltips: engineers and team principals quoted in the report open a short card linked to People of Relevance in The Apex Index
+- New Apex Index terms: Turbo Lag and Double Stack
+- Homepage: the "Stage 4 in development" banner replaced with a "Stage 4 is live" banner, a new Stage 4 group with the Azerbaijan GP card, season progress updated to 15 of 22, and Azerbaijan added to the Races dropdown on every page
+
+---
+
 ## v3.5 — November 2026 (Spanish GP)
 
 - Added the Spanish GP race report (Round 14, the Madring), the sixth and last Stage 3 post, with Rosa Madring (#E8457E) as its signature colour and the Madring track outline in the hero
