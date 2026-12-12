@@ -4,6 +4,17 @@ A summary of significant changes to Apex by Milla, listed newest first.
 
 ---
 
+## v4.1 — December 2026 (Bahrain GP in Malaysia)
+
+- Added the Bahrain GP in Malaysia race report (Round 16, Sepang), the second Stage 4 post, with Hibiscus Magenta (#B5124E) as its signature colour and the Sepang International Circuit outline in the hero
+- Interactive charts for the race: lap times and gap to leader (with the Safety Car start, two Safety Cars, and the VSC marked), tyre strategy rebuilt from the pit stop laps, Verstappen against Antonelli on their fastest race laps, Verstappen's pole lap against Hamilton, Hamilton against Leclerc, and formation-lap telemetry for the Engineering Question
+- Season charts updated to Round 16, and the season upgrade tracker extended to Round 16
+- New Apex Index terms: Standing Start and Reprimand
+- The season is now counted as 23 races, after Malaysia was added to host the Bahrain Grand Prix: season progress updated to 16 of 23, the About text and the Azerbaijan report changed to match
+- Homepage: Bahrain GP in Malaysia card in the Stage 4 group, the "Stage 4 is live" banner and the Technical Analysis card now link to the newest report, and Malaysia added to the Races dropdown on every page
+
+---
+
 ## v4.0 — December 2026 (Stage 4 launch, Azerbaijan GP)
 
 - Stage 4 launched with the Azerbaijan GP race report (Round 15), the first "Stage 4 · Full Technical Report" post, with Old City Sandstone (#C9A66B) as its signature colour and the Baku City Circuit outline in the hero
